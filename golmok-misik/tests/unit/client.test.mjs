@@ -2,7 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { clusterPoints } from '../../lib/cluster.js';
-import { filterRestaurants } from '../../lib/search.js';
+import { filterRestaurants, sortRestaurants, inBounds } from '../../lib/search.js';
+import { makeDistrictChecker } from '../../lib/geo.js';
 import { naverMapUrl } from '../../lib/links.js';
 import { toggleFavorite, resolveFavorites, loadFavorites, saveFavorites, FAV_KEY } from '../../lib/favorites.js';
 
@@ -84,4 +85,30 @@ test('즐겨찾기: 저장·복원, 목록 제외(retired)와 ID 병합(idAliase
   // 깨진 저장값은 빈 목록으로 처리
   assert.deepEqual(loadFavorites({ getItem: () => '{broken' }), {});
   assert.deepEqual(loadFavorites(null), {});
+});
+
+test('등급·회차로도 검색하고, 추천·이름·거리순으로 정렬한다', () => {
+  assert.ok(filterRestaurants(data.restaurants, { q: '3스타' }).some((r) => r.name === '밍글스'));
+  assert.ok(filterRestaurants(data.restaurants, { q: '1049회' }).some((r) => r.name === '교다이야'));
+  assert.ok(filterRestaurants(data.restaurants, { q: '미쉐린 선정' }).length > 50);
+  const ranked = sortRestaurants(data.restaurants, 'rank');
+  assert.ok(new Set(ranked[0].badges.map((b) => b.guide)).size >= 2, '배지 종류가 많은 곳이 먼저');
+  const named = sortRestaurants(data.restaurants, 'name');
+  assert.ok(named[0].name.localeCompare(named[1].name, 'ko') <= 0);
+  const origin = { lat: 37.5797, lng: 126.9709 }; // 통인동
+  const near = sortRestaurants(data.restaurants, 'distance', origin);
+  assert.ok(['용금옥', '호라파'].includes(near[0].name));
+  assert.ok(near.findIndex((r) => r.lat == null) > near.findIndex((r) => r.lat != null), '좌표 없는 곳은 뒤로');
+  const box = [37.57, 126.96, 37.59, 126.98];
+  assert.ok(data.restaurants.filter((r) => inBounds(r, box)).every((r) => r.lat >= 37.57 && r.lng <= 126.98));
+});
+
+test('구 경계 검사: 주소의 구 안 좌표만 통과', () => {
+  const geo = JSON.parse(fs.readFileSync(new URL('../../data/basemap/districts.json', import.meta.url)));
+  const fits = makeDistrictChecker(geo);
+  assert.equal(fits('서울', '종로구', 37.57972, 126.97088), true);
+  assert.equal(fits('서울', '종로구', 37.58449, 126.89189), false, '삼청동 수제비의 잘못된 미쉐린 좌표');
+  assert.equal(fits('경기', '수원시', 37.2636, 127.0286), true);
+  assert.equal(fits('서울', '없는구', 37.5, 127), null);
+  for (const r of data.restaurants.filter((x) => x.lat != null)) assert.notEqual(fits(r.sido, r.sigungu, r.lat, r.lng), false, r.name);
 });

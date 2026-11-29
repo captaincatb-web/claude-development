@@ -25,7 +25,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gigas",
-     "checkedAt": "2026-11-16"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-16"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -84,10 +85,41 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/restaurant-allen",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-03845cb5",
+   "name": "리알토",
+   "branch": null,
+   "menu": [
+    "이탤리언"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 삼성로149길 13",
+   "jibunAddress": null,
+   "entityKey": "리알토@서울|강남구|삼성로149길|13",
+   "lat": 37.52318,
+   "lng": 127.04655,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:rialto",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/rialto",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-17"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-04cc149c",
@@ -113,7 +145,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/l-amitie",
-     "checkedAt": "2026-08-25"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-25"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -142,7 +175,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/l-amant-secret",
-     "checkedAt": "2026-11-09"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-09"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -171,10 +205,41 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/alla-prima",
-     "checkedAt": "2026-06-06"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-06"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-058dc548",
+   "name": "호빈",
+   "branch": null,
+   "menu": [
+    "중식"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 동호로 287",
+   "jibunAddress": null,
+   "entityKey": "호빈@서울|중구|동호로|287",
+   "lat": 37.5599583,
+   "lng": 127.0024232,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:haobin",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/haobin",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-12"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-06e84d5e",
@@ -200,7 +265,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yonggeumok",
-     "checkedAt": "2026-07-06"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
     },
     {
      "guide": "baeknyeon",
@@ -215,6 +281,36 @@
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-07d5e55d",
+   "name": "쥬에",
+   "branch": null,
+   "menu": [
+    "중식"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 독서당로 124-7",
+   "jibunAddress": null,
+   "entityKey": "쥬에@서울|용산구|독서당로|124-7",
+   "lat": 37.53744,
+   "lng": 127.01277,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:jue",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jue",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-0a1cdb66",
@@ -240,10 +336,71 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/collage",
-     "checkedAt": "2026-07-03"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-0b20c040",
+   "name": "안씨 막걸리",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 회나무로 3",
+   "jibunAddress": null,
+   "entityKey": "안씨막걸리@서울|용산구|회나무로|3",
+   "lat": 37.53858,
+   "lng": 126.9874,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:mr-ahn-s-craft-makgeolli-1192580",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mr-ahn-s-craft-makgeolli-1192580",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-25"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-0badc9d0",
+   "name": "곰바위",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 영동대로115길 10",
+   "jibunAddress": null,
+   "entityKey": "곰바위@서울|강남구|영동대로115길|10",
+   "lat": 37.51485,
+   "lng": 127.05885,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:gom-ba-wie",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gom-ba-wie",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-26"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-0c1e3518",
@@ -269,10 +426,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/san",
-     "checkedAt": "2026-07-06"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-0faa84a9",
+   "name": "피에르 가니에르",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 을지로 30",
+   "jibunAddress": null,
+   "entityKey": "피에르가니에르@서울|중구|을지로|30",
+   "lat": 37.56529,
+   "lng": 126.98103,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:pierre-gagnaire",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pierre-gagnaire",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-23"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-108458f0",
@@ -298,10 +486,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/myeon-seoul",
-     "checkedAt": "2026-11-13"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-13"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-124b310a",
+   "name": "더 그린테이블",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 율곡로 83",
+   "jibunAddress": null,
+   "entityKey": "더그린테이블@서울|종로구|율곡로|83",
+   "lat": 37.57781,
+   "lng": 126.98829,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:the-green-table",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/the-green-table",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-137dc1dc",
@@ -336,6 +555,36 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-173fcd6b",
+   "name": "야키토리 키유",
+   "branch": null,
+   "menu": [
+    "야키토리"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 마포구 도화4길 31",
+   "jibunAddress": null,
+   "entityKey": "야키토리키유@서울|마포구|도화4길|31",
+   "lat": 37.54059,
+   "lng": 126.95149,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:yakitori-kiyu",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yakitori-kiyu",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-12"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-178a706a",
    "name": "진진",
    "branch": null,
@@ -359,7 +608,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jin-jin",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-07"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -388,7 +638,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak",
-     "checkedAt": "2026-08-13"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-13"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -426,6 +677,189 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-191e81e9",
+   "name": "구복만두",
+   "branch": null,
+   "menu": [
+    "딤섬"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 두텁바위로 7",
+   "jibunAddress": null,
+   "entityKey": "구복만두@서울|용산구|두텁바위로|7",
+   "lat": 37.54501,
+   "lng": 126.97318,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:goobok-mandu",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/goobok-mandu",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-19b7d74c",
+   "name": "아리산",
+   "branch": null,
+   "menu": [
+    "탕수육",
+    "간짜장"
+   ],
+   "sido": "경기",
+   "sigungu": "부천시",
+   "gu": "원미구",
+   "dong": null,
+   "roadAddress": "경기 부천시 원미구 석천로178번길 27",
+   "jibunAddress": null,
+   "entityKey": "아리산@경기|부천시|원미구|석천로178번길|27",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1039:아리산",
+     "episode": 1039,
+     "title": "은둔식달 - 부천 탕수육 • 간짜장 달인",
+     "postedAt": "2026-07-13",
+     "airDate": "2026-07-13",
+     "boardNo": "7558",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7558",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-1c69ccda",
+   "name": "오프닝",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로34길 22",
+   "jibunAddress": null,
+   "entityKey": "오프닝@서울|강남구|도산대로34길|22",
+   "lat": 37.51844,
+   "lng": 127.03105,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:opnng",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/opnng",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-05"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-1d4c4f6c",
+   "name": "두리",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 원효로63길 27",
+   "jibunAddress": null,
+   "entityKey": "두리@서울|용산구|원효로63길|27",
+   "lat": 37.53795,
+   "lng": 126.96352,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:doori",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/doori",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-10"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-224f04de",
+   "name": "평양면옥",
+   "branch": null,
+   "menu": [
+    "냉면"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 장충단로 207",
+   "jibunAddress": null,
+   "entityKey": "평양면옥@서울|중구|장충단로|207",
+   "lat": 37.56325,
+   "lng": 127.00664,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:pyeongyang-myeonok",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pyeongyang-myeonok",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-22e242f1",
+   "name": "주052",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "성동구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 성동구 고산자로14길 26",
+   "jibunAddress": null,
+   "entityKey": "주052@서울|성동구|고산자로14길|26",
+   "lat": 37.56344,
+   "lng": 127.03766,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:sool052",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sool052",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-234ab896",
    "name": "스바루",
    "branch": null,
@@ -449,10 +883,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/subaru",
-     "checkedAt": "2026-07-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-25f6b217",
+   "name": "후제",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 논현로24길 21",
+   "jibunAddress": null,
+   "entityKey": "후제@서울|강남구|논현로24길|21",
+   "lat": 37.48207,
+   "lng": 127.04473,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:fuje",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/fuje",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-13"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-267325e5",
@@ -478,10 +943,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gebang-sikdang",
-     "checkedAt": "2026-11-06"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-06"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-27485523",
+   "name": "오스테리아 오르조",
+   "branch": null,
+   "menu": [
+    "이탤리언"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 한남대로20길 47",
+   "jibunAddress": null,
+   "entityKey": "오스테리아오르조@서울|용산구|한남대로20길|47",
+   "lat": 37.53486,
+   "lng": 127.00946,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:osteria-orzo",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/osteria-orzo",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-27864d1c",
@@ -508,7 +1004,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/solbam",
-     "checkedAt": "2026-11-20"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -537,10 +1034,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mandujip",
-     "checkedAt": "2026-11-12"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-12"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-2e0dc8fa",
+   "name": "줄라이",
+   "branch": null,
+   "menu": [
+    "모던 요리"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 서초구 동광로 164",
+   "jibunAddress": null,
+   "entityKey": "줄라이@서울|서초구|동광로|164",
+   "lat": 37.49475,
+   "lng": 127.00008,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:july",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/july",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-306b19c5",
@@ -566,10 +1094,71 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mosu",
-     "checkedAt": "2026-11-08"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-08"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-3139d04b",
+   "name": "페리지",
+   "branch": null,
+   "menu": [
+    "이탤리언 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 봉은사로68길 6-5",
+   "jibunAddress": null,
+   "entityKey": "페리지@서울|강남구|봉은사로68길|6-5",
+   "lat": 37.51126,
+   "lng": 127.04949,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:perigee",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/perigee",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-10"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-316b93e9",
+   "name": "뜨라또리아 로마냐",
+   "branch": null,
+   "menu": [
+    "이탤리언"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 서초구 사평대로14길 11",
+   "jibunAddress": null,
+   "entityKey": "뜨라또리아로마냐@서울|서초구|사평대로14길|11",
+   "lat": 37.49774,
+   "lng": 126.99444,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:trattoria-romagna",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/trattoria-romagna",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-10-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-31b8ef2d",
@@ -665,6 +1254,129 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-373b0083",
+   "name": "파스텔드나따",
+   "branch": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": "신사동",
+   "roadAddress": null,
+   "jibunAddress": "서울 강남구 신사동 659",
+   "entityKey": "파스텔드나따@서울|강남구|신사동|659",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1040:파스텔드나따",
+     "episode": 1040,
+     "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+     "postedAt": "2026-07-20",
+     "airDate": "2026-07-20",
+     "boardNo": "7559",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-387e84df",
+   "name": "마테르",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리",
+    "스칸디나비안"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 언주로154길 16 지하1층",
+   "jibunAddress": null,
+   "entityKey": "마테르@서울|강남구|언주로154길|16",
+   "lat": 37.52337,
+   "lng": 127.03464,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:mater-1210122",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mater-1210122",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-23"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-38ab66fe",
+   "name": "산로",
+   "branch": null,
+   "menu": [
+    "일식"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로 518",
+   "jibunAddress": null,
+   "entityKey": "산로@서울|강남구|도산대로|518",
+   "lat": 37.52417,
+   "lng": 127.04978,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:sanro",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sanro",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-38b61790",
+   "name": "쿠시카와",
+   "branch": null,
+   "menu": [
+    "쿠시아게"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 논현로24길 37",
+   "jibunAddress": null,
+   "entityKey": "쿠시카와@서울|강남구|논현로24길|37",
+   "lat": 37.48268,
+   "lng": 127.04566,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:kushi-kawa",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kushi-kawa",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2025-12-11"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-38d99f4a",
    "name": "할매집",
    "branch": null,
@@ -688,39 +1400,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/halmaejip",
-     "checkedAt": "2026-02-19"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
   },
   {
-   "id": "gm-3a289617",
-   "name": "소설한남",
+   "id": "gm-393bdd4d",
+   "name": "에그 앤 플라워",
    "branch": null,
    "menu": [
-    "한식"
+    "이탤리언"
    ],
    "sido": "서울",
    "sigungu": "용산구",
    "gu": null,
    "dong": null,
-   "roadAddress": "서울 용산구 한남대로20길 21-18",
+   "roadAddress": "서울 용산구 신흥로26길 35",
    "jibunAddress": null,
-   "entityKey": "소설한남@서울|용산구|한남대로20길|21-18",
-   "lat": 37.53528,
-   "lng": 127.00914,
+   "entityKey": "에그앤플라워@서울|용산구|신흥로26길|35",
+   "lat": 37.545342,
+   "lng": 126.984447,
    "coordSource": "michelin",
    "badges": [
     {
      "guide": "michelin",
-     "sourceKey": "michelin:soseoul-hannam",
-     "distinction": "1star",
+     "sourceKey": "michelin:egg-flour",
+     "distinction": "selected",
      "year": 2026,
-     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/soseoul-hannam",
-     "checkedAt": "2026-01-22"
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/egg-flour",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-01-14"
     }
    ],
-   "firstSeen": "2026-11-24"
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-3a33dd1d",
@@ -778,7 +1492,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/geumdwaeji-sikdang",
-     "checkedAt": "2026-06-20"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-20"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -807,10 +1522,71 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/muni",
-     "checkedAt": "2026-06-15"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-15"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-3b32aa75",
+   "name": "류니끄",
+   "branch": null,
+   "menu": [
+    "이노베이티브"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로45길 8-1",
+   "jibunAddress": null,
+   "entityKey": "류니끄@서울|강남구|도산대로45길|8-1",
+   "lat": 37.52291,
+   "lng": 127.03599,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:ryunique",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/ryunique",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-04"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-3be75125",
+   "name": "진미식당",
+   "branch": null,
+   "menu": [
+    "게장"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 마포구 마포대로 186-6",
+   "jibunAddress": null,
+   "entityKey": "진미식당@서울|마포구|마포대로|186-6",
+   "lat": 37.55055,
+   "lng": 126.95577,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:jinmi-sikdang",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jinmi-sikdang",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-3cbe04ca",
@@ -836,7 +1612,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sushi-matsumoto-1195338",
-     "checkedAt": "2026-07-03"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -898,10 +1675,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/restaurant-jueun",
-     "checkedAt": "2026-11-08"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-08"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-3f5d4f13",
+   "name": "본 앤 브레드",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "성동구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 성동구 마장로42길 1",
+   "jibunAddress": null,
+   "entityKey": "본앤브레드@서울|성동구|마장로42길|1",
+   "lat": 37.56697,
+   "lng": 127.04468,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:born-and-bred",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/born-and-bred",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-01-15"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-4167739e",
@@ -936,6 +1744,36 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-41c05ee8",
+   "name": "소바쥬",
+   "branch": null,
+   "menu": [
+    "일식"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 강남대로152길 65",
+   "jibunAddress": null,
+   "entityKey": "소바쥬@서울|강남구|강남대로152길|65",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:sobajuu",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sobajuu",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-09"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-4520d018",
    "name": "양양 메밀 막국수",
    "branch": null,
@@ -959,10 +1797,71 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yangyang-memil-makguksu",
-     "checkedAt": "2026-11-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-14"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-46005b77",
+   "name": "셰누 프라이빗 키친",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 녹사평대로 210-6",
+   "jibunAddress": null,
+   "entityKey": "셰누프라이빗키친@서울|용산구|녹사평대로|210-6",
+   "lat": 37.53634,
+   "lng": 126.98734,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:chez-nous",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/chez-nous",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-01-12"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-479b100a",
+   "name": "무구옥",
+   "branch": null,
+   "menu": [
+    "삼계탕"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 율곡로1길 7",
+   "jibunAddress": null,
+   "entityKey": "무구옥@서울|종로구|율곡로1길|7",
+   "lat": 37.57638,
+   "lng": 126.9799,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:muguok",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/muguok",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-23"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-48d71016",
@@ -988,10 +1887,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mattdol",
-     "checkedAt": "2025-11-27"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-49733a38",
+   "name": "바위",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 이태원로54길 16-9",
+   "jibunAddress": null,
+   "entityKey": "바위@서울|용산구|이태원로54길|16-9",
+   "lat": 37.5372571,
+   "lng": 127.002542,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:bawi",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/bawi",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-19"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-4ae5eba2",
@@ -1018,10 +1948,131 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/la-yeon",
-     "checkedAt": "2026-11-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-14"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-4c1c1fd5",
+   "name": "비스카",
+   "branch": null,
+   "menu": [
+    "스패니시"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 자하문로17길 12-10",
+   "jibunAddress": null,
+   "entityKey": "비스카@서울|종로구|자하문로17길|12-10",
+   "lat": 37.5818269,
+   "lng": 126.9699237,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:visca",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/visca",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-4c59f307",
+   "name": "소넷",
+   "branch": null,
+   "menu": [
+    "프렌치 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로157길 33",
+   "jibunAddress": null,
+   "entityKey": "소넷@서울|강남구|선릉로157길|33",
+   "lat": 37.52628,
+   "lng": 127.03704,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:sonnet-1241886",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sonnet-1241886",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-03-28"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-4d2d99b5",
+   "name": "비움",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 학동로97길 41",
+   "jibunAddress": null,
+   "entityKey": "비움@서울|강남구|학동로97길|41",
+   "lat": 37.52239,
+   "lng": 127.05439,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:bium",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/bium",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-15"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-4e943bac",
+   "name": "오니바",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로75길 15",
+   "jibunAddress": null,
+   "entityKey": "오니바@서울|강남구|도산대로75길|15",
+   "lat": 37.52515,
+   "lng": 127.0457,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:onyva",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/onyva",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-4f0b4ccc",
@@ -1047,7 +2098,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/pildong-myeonok",
-     "checkedAt": "2026-06-24"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-24"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1140,7 +2192,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/limbyungjoo-sandong-kalguksu",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-07"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1169,7 +2222,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mapo-ok",
-     "checkedAt": "2026-11-08"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-08"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1198,7 +2252,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kyewol-gomtang",
-     "checkedAt": "2026-11-09"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-09"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1227,7 +2282,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/neungdong-minari",
-     "checkedAt": "2026-11-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-14"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1256,7 +2312,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kyodaiya",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     },
     {
      "guide": "lifemaster",
@@ -1330,10 +2387,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/goryori-ken",
-     "checkedAt": "2026-01-23"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-5c08fd84",
+   "name": "코자차",
+   "branch": null,
+   "menu": [
+    "아시안"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 학동로97길 17",
+   "jibunAddress": null,
+   "entityKey": "코자차@서울|강남구|학동로97길|17",
+   "lat": 37.52083,
+   "lng": 127.05519,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:kojacha",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kojacha",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-5d5e0072",
@@ -1359,10 +2447,71 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yu-yuan",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-5da9c2c5",
+   "name": "삼청동 수제비",
+   "branch": null,
+   "menu": [
+    "수제비"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 삼청로 101-1",
+   "jibunAddress": null,
+   "entityKey": "삼청동수제비@서울|종로구|삼청로|101-1",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:samcheongdong-sujebi",
+     "distinction": "bib",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/samcheongdong-sujebi",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-5fcfa7b7",
+   "name": "하네",
+   "branch": null,
+   "menu": [
+    "스시"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 언주로172길 14",
+   "jibunAddress": null,
+   "entityKey": "하네@서울|강남구|언주로172길|14",
+   "lat": 37.5275808,
+   "lng": 127.0348773,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:hane",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hane",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-11"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-61c17027",
@@ -1388,7 +2537,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/anam",
-     "checkedAt": "2026-04-25"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-04-25"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1417,10 +2567,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mipildam",
-     "checkedAt": "2026-02-15"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-67c2c96d",
+   "name": "테이블 포 포",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 대사관로31길 25-12",
+   "jibunAddress": null,
+   "entityKey": "테이블포포@서울|용산구|대사관로31길|25-12",
+   "lat": 37.53468,
+   "lng": 127.00523,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:table-for-four",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/table-for-four",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-26"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-6803f16f",
@@ -1446,10 +2627,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/muoki",
-     "checkedAt": "2026-11-13"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-13"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-68b434ac",
+   "name": "나인스 게이트",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 소공로 106",
+   "jibunAddress": null,
+   "entityKey": "나인스게이트@서울|중구|소공로|106",
+   "lat": 37.5644,
+   "lng": 126.97969,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:the-ninth-gate",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/the-ninth-gate",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-04-07"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-68dd1a2f",
@@ -1475,7 +2687,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/7th-door",
-     "checkedAt": "2026-11-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-14"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1504,36 +2717,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yurimmyeon",
-     "checkedAt": "2026-11-11"
-    }
-   ],
-   "firstSeen": "2026-11-24"
-  },
-  {
-   "id": "gm-6c005400",
-   "name": "진중 우육면관",
-   "branch": null,
-   "menu": [
-    "국수"
-   ],
-   "sido": "서울",
-   "sigungu": "종로구",
-   "gu": null,
-   "dong": null,
-   "roadAddress": "서울 종로구 청계천로 75-2",
-   "jibunAddress": null,
-   "entityKey": "진중우육면관@서울|종로구|청계천로|75-2",
-   "lat": 37.56854,
-   "lng": 126.98612,
-   "coordSource": "michelin",
-   "badges": [
-    {
-     "guide": "michelin",
-     "sourceKey": "michelin:niroumianguan",
-     "distinction": "bib",
-     "year": 2026,
-     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/niroumianguan",
-     "checkedAt": "2026-01-18"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1562,7 +2747,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jungin-myeonok",
-     "checkedAt": "2026-11-15"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-15"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1591,7 +2777,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jeongmyeon",
-     "checkedAt": "2026-08-23"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-23"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1620,10 +2807,161 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/y-east",
-     "checkedAt": "2026-06-27"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-27"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-6f525c38",
+   "name": "고움",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도곡로23길 33",
+   "jibunAddress": null,
+   "entityKey": "고움@서울|강남구|도곡로23길|33",
+   "lat": 37.49444,
+   "lng": 127.03868,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:goum",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/goum",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-7148b597",
+   "name": "미미 면가",
+   "branch": null,
+   "menu": [
+    "국수"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 강남대로160길 29",
+   "jibunAddress": null,
+   "entityKey": "미미면가@서울|강남구|강남대로160길|29",
+   "lat": 37.52003,
+   "lng": 127.02108,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:mimi-myeonga",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mimi-myeonga",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-23"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-71b90d7d",
+   "name": "온",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 148길 48",
+   "jibunAddress": null,
+   "entityKey": "온@서울|강남구|148길|48",
+   "lat": 37.52285,
+   "lng": 127.0434,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:on565623",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/on565623",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-72a0b819",
+   "name": "엘픽",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로78길 25",
+   "jibunAddress": null,
+   "entityKey": "엘픽@서울|강남구|도산대로78길|25",
+   "lat": 37.52237,
+   "lng": 127.04659,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:elpic",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/elpic",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-72e723b4",
+   "name": "물랑",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 자하문로16길 8",
+   "jibunAddress": null,
+   "entityKey": "물랑@서울|종로구|자하문로16길|8",
+   "lat": 37.5814682,
+   "lng": 126.9718836,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:moulin",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/moulin",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-17"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-7314f0de",
@@ -1656,6 +2994,36 @@
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-7ba26332",
+   "name": "무궁화",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 을지로 30",
+   "jibunAddress": null,
+   "entityKey": "무궁화@서울|중구|을지로|30",
+   "lat": 37.56533,
+   "lng": 126.981,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:mugunghwa",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mugunghwa",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-7bedeeb6",
@@ -1714,10 +3082,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/base-is-nice",
-     "checkedAt": "2026-11-20"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-7c6a5f12",
+   "name": "봉밀가",
+   "branch": null,
+   "menu": [
+    "냉면"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로 664",
+   "jibunAddress": null,
+   "entityKey": "봉밀가@서울|강남구|선릉로|664",
+   "lat": 37.51598,
+   "lng": 127.0424,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:bongmilga",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/bongmilga",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-7f18a90f",
@@ -1743,7 +3142,8 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mitou",
-     "checkedAt": "2026-11-19"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-19"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1772,10 +3172,41 @@
      "distinction": "3star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mingles",
-     "checkedAt": "2026-11-21"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-811e3f53",
+   "name": "보르고 한남",
+   "branch": null,
+   "menu": [
+    "이탤리언"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 이태원로54길 31",
+   "jibunAddress": null,
+   "entityKey": "보르고한남@서울|용산구|이태원로54길|31",
+   "lat": 37.53687,
+   "lng": 127.00187,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:borgo-hannam",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/borgo-hannam",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-17"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-82105eeb",
@@ -1842,6 +3273,36 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-8788968c",
+   "name": "삼원가든",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 언주로 835",
+   "jibunAddress": null,
+   "entityKey": "삼원가든@서울|강남구|언주로|835",
+   "lat": 37.52499,
+   "lng": 127.03297,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:samwon-garden",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/samwon-garden",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-28"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-8962d41f",
    "name": "제로 컴플렉스",
    "branch": null,
@@ -1865,7 +3326,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/zero-complex",
-     "checkedAt": "2026-07-04"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-04"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -1894,10 +3356,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jaha-son-mandu",
-     "checkedAt": "2026-11-06"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-06"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-8b48c241",
+   "name": "숙수도가",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "성북구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 성북구 동소문로17길 28",
+   "jibunAddress": null,
+   "entityKey": "숙수도가@서울|성북구|동소문로17길|28",
+   "lat": 37.5935,
+   "lng": 127.01539,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:sooksoodoga",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sooksoodoga",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-04"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-8b623666",
@@ -1923,10 +3416,313 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/horapa",
-     "checkedAt": "2026-07-03"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-8d0efa09",
+   "name": "외고집 설렁탕",
+   "branch": null,
+   "menu": [
+    "설렁탕"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 삼성로 555",
+   "jibunAddress": null,
+   "entityKey": "외고집설렁탕@서울|강남구|삼성로|555",
+   "lat": 37.51097,
+   "lng": 127.05388,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:oegojip-sellongtang",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/oegojip-sellongtang",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-27"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-8dc0ec60",
+   "name": "이문설농탕",
+   "branch": null,
+   "menu": [
+    "설렁탕"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 우정국로 38-13",
+   "jibunAddress": null,
+   "entityKey": "이문설농탕@서울|종로구|우정국로|38-13",
+   "lat": 37.57272,
+   "lng": 126.98388,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:imun-seolnongtang",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/imun-seolnongtang",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-08"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-8f526b0d",
+   "name": "트리드",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로162길 16",
+   "jibunAddress": null,
+   "entityKey": "트리드@서울|강남구|선릉로162길|16",
+   "lat": 37.5267383,
+   "lng": 127.0416702,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:trid",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/trid",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-17"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-907a150d",
+   "name": "온앤퍼프페스츄리",
+   "branch": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": "노고산동",
+   "roadAddress": null,
+   "jibunAddress": "서울 마포구 노고산동 31-176",
+   "entityKey": "온앤퍼프페스츄리@서울|마포구|노고산동|31-176",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1040:온앤퍼프페스츄리",
+     "episode": 1040,
+     "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+     "postedAt": "2026-07-20",
+     "airDate": "2026-07-20",
+     "boardNo": "7559",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-90d55f08",
+   "name": "구찌 오스테리아 다 마시모 보투라",
+   "branch": null,
+   "menu": [
+    "이탤리언 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 압구정로 462",
+   "jibunAddress": null,
+   "entityKey": "구찌오스테리아다마시모보투라@서울|강남구|압구정로|462",
+   "lat": 37.5192193,
+   "lng": 127.0413985,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:gucci-osteria-da-massimo-bottura-1203402",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gucci-osteria-da-massimo-bottura-1203402",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-05"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-91877286",
+   "name": "콘티넨탈",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 동호로 249",
+   "jibunAddress": null,
+   "entityKey": "콘티넨탈@서울|중구|동호로|249",
+   "lat": 37.5558213,
+   "lng": 127.00517,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:continental",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/continental",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-91b631f4",
+   "name": "보름쇠",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 테헤란로81길 36",
+   "jibunAddress": null,
+   "entityKey": "보름쇠@서울|강남구|테헤란로81길|36",
+   "lat": 37.509328,
+   "lng": 127.056611,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:boreumsae",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/boreumsae",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-9235d60e",
+   "name": "버드나무집",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 서초구 효령로 434",
+   "jibunAddress": null,
+   "entityKey": "버드나무집@서울|서초구|효령로|434",
+   "lat": 37.48907,
+   "lng": 127.03118,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:budnamujip",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/budnamujip",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-23"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-928a2575",
+   "name": "띤꾸이",
+   "branch": null,
+   "menu": [
+    "베트남"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로17길 23 1층 103호",
+   "jibunAddress": null,
+   "entityKey": "띤꾸이@서울|강남구|도산대로17길|23",
+   "lat": 37.5202275,
+   "lng": 127.0242565,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:tinh-cuoi",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/tinh-cuoi",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-946075f5",
+   "name": "진미 평양냉면",
+   "branch": null,
+   "menu": [
+    "냉면"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 학동로 305-3",
+   "jibunAddress": null,
+   "entityKey": "진미평양냉면@서울|강남구|학동로|305-3",
+   "lat": 37.516114,
+   "lng": 127.036202,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:jinmi-pyungyang-naengmyeon",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jinmi-pyungyang-naengmyeon",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-953807a4",
@@ -1961,6 +3757,36 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-96b67ac3",
+   "name": "중화복춘 살롱",
+   "branch": null,
+   "menu": [
+    "중식"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 마포구 연남로 10",
+   "jibunAddress": null,
+   "entityKey": "중화복춘살롱@서울|마포구|연남로|10",
+   "lat": 37.56068,
+   "lng": 126.92335,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:zhonghuafuchun-salon",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/zhonghuafuchun-salon",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-96e8838d",
    "name": "소수헌",
    "branch": null,
@@ -1984,7 +3810,8 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sosuheon",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2013,7 +3840,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gosari-express",
-     "checkedAt": "2026-08-20"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-20"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2042,10 +3870,103 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/oilje",
-     "checkedAt": "2026-11-21"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-9e783735",
+   "name": "만만소흘",
+   "branch": null,
+   "menu": [
+    "딤섬"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": "회현동1가",
+   "roadAddress": null,
+   "jibunAddress": "서울 중구 회현동1가 183-8",
+   "entityKey": "만만소흘@서울|중구|회현동1가|183-8",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1056:만만소흘",
+     "episode": 1056,
+     "title": "은둔식달 – 우리나라 딤섬의 대모",
+     "postedAt": "2026-11-23",
+     "airDate": null,
+     "boardNo": "7612",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7612",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-a0fe5599",
+   "name": "알레즈",
+   "branch": null,
+   "menu": [
+    "모던 요리"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 독서당로 89",
+   "jibunAddress": null,
+   "entityKey": "알레즈@서울|용산구|독서당로|89",
+   "lat": 37.53479,
+   "lng": 127.01029,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:al-aise",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/al-aise",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-a1cd83a4",
+   "name": "명동 교자",
+   "branch": null,
+   "menu": [
+    "칼국수"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 명동10길 29",
+   "jibunAddress": null,
+   "entityKey": "명동교자@서울|중구|명동10길|29",
+   "lat": 37.56347,
+   "lng": 126.984552,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:myeongdong-kyoja",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/myeongdong-kyoja",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-a2975e2c",
@@ -2080,6 +4001,37 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-a2aee599",
+   "name": "알고리즘",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리",
+    "재패니즈 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로49길 8",
+   "jibunAddress": null,
+   "entityKey": "알고리즘@서울|강남구|도산대로49길|8",
+   "lat": 37.5233164,
+   "lng": 127.0374241,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:aelgerizm",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/aelgerizm",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-26"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
    "id": "gm-a313dcfe",
    "name": "안덕",
    "branch": null,
@@ -2103,10 +4055,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/andeok",
-     "checkedAt": "2026-08-17"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-17"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-a32889f1",
+   "name": "명보당",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로158길 13-12",
+   "jibunAddress": null,
+   "entityKey": "명보당@서울|강남구|선릉로158길|13-12",
+   "lat": 37.52635,
+   "lng": 127.041513,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:myungbodang",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/myungbodang",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-25"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-a5b5489e",
@@ -2122,9 +4105,9 @@
    "roadAddress": "서울 마포구 토정로37길 47",
    "jibunAddress": null,
    "entityKey": "역전회관@서울|마포구|토정로37길|47",
-   "lat": 37.566,
-   "lng": 126.947,
-   "coordSource": "michelin",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
    "badges": [
     {
      "guide": "michelin",
@@ -2132,10 +4115,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yukjeon-hoekwan",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-a5bb5afc",
+   "name": "사피드",
+   "branch": null,
+   "menu": [
+    "프렌치 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 이태원로27길 34-1",
+   "jibunAddress": null,
+   "entityKey": "사피드@서울|용산구|이태원로27길|34-1",
+   "lat": 37.5355,
+   "lng": 126.99428,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:sapid",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sapid",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-a601da52",
@@ -2161,7 +4175,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/oreno-ramen",
-     "checkedAt": "2026-11-21"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2190,10 +4205,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/vinho",
-     "checkedAt": "2025-10-29"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-a6f7d28f",
+   "name": "키라메키",
+   "branch": null,
+   "menu": [
+    "일식"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로28길 18",
+   "jibunAddress": null,
+   "entityKey": "키라메키@서울|강남구|도산대로28길|18",
+   "lat": 37.51808,
+   "lng": 127.02822,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:kirameki",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kirameki",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-a82cfe29",
@@ -2219,10 +4265,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/soul-dining",
-     "checkedAt": "2026-11-13"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-13"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-aac42a2e",
+   "name": "마나오",
+   "branch": null,
+   "menu": [
+    "타이"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 한남대로21길 18",
+   "jibunAddress": null,
+   "entityKey": "마나오@서울|용산구|한남대로21길|18",
+   "lat": 37.53411,
+   "lng": 127.00613,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:manao",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/manao",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-17"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-ab21eae9",
@@ -2281,10 +4358,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/youhan",
-     "checkedAt": "2026-06-26"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-26"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-ac88ec93",
+   "name": "도림",
+   "branch": null,
+   "menu": [
+    "중식"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 을지로 30",
+   "jibunAddress": null,
+   "entityKey": "도림@서울|중구|을지로|30",
+   "lat": 37.56531,
+   "lng": 126.981,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:toh-lim",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/toh-lim",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-acffb32f",
@@ -2342,10 +4450,42 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hwanggeum-kongbat",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-ad75df55",
+   "name": "레스토랑 오와이",
+   "branch": null,
+   "menu": [
+    "프렌치",
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로148길 48-12",
+   "jibunAddress": null,
+   "entityKey": "레스토랑오와이@서울|강남구|선릉로148길|48-12",
+   "lat": 37.522219,
+   "lng": 127.04329,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:restaurant-oy",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/restaurant-oy",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-19"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-ae393f00",
@@ -2403,7 +4543,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/tutoiement",
-     "checkedAt": "2026-01-28"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2433,10 +4574,73 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/legume",
-     "checkedAt": "2026-01-02"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-b0ed07ea",
+   "name": "묵정",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 퇴계로48길 17",
+   "jibunAddress": null,
+   "entityKey": "묵정@서울|중구|퇴계로48길|17",
+   "lat": 37.56181,
+   "lng": 127.00053,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:mukjung",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mukjung",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-b47dda2c",
+   "name": "하티하티하우스",
+   "branch": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": "안국동",
+   "roadAddress": null,
+   "jibunAddress": "서울 종로구 안국동 114-1",
+   "entityKey": "하티하티하우스@서울|종로구|안국동|114-1",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1040:하티하티하우스",
+     "episode": 1040,
+     "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+     "postedAt": "2026-07-20",
+     "airDate": "2026-07-20",
+     "boardNo": "7559",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-b47ef90a",
@@ -2469,6 +4673,36 @@
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-b5187e13",
+   "name": "톡톡",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 학동로97길 41",
+   "jibunAddress": null,
+   "entityKey": "톡톡@서울|강남구|학동로97길|41",
+   "lat": 37.52237,
+   "lng": 127.05429,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:toc-toc",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/toc-toc",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-12"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-b59052bb",
@@ -2526,10 +4760,73 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/seoryung",
-     "checkedAt": "2026-07-03"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-b895594e",
+   "name": "남포면옥",
+   "branch": null,
+   "menu": [
+    "냉면"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 을지로3길 24",
+   "jibunAddress": null,
+   "entityKey": "남포면옥@서울|중구|을지로3길|24",
+   "lat": 37.567269,
+   "lng": 126.981609,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:nampo-myeonok",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/nampo-myeonok",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-19"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-ba3f7b2b",
+   "name": "쓰리어클락",
+   "branch": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "sido": "서울",
+   "sigungu": "서대문구",
+   "gu": null,
+   "dong": "연희동",
+   "roadAddress": null,
+   "jibunAddress": "서울 서대문구 연희동 85-4",
+   "entityKey": "쓰리어클락@서울|서대문구|연희동|85-4",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1040:쓰리어클락",
+     "episode": 1040,
+     "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+     "postedAt": "2026-07-20",
+     "airDate": "2026-07-20",
+     "boardNo": "7559",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-bb9471de",
@@ -2555,10 +4852,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/3rd-samgyetang",
-     "checkedAt": "2026-11-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-14"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-bd7fd741",
+   "name": "샤콘느",
+   "branch": null,
+   "menu": [
+    "프렌치 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 논현로97길 23 역삼힐스 102동 1층",
+   "jibunAddress": null,
+   "entityKey": "샤콘느@서울|강남구|논현로97길|23",
+   "lat": 37.50274,
+   "lng": 127.03376,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:chaconne",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/chaconne",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-bdbf8e31",
@@ -2584,7 +4912,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/onjium",
-     "checkedAt": "2026-08-18"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-18"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2613,10 +4942,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/damtaek",
-     "checkedAt": "2026-08-19"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-19"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-be2b2dae",
+   "name": "티티그릴",
+   "branch": null,
+   "menu": [
+    "타이"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 논현로152길 37",
+   "jibunAddress": null,
+   "entityKey": "티티그릴@서울|강남구|논현로152길|37",
+   "lat": 37.5217841,
+   "lng": 127.0311259,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:tt-grill",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/tt-grill",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-bf3e9ece",
@@ -2642,7 +5002,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/ggupdang",
-     "checkedAt": "2026-07-03"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2671,7 +5032,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sarukame",
-     "checkedAt": "2026-11-09"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-09"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2701,10 +5063,41 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/evett",
-     "checkedAt": "2026-07-03"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-03"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-c483ab4c",
+   "name": "이목 스모크다이닝",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 압구정로2길 6",
+   "jibunAddress": null,
+   "entityKey": "이목스모크다이닝@서울|강남구|압구정로2길|6",
+   "lat": 37.521151,
+   "lng": 127.019274,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:imok-smoke-dining",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/imok-smoke-dining",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-c55c6984",
@@ -2730,7 +5123,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/giwakang",
-     "checkedAt": "2025-08-21"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2759,10 +5153,103 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gaeseong-mandu-koong",
-     "checkedAt": "2026-11-08"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-08"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-c92781b4",
+   "name": "바이어리셔",
+   "branch": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": "상수동",
+   "roadAddress": null,
+   "jibunAddress": "서울 마포구 상수동 93-103",
+   "entityKey": "바이어리셔@서울|마포구|상수동|93-103",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1040:바이어리셔",
+     "episode": 1040,
+     "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+     "postedAt": "2026-07-20",
+     "airDate": "2026-07-20",
+     "boardNo": "7559",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-c996a885",
+   "name": "야키토리 묵",
+   "branch": null,
+   "menu": [
+    "야키토리"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 마포구 성미산로 165-1",
+   "jibunAddress": null,
+   "entityKey": "야키토리묵@서울|마포구|성미산로|165-1",
+   "lat": 37.56461,
+   "lng": 126.92449,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:yakitori-mook",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yakitori-mook",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-01"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-ca153749",
+   "name": "옥돌현옥",
+   "branch": null,
+   "menu": [
+    "냉면"
+   ],
+   "sido": "서울",
+   "sigungu": "송파구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 송파구 법원로 55",
+   "jibunAddress": null,
+   "entityKey": "옥돌현옥@서울|송파구|법원로|55",
+   "lat": 37.4794894,
+   "lng": 127.1218507,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:okdol-heyonok",
+     "distinction": "bib",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/okdol-heyonok",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-cc1c864d",
@@ -2788,10 +5275,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sobakeeri-suzu",
-     "checkedAt": "2026-07-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-ce44f82f",
+   "name": "쉐시몽",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 회나무로 66",
+   "jibunAddress": null,
+   "entityKey": "쉐시몽@서울|용산구|회나무로|66",
+   "lat": 37.54015,
+   "lng": 126.99404,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:chez-simon",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/chez-simon",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-02"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-d158ddc2",
@@ -2817,7 +5335,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hwangsaengga-kalguksu",
-     "checkedAt": "2026-11-08"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-08"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2910,10 +5429,103 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/daesungjip",
-     "checkedAt": "2026-11-07"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-07"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-d362d4e9",
+   "name": "비스트로 드 욘트빌",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로158길 13-7",
+   "jibunAddress": null,
+   "entityKey": "비스트로드욘트빌@서울|강남구|선릉로158길|13-7",
+   "lat": 37.52602,
+   "lng": 127.04126,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:bistrot-de-yountville",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/bistrot-de-yountville",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-11"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-d3787163",
+   "name": "도우룸",
+   "branch": null,
+   "menu": [
+    "이탤리언"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 서초구 동광로 99",
+   "jibunAddress": null,
+   "entityKey": "도우룸@서울|서초구|동광로|99",
+   "lat": 37.49379,
+   "lng": 126.99333,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:doughroom",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/doughroom",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-02"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-d3bf236c",
+   "name": "유어베이크샵",
+   "branch": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "sido": "서울",
+   "sigungu": "양천구",
+   "gu": null,
+   "dong": "목동",
+   "roadAddress": null,
+   "jibunAddress": "서울 양천구 목동 908-29",
+   "entityKey": "유어베이크샵@서울|양천구|목동|908-29",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1040:유어베이크샵",
+     "episode": 1040,
+     "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+     "postedAt": "2026-07-20",
+     "airDate": "2026-07-20",
+     "boardNo": "7559",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-d3dfd741",
@@ -2939,7 +5551,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/nishimuramen",
-     "checkedAt": "2025-12-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -2968,10 +5581,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hapjeongok",
-     "checkedAt": "2026-11-22"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-d72603ff",
+   "name": "교양식사",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 이태원로 238",
+   "jibunAddress": null,
+   "entityKey": "교양식사@서울|용산구|이태원로|238",
+   "lat": 37.53592,
+   "lng": 126.99994,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:gyoyang-siksa",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gyoyang-siksa",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-15"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-d7273915",
@@ -2997,7 +5641,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hwa-hae-dang",
-     "checkedAt": "2026-11-11"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3026,7 +5671,8 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/jungsik511965",
-     "checkedAt": "2026-11-11"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3055,10 +5701,72 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/okdongsik",
-     "checkedAt": "2026-11-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-da24308d",
+   "name": "원 디그리 노스",
+   "branch": null,
+   "menu": [
+    "아시안",
+    "싱가포리안"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 학동로43길 8",
+   "jibunAddress": null,
+   "entityKey": "원디그리노스@서울|강남구|학동로43길|8",
+   "lat": 37.516773,
+   "lng": 127.037424,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:one-degree-north",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/one-degree-north",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-20"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-db980383",
+   "name": "리북방",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 마포구 마포대로1길 16",
+   "jibunAddress": null,
+   "entityKey": "리북방@서울|마포구|마포대로1길|16",
+   "lat": 37.5396777,
+   "lng": 126.9431187,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:lee-buk-bang",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/lee-buk-bang",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-07"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-dc1e3985",
@@ -3084,10 +5792,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/escondido",
-     "checkedAt": "2026-07-04"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-04"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-de9e29ae",
+   "name": "스테이",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "송파구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 송파구 올림픽로 300",
+   "jibunAddress": null,
+   "entityKey": "스테이@서울|송파구|올림픽로|300",
+   "lat": 37.51271,
+   "lng": 127.10258,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:stay",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/stay",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-df613ee1",
@@ -3114,7 +5853,8 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/alt-a",
-     "checkedAt": "2026-11-21"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3172,7 +5912,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/exquisine",
-     "checkedAt": "2026-11-22"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-22"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3201,10 +5942,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gomtang-lab",
-     "checkedAt": "2026-07-10"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-10"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-e2b630e4",
+   "name": "르오뇽",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로17길 29",
+   "jibunAddress": null,
+   "entityKey": "르오뇽@서울|강남구|도산대로17길|29",
+   "lat": 37.52062,
+   "lng": 127.02409,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:l-oignon",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/l-oignon",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-06-26"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-e3f74ba5",
@@ -3230,10 +6002,43 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kwonsooksoo",
-     "checkedAt": "2026-11-15"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-15"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-e5dbd295",
+   "name": "코시",
+   "branch": null,
+   "menu": [
+    "우동"
+   ],
+   "sido": "서울",
+   "sigungu": "광진구",
+   "gu": null,
+   "dong": "화양동",
+   "roadAddress": null,
+   "jibunAddress": "서울 광진구 화양동 49-18",
+   "entityKey": "코시@서울|광진구|화양동|49-18",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1035:코시",
+     "episode": 1035,
+     "title": "취사병 출신 우동 면 말기 달인",
+     "postedAt": "2026-06-16",
+     "airDate": "2026-06-15",
+     "boardNo": "7550",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7550",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-e6d3fbff",
@@ -3259,10 +6064,74 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/seokyonanmyunbang",
-     "checkedAt": "2026-07-04"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-04"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-e7e2ecc2",
+   "name": "오리지널 넘버스",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리",
+    "프렌치 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로55길 24",
+   "jibunAddress": null,
+   "entityKey": "오리지널넘버스@서울|강남구|도산대로55길|24",
+   "lat": 37.52509,
+   "lng": 127.04071,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:original-numbers",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/original-numbers",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-02-07"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-e8b6b8d7",
+   "name": "송옥",
+   "branch": null,
+   "menu": [
+    "메밀국수"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 남대문로1길 11",
+   "jibunAddress": null,
+   "entityKey": "송옥@서울|중구|남대문로1길|11",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "lifemaster",
+     "sourceKey": "lifemaster:1035:송옥",
+     "episode": 1035,
+     "title": "은둔식달 - 1966년 개업, 메밀국수 달인",
+     "postedAt": "2026-06-16",
+     "airDate": "2026-06-15",
+     "boardNo": "7550",
+     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7550",
+     "checkedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-e9e2a641",
@@ -3318,13 +6187,44 @@
     {
      "guide": "michelin",
      "sourceKey": "michelin:gwanghwamun-gukbap",
-     "distinction": "bib",
+     "distinction": "selected",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gwanghwamun-gukbap",
-     "checkedAt": "2026-11-21"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-ed16b9c4",
+   "name": "해남천일관",
+   "branch": null,
+   "menu": [
+    "한식"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 서초구 반포대로39길 36-1",
+   "jibunAddress": null,
+   "entityKey": "해남천일관@서울|서초구|반포대로39길|36-1",
+   "lat": 37.49862,
+   "lng": 127.00195,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:haenam-cheonilgwan",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/haenam-cheonilgwan",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-ed5563a1",
@@ -3350,10 +6250,41 @@
      "distinction": "bib",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/mijin",
-     "checkedAt": "2026-11-11"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-11"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-ed7ffd02",
+   "name": "에빠뉘",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 선릉로146길 33",
+   "jibunAddress": null,
+   "entityKey": "에빠뉘@서울|강남구|선릉로146길|33",
+   "lat": 37.52187,
+   "lng": 127.04254,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:epanoui",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/epanoui",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-ed886eda",
@@ -3379,10 +6310,102 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/bicena",
-     "checkedAt": "2026-11-09"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-09"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-eea08ba3",
+   "name": "시오",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리",
+    "재패니즈 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로54길 33",
+   "jibunAddress": null,
+   "entityKey": "시오@서울|강남구|도산대로54길|33",
+   "lat": 37.5205428,
+   "lng": 127.0391949,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:siio",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/siio",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-24"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-eeb6bc9a",
+   "name": "그랑디르",
+   "branch": null,
+   "menu": [
+    "프렌치 컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 압구정로54길 4",
+   "jibunAddress": null,
+   "entityKey": "그랑디르@서울|강남구|압구정로54길|4",
+   "lat": 37.52771,
+   "lng": 127.03949,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:grandir",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/grandir",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-10-22"
+    }
+   ],
+   "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-efb83e81",
+   "name": "하동관",
+   "branch": null,
+   "menu": [
+    "곰탕"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 명동9길 12",
+   "jibunAddress": null,
+   "entityKey": "하동관@서울|중구|명동9길|12",
+   "lat": 37.56439,
+   "lng": 126.98501,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:hadongkwan",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hadongkwan",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-f24d5887",
@@ -3408,7 +6431,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/eatanic-garden",
-     "checkedAt": "2026-11-09"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-09"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3437,10 +6461,41 @@
      "distinction": "2star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/soigne",
-     "checkedAt": "2026-07-11"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-11"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-f39f7bc1",
+   "name": "오부이용",
+   "branch": null,
+   "menu": [
+    "프렌치"
+   ],
+   "sido": "서울",
+   "sigungu": "성동구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 성동구 독서당로51길 29-1",
+   "jibunAddress": null,
+   "entityKey": "오부이용@서울|성동구|독서당로51길|29-1",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:au-bouillon",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/au-bouillon",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-23"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-f757d846",
@@ -3466,7 +6521,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/hakusi",
-     "checkedAt": "2026-11-16"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-16"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3495,10 +6551,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yun",
-     "checkedAt": "2026-11-15"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-15"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-fade59d7",
+   "name": "일 베키오",
+   "branch": null,
+   "menu": [
+    "이탤리언"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 마포구 월드컵북로 332-12",
+   "jibunAddress": null,
+   "entityKey": "일베키오@서울|마포구|월드컵북로|332-12",
+   "lat": 37.5763,
+   "lng": 126.89462,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:il-vecchio",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/il-vecchio",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-08-17"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-fb06ec7a",
@@ -3524,7 +6611,8 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/gaggen",
-     "checkedAt": "2026-02-14"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-29"
     }
    ],
    "firstSeen": "2026-11-24"
@@ -3553,10 +6641,41 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/sushi-kanesaka-1244365",
-     "checkedAt": "2026-11-16"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-16"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-fd2c85c1",
+   "name": "서울 다이닝",
+   "branch": null,
+   "menu": [
+    "컨템퍼러리"
+   ],
+   "sido": "서울",
+   "sigungu": "중구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 중구 동호로 272",
+   "jibunAddress": null,
+   "entityKey": "서울다이닝@서울|중구|동호로|272",
+   "lat": 37.55919,
+   "lng": 127.00359,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:seoul-dining",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/seoul-dining",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   },
   {
    "id": "gm-fd6ff5a4",
@@ -3582,12 +6701,86 @@
      "distinction": "1star",
      "year": 2026,
      "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/kang-minchul-restaurant",
-     "checkedAt": "2026-07-06"
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-07-06"
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-fe3d178b",
+   "name": "윤 해운대 갈비",
+   "branch": null,
+   "menu": [
+    "바비큐"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 서초구 신반포로 176",
+   "jibunAddress": null,
+   "entityKey": "윤해운대갈비@서울|서초구|신반포로|176",
+   "lat": 37.50436,
+   "lng": 127.00362,
+   "coordSource": "michelin",
+   "badges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:yoon-haeundae-galbi",
+     "distinction": "selected",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/yoon-haeundae-galbi",
+     "checkedAt": "2026-11-29",
+     "pageCheckedAt": "2026-11-21"
+    }
+   ],
+   "firstSeen": "2026-11-30"
   }
  ],
- "retired": [],
+ "retired": [
+  {
+   "id": "gm-3a289617",
+   "name": "소설한남",
+   "branch": null,
+   "sido": "서울",
+   "sigungu": "용산구",
+   "roadAddress": "서울 용산구 한남대로20길 21-18",
+   "jibunAddress": null,
+   "entityKey": "소설한남@서울|용산구|한남대로20길|21-18",
+   "lastBadges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:soseoul-hannam",
+     "distinction": "1star",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/soseoul-hannam",
+     "checkedAt": "2026-01-22"
+    }
+   ],
+   "retiredAt": "2026-11-30"
+  },
+  {
+   "id": "gm-6c005400",
+   "name": "진중 우육면관",
+   "branch": null,
+   "sido": "서울",
+   "sigungu": "종로구",
+   "roadAddress": "서울 종로구 청계천로 75-2",
+   "jibunAddress": null,
+   "entityKey": "진중우육면관@서울|종로구|청계천로|75-2",
+   "lastBadges": [
+    {
+     "guide": "michelin",
+     "sourceKey": "michelin:niroumianguan",
+     "distinction": "bib",
+     "year": 2026,
+     "sourceUrl": "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/niroumianguan",
+     "checkedAt": "2026-01-18"
+    }
+   ],
+   "retiredAt": "2026-11-30"
+  }
+ ],
  "idAliases": {}
 }

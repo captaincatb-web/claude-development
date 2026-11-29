@@ -13,6 +13,7 @@ import { mergeRecords } from '../lib/merge.js';
 import { validateDataset } from '../lib/validate.js';
 import { GUIDES, GUIDE_ORDER } from '../lib/guides.js';
 import { parseAddress } from '../lib/address.js';
+import { makeDistrictChecker } from '../lib/geo.js';
 import { makeFetchText, todayKST } from './sources/util.mjs';
 import michelin from './sources/michelin.mjs';
 import lifemaster from './sources/lifemaster.mjs';
@@ -24,7 +25,7 @@ export const DEFAULT_ADAPTERS = [michelin, bluer, lifemaster, baeknyeon];
 
 // 출처별로 "아직 확보하지 못한 범위"를 앱에 보여주기 위한 설명
 const COVERAGE_NOTES = {
-  michelin: ['미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음', '미쉐린 "선정(플레이트)" 레스토랑은 아직 미수록, 스타·빕 구르망만 수록'],
+  michelin: ['미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음'],
   bluer: ['블루리본 서베이는 공개 API가 없고 데이터 재배포 권한이 필요 — 권한 있는 데이터를 받기 전까지 0곳'],
   lifemaster: ['SBS 공식 방송정보 게시판에서 주소가 공개된 회차만 수록(초기 회차 대부분 미수록)', '좌표를 제공하지 않아 지도 핀 없이 목록·네이버지도 검색으로만 표시'],
   baeknyeon: ['공공데이터포털 전체 목록(전국 1,511건) 반영에는 서비스키 또는 CSV가 필요', '서울시 자료에는 좌표가 없어 목록·네이버지도 검색으로만 표시'],
@@ -160,9 +161,11 @@ export async function runUpdate({
     const g = await geocodeMissing(all, { env, fetchText, log, aliases });
     if (g) log(`geocode: ${g}곳 좌표 확보`);
   }
-  const merged = mergeRecords(all, prevData, { aliases, today });
+  const districts = readJson(path.join(dataDir, 'basemap', 'districts.json'));
+  const coordCheck = districts ? makeDistrictChecker(districts) : null;
+  const merged = mergeRecords(all, prevData, { aliases, today, coordCheck });
   const dataset = { version: 1, restaurants: merged.restaurants, retired: merged.retired, idAliases: merged.idAliases };
-  const check = validateDataset(dataset, prevData);
+  const check = validateDataset(dataset, prevData, { coordCheck });
   const changed = JSON.stringify(dataset) !== JSON.stringify(prevData ? { version: 1, restaurants: prevData.restaurants, retired: prevData.retired, idAliases: prevData.idAliases } : null);
   const meta = buildMeta(merged, snapshots, today, changed ? null : prevMeta);
   const report = {
@@ -199,7 +202,7 @@ export async function runUpdate({
     writeJson(path.join(tmp, 'address-aliases.json'), { note: aliasFile.note || '같은 건물임이 출처에서 확인된 지번→도로명 키', aliases });
     writeJson(path.join(tmp, 'update-report.json'), report);
     // 다시 읽어 검사(디스크에 쓴 내용 그대로)
-    const again = validateDataset(readJson(path.join(tmp, 'restaurants.json')), prevData);
+    const again = validateDataset(readJson(path.join(tmp, 'restaurants.json')), prevData, { coordCheck });
     if (!again.ok) throw new Error('임시 파일 재검사 실패: ' + again.errors[0]);
     fs.mkdirSync(path.join(dataDir, 'sources'), { recursive: true });
     for (const id of Object.keys(snapshots)) fs.renameSync(path.join(tmp, 'sources', `${id}.json`), path.join(dataDir, 'sources', `${id}.json`));

@@ -1,13 +1,13 @@
 {
- "ranAt": "2026-11-24T14:36:35.688Z",
+ "ranAt": "2026-11-29T15:17:12.315Z",
  "ok": true,
  "changed": false,
  "sources": [
   {
    "id": "michelin",
    "status": "ok",
-   "records": 93,
-   "note": "초기 자료: 미쉐린 가이드 공식 사이트의 서울 2026 셀렉션(빕 구르망 51곳, 스타 42곳) 레스토랑 페이지에서 주소·좌표 확인"
+   "records": 184,
+   "note": "미쉐린 가이드 공식 사이트 서울 셀렉션(2026-11-29 목록 기준): 스타 41곳, 빕 구르망 51곳, 선정 92곳"
   },
   {
    "id": "bluer",
@@ -18,8 +18,8 @@
   {
    "id": "lifemaster",
    "status": "ok",
-   "records": 25,
-   "note": "초기 자료: SBS 생활의 달인 공식 방송정보 게시판 1041~1054회의 방송협조 주소(서울·경기 음식점)"
+   "records": 35,
+   "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)"
   },
   {
    "id": "baeknyeon",
@@ -36,5 +36,42 @@
  "revived": [],
  "merged": [],
  "excluded": [],
- "review": []
+ "review": [
+  {
+   "type": "coord-outside-address",
+   "id": "gm-5da9c2c5",
+   "name": "삼청동 수제비",
+   "source": "michelin",
+   "lat": 37.58449,
+   "lng": 126.89189,
+   "note": "michelin 좌표가 종로구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-41c05ee8",
+   "name": "소바쥬",
+   "source": "michelin",
+   "lat": 37.54126,
+   "lng": 126.94629,
+   "note": "michelin 좌표가 강남구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-a5b5489e",
+   "name": "역전회관",
+   "source": "michelin",
+   "lat": 37.566,
+   "lng": 126.947,
+   "note": "michelin 좌표가 마포구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-f39f7bc1",
+   "name": "오부이용",
+   "source": "michelin",
+   "lat": 37.5311165,
+   "lng": 127.0073647,
+   "note": "michelin 좌표가 성동구 밖이라 지도 핀에서 제외"
+  }
+ ]
 }

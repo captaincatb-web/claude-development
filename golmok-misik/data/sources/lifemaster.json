@@ -1,14 +1,15 @@
 {
  "source": "lifemaster",
  "status": "ok",
- "lastSuccess": "2026-11-24",
- "lastAttempt": "2026-11-24",
- "note": "초기 자료: SBS 생활의 달인 공식 방송정보 게시판 1041~1054회의 방송협조 주소(서울·경기 음식점)",
+ "lastSuccess": "2026-11-29",
+ "lastAttempt": "2026-11-29",
+ "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)",
  "sourceUrls": [
   "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list"
  ],
  "extraMissing": [
-  "1040회 이전 회차, 1044·1046·1051회(서울·경기 음식점 없음), 1055회 이후는 다음 갱신 때 추가"
+  "1036~1038회는 게시물 본문을 열지 못해 미수록, 1034회 이전 회차는 다음 갱신 때 확인",
+  "1035회 미락제면(용인)은 게시물 주소에 번지가 없어 제외"
  ],
  "records": [
   {
@@ -513,6 +514,207 @@
     "boardNo": "7560",
     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7560",
     "checkedAt": "2026-11-24"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1056:만만소흘",
+   "name": "만만소흘",
+   "address": "서울 중구 회현동1가 183-8",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "딤섬"
+   ],
+   "badge": {
+    "episode": 1056,
+    "title": "은둔식달 – 우리나라 딤섬의 대모",
+    "postedAt": "2026-11-23",
+    "airDate": null,
+    "boardNo": "7612",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7612",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1040:쓰리어클락",
+   "name": "쓰리어클락",
+   "address": "서울 서대문구 연희동 85-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "badge": {
+    "episode": 1040,
+    "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+    "postedAt": "2026-07-20",
+    "airDate": "2026-07-20",
+    "boardNo": "7559",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1040:온앤퍼프페스츄리",
+   "name": "온앤퍼프페스츄리",
+   "address": "서울 마포구 노고산동 31-176",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "badge": {
+    "episode": 1040,
+    "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+    "postedAt": "2026-07-20",
+    "airDate": "2026-07-20",
+    "boardNo": "7559",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1040:하티하티하우스",
+   "name": "하티하티하우스",
+   "address": "서울 종로구 안국동 114-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "badge": {
+    "episode": 1040,
+    "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+    "postedAt": "2026-07-20",
+    "airDate": "2026-07-20",
+    "boardNo": "7559",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1040:바이어리셔",
+   "name": "바이어리셔",
+   "address": "서울 마포구 상수동 93-103",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "badge": {
+    "episode": 1040,
+    "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+    "postedAt": "2026-07-20",
+    "airDate": "2026-07-20",
+    "boardNo": "7559",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1040:파스텔드나따",
+   "name": "파스텔드나따",
+   "address": "서울 강남구 신사동 659",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "badge": {
+    "episode": 1040,
+    "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+    "postedAt": "2026-07-20",
+    "airDate": "2026-07-20",
+    "boardNo": "7559",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1040:유어베이크샵",
+   "name": "유어베이크샵",
+   "address": "서울 양천구 목동 908-29 하이베라스 112호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "에그타르트"
+   ],
+   "badge": {
+    "episode": 1040,
+    "title": "빵의 전쟁 – 서울 최고의 에그타르트는?",
+    "postedAt": "2026-07-20",
+    "airDate": "2026-07-20",
+    "boardNo": "7559",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7559",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1039:아리산",
+   "name": "아리산",
+   "address": "경기 부천시 원미구 석천로 178 번길 27",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "탕수육",
+    "간짜장"
+   ],
+   "badge": {
+    "episode": 1039,
+    "title": "은둔식달 - 부천 탕수육 • 간짜장 달인",
+    "postedAt": "2026-07-13",
+    "airDate": "2026-07-13",
+    "boardNo": "7558",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7558",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1035:송옥",
+   "name": "송옥",
+   "address": "서울 중구 남대문로 1 길 11",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "메밀국수"
+   ],
+   "badge": {
+    "episode": 1035,
+    "title": "은둔식달 - 1966년 개업, 메밀국수 달인",
+    "postedAt": "2026-06-16",
+    "airDate": "2026-06-15",
+    "boardNo": "7550",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7550",
+    "checkedAt": "2026-11-29"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1035:코시",
+   "name": "코시",
+   "address": "서울 광진구 화양동 49-18",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "우동"
+   ],
+   "badge": {
+    "episode": 1035,
+    "title": "취사병 출신 우동 면 말기 달인",
+    "postedAt": "2026-06-16",
+    "airDate": "2026-06-15",
+    "boardNo": "7550",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7550",
+    "checkedAt": "2026-11-29"
    }
   }
  ],

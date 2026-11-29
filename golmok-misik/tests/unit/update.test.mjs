@@ -43,7 +43,7 @@ test('원본 조회 실패 시 해당 출처는 이전 자료를 유지하고 �
   assert.equal(report.sources.find((s) => s.id === 'michelin').status, 'failed');
   assert.deepEqual(read(dir, 'restaurants.json'), before);
   assert.equal(read(dir, 'meta.json').guides.michelin.status, 'failed');
-  assert.equal(prevOf(dir, 'michelin').records.length, 93);
+  assert.ok(prevOf(dir, 'michelin').records.length >= 90);
 });
 
 test('불완전한 응답(건수 급감)은 반영하지 않고 이전 자료를 유지한다', async () => {
@@ -58,10 +58,10 @@ test('불완전한 응답(건수 급감)은 반영하지 않고 이전 자료를
 test('검사에 걸리는 새 자료가 오면 data/ 파일을 하나도 바꾸지 않는다', async () => {
   const dir = sandbox();
   const before = snapshot(dir);
-  const bad = { source: 'lifemaster', sourceKey: 'lifemaster:9999:가짜', name: '가짜식당', address: '서울 마포구 성지길 1', lat: 35.1, lng: 129.0, coordSource: 'x', menu: [], badge: { episode: 9999, sourceUrl: 'https://programs.sbs.co.kr/x', checkedAt: '2026-12-01' } };
+  const bad = { source: 'lifemaster', sourceKey: 'lifemaster:9999:가짜', name: '가짜식당', address: '서울 마포구 성지길 1', lat: null, lng: null, menu: [], badge: { episode: 9999, sourceUrl: 'not-a-url', checkedAt: '2026-12-01' } };
   const report = await runUpdate({ rootDir: dir, now: T, log: quiet, adapters: [echo('michelin'), echo('bluer', 0), echo('lifemaster', 1, [bad]), echo('baeknyeon')] });
   assert.equal(report.ok, false);
-  assert.ok(report.errors.some((e) => /범위 밖/.test(e)));
+  assert.ok(report.errors.some((e) => /출처 URL/.test(e)));
   const after = snapshot(dir);
   delete after['data/last-failed-report.json'];
   assert.deepEqual(after, before);
@@ -92,4 +92,14 @@ test('출처에서 빠진 식당은 retired로 옮겨 ID와 즐겨찾기를 보�
   const after = read(dir, 'restaurants.json');
   assert.ok(!after.restaurants.some((x) => x.id === target.id));
   assert.equal(after.retired.find((x) => x.id === target.id).name, '영순관');
+});
+
+test('출처 좌표가 주소의 구 경계 밖이면 좌표만 버리고(핀 없음) 나머지는 반영한다', async () => {
+  const dir = sandbox();
+  const wrong = { source: 'lifemaster', sourceKey: 'lifemaster:9998:좌표오류', name: '좌표오류식당', address: '서울 종로구 삼청로 1', lat: 37.5845, lng: 126.8919, coordSource: 'lifemaster', menu: [], badge: { episode: 9998, sourceUrl: 'https://programs.sbs.co.kr/x', checkedAt: '2026-12-01' } };
+  const report = await runUpdate({ rootDir: dir, now: T, log: quiet, adapters: [echo('michelin'), echo('bluer', 0), echo('lifemaster', 1, [wrong]), echo('baeknyeon')] });
+  assert.equal(report.ok, true);
+  const r = read(dir, 'restaurants.json').restaurants.find((x) => x.name === '좌표오류식당');
+  assert.equal(r.lat, null);
+  assert.ok(report.review.some((x) => x.type === 'coord-outside-address' && x.name === '좌표오류식당'));
 });

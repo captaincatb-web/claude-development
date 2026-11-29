@@ -46,3 +46,25 @@ test('백년가게 공공데이터 행 → 서울·경기 음식점만, 좌표 �
   assert.equal(recs[0].lat, null);
   assert.deepEqual(recs[0].menu, ['순대국', '해장국']);
 });
+
+test('미쉐린 목록: 아래쪽 \'새롭게 선정된 레스토랑\' 칸은 등급 목록에 넣지 않는다', () => {
+  const html = '<a href="/kr/ko/seoul-capital-area/kr-seoul/restaurant/mingles">밍글스</a><h2>새롭게 선정된 레스토랑을 찾아보세요</h2><a href="/kr/ko/seoul-capital-area/kr-seoul/restaurant/sapid">사피드</a>';
+  assert.deepEqual(parseListing(html).slugs, ['mingles']);
+});
+
+test('생활의 달인: 목록을 못 읽으면 다음 게시물 번호를 직접 열어 새 회차를 찾는다', async () => {
+  const { default: lm } = await import('../../scripts/sources/lifemaster.mjs');
+  const prev = { records: [{ sourceKey: 'lifemaster:1049:교다이야', badge: { boardNo: '7568' } }] };
+  const pages = { '7569': POST.replace('1,049', '1,050').replace('교다이야', '옛진미칼국수').replace('서울특별시 마포구 성지길 39 1 층', '경기 광명시 오리로 932').replace('9 년 연속 M 슐랭 강북 최고 우동', '광명 칼국수') };
+  const fetchText = async (url) => {
+    if (url.includes('cmd=list')) return '<div id="list"></div>';
+    const n = url.match(/board_no=(\d+)/)[1];
+    if (pages[n]) return pages[n];
+    throw new Error('HTTP 404');
+  };
+  const res = await lm.fetch({ fetchText, log: () => {}, today: '2026-12-01', prev, probe: 3 });
+  const added = res.records.find((r) => r.name === '옛진미칼국수');
+  assert.ok(added);
+  assert.equal(added.badge.episode, 1050);
+  assert.equal(res.records.length, 2, '기존 기록 유지 + 새 회차 1곳');
+});
