@@ -39,6 +39,8 @@ jobs:
           fi
           grep -n naverMapsClientId _site/config.js
       - uses: actions/configure-pages@v5
+        with:
+          enablement: true  # Pages가 꺼져 있으면 켜기를 시도(권한이 없으면 Settings에서 직접 켜야 함)
       - uses: actions/upload-pages-artifact@v3
         with:
           path: _site
