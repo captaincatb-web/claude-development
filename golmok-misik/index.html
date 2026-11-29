@@ -44,7 +44,20 @@
 
   <main class="layout">
     <section class="list-pane" aria-label="식당 목록">
-      <p class="count" id="count" aria-live="polite"></p>
+      <div class="listbar">
+        <p class="count" id="count" aria-live="polite"></p>
+        <div class="listtools">
+          <label class="inview"><input type="checkbox" id="inView"> 지도 범위만</label>
+          <label><span class="sr">정렬</span>
+            <select id="sort">
+              <option value="rank">추천순</option>
+              <option value="distance">가까운 순</option>
+              <option value="name">이름순</option>
+            </select>
+          </label>
+          <button type="button" class="ghost small" id="locate" aria-label="내 위치로 이동">내 위치</button>
+        </div>
+      </div>
       <p class="curated" id="curated"></p>
       <ol class="cards" id="list"></ol>
       <button type="button" class="more" id="more" hidden>더 보기</button>

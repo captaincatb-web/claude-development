@@ -3,10 +3,13 @@
 import { decodeEntities, mapLimit } from './util.mjs';
 
 const BASE = 'https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants';
-const LISTS = { '3star': '3-stars-michelin', '2star': '2-stars-michelin', '1star': '1-star-michelin', bib: 'bib-gourmand' };
-const RANK = { '3star': 0, '2star': 1, '1star': 2, bib: 3 };
+const LISTS = { '3star': '3-stars-michelin', '2star': '2-stars-michelin', '1star': '1-star-michelin', bib: 'bib-gourmand', selected: 'the-plate-michelin' };
+const RANK = { '3star': 0, '2star': 1, '1star': 2, bib: 3, selected: 4 };
 
+// 목록 본문만 읽는다. 페이지 아래의 '새롭게 선정된 레스토랑'·'가장 가까운 레스토랑' 칸은 등급과 무관하다.
 export function parseListing(html) {
+  const cut = html.search(/새롭게 선정된 레스토랑|가장 가까운 레스토랑을 찾아보세요|Discover the newly added|Discover the nearest/);
+  if (cut > 0) html = html.slice(0, cut);
   const slugs = new Set();
   for (const m of html.matchAll(/\/kr\/ko\/seoul-capital-area\/kr-seoul\/restaurant\/([a-z0-9-]+)/g)) slugs.add(m[1]);
   const hasNext = /\/page\/\d+["']/.test(html) && /pagination/.test(html);

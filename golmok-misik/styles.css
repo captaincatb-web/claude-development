@@ -53,7 +53,7 @@ button, input, select { font: inherit; color: inherit; }
 
 /* 헤더 */
 .top {
-  position: sticky; top: 0; z-index: 30;
+  position: relative; z-index: 30;
   background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: saturate(1.4) blur(10px);
   border-bottom: 1px solid var(--line);
@@ -113,6 +113,14 @@ button, input, select { font: inherit; color: inherit; }
 .curated span { font-size: 11.5px; }
 .map-label { font-size: 11px; font-weight: 600; color: var(--map-label); white-space: nowrap; text-shadow: 0 0 3px var(--map-land), 0 0 3px var(--map-land); transform: translate(-50%, -50%); pointer-events: none; }
 .map-label.city { font-size: 12.5px; font-weight: 700; }
+.listbar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; margin: 0 0 6px; }
+.listbar .count { margin: 0; }
+.listtools { display: flex; align-items: center; gap: 6px; font-size: 13px; }
+.listtools select { height: 32px; border-radius: 8px; border: 1px solid var(--line); background: var(--surface); padding: 0 6px; font-size: 13px; }
+.inview { display: inline-flex; align-items: center; gap: 4px; color: var(--muted); cursor: pointer; }
+.ghost.small { padding: 5px 10px; font-size: 12.5px; }
+.me-dot { width: 18px; height: 18px; border-radius: 50%; background: #1f6feb; border: 3px solid #fff; box-shadow: 0 0 0 6px rgb(31 111 235 / 25%); }
+.copy { font-size: 12px; margin-left: 6px; border: 1px solid var(--line); background: var(--surface); border-radius: 6px; padding: 1px 6px; cursor: pointer; color: var(--muted); }
 .count { margin: 2px 0 10px; color: var(--muted); font-size: 13px; }
 .count b { color: var(--ink); }
 .cards { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
@@ -145,6 +153,7 @@ button, input, select { font: inherit; color: inherit; }
   border: 1px solid color-mix(in srgb, var(--c) 30%, transparent);
 }
 .b-michelin { --c: var(--michelin); }
+.badge.plate { background: transparent; font-weight: 500; }
 .b-bluer { --c: var(--bluer); }
 .b-lifemaster { --c: var(--lifemaster); }
 .b-baeknyeon { --c: var(--baeknyeon); }
@@ -179,7 +188,7 @@ button, input, select { font: inherit; color: inherit; }
 
 /* 상세: 모바일 바텀시트 */
 .detail {
-  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; max-height: 78vh; overflow: auto;
+  position: fixed; left: 0; right: 0; bottom: 0; z-index: 1000; max-height: 56vh; overflow: auto;
   background: var(--surface); border-radius: 18px 18px 0 0; box-shadow: 0 -8px 30px rgb(0 0 0 / 25%);
   padding: 8px 16px calc(20px + env(safe-area-inset-bottom));
 }

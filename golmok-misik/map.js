@@ -25,9 +25,10 @@ function loadScript(src, timeoutMs) {
 }
 
 class BaseEngine {
-  constructor(el, { onSelect }) {
+  constructor(el, { onSelect, onView }) {
     this.el = el;
     this.onSelect = onSelect;
+    this.onView = onView || (() => {});
     this.points = [];
     this.selected = null;
     this.byId = new Map();
@@ -102,6 +103,7 @@ class LeafletEngine extends BaseEngine {
     if (!L) throw new Error('Leaflet 없음');
     const e = new LeafletEngine(el, opts);
     e.L = L;
+    e.tiles = opts.tiles;
     e.map = L.map(el, { zoomControl: true, attributionControl: true, minZoom: 8, maxZoom: 19 }).setView([SEOUL.lat, SEOUL.lng], 11);
     // 함께 실린 행정구역·하천·도로 지도를 타일 아래에 깔아 둔다. 타일을 못 불러오는 환경에서도 지도가 보인다.
     await addVectorBasemap(e).catch(() => {});
@@ -112,7 +114,7 @@ class LeafletEngine extends BaseEngine {
       }).addTo(e.map);
     }
     e.layer = L.layerGroup().addTo(e.map);
-    e.map.on('moveend zoomend', () => e.render());
+    e.map.on('moveend zoomend', () => { e.render(); e.onView(e.bounds()); });
     e.name = 'leaflet';
     return e;
   }
@@ -144,7 +146,14 @@ class LeafletEngine extends BaseEngine {
     if (n - s < 1e-4 && e - w < 1e-4) this.map.setView([c.lat, c.lng], Math.min(this.zoom() + 3, 18));
     else this.map.fitBounds([[s, w], [n, e]], { padding: [40, 40], maxZoom: 17 });
   }
-  focus(p) { this.map.setView([p.lat, p.lng], Math.max(this.zoom(), 16)); this.render(); }
+  focus(p) { this.map.setView([p.lat, p.lng], Math.max(this.zoom(), this.tiles === false ? 15 : 16)); this.render(); }
+  center() { const c = this.map.getCenter(); return { lat: c.lat, lng: c.lng }; }
+  showUser(lat, lng) {
+    const L = this.L;
+    this.userMarker?.remove();
+    this.userMarker = L.marker([lat, lng], { interactive: false, keyboard: false, zIndexOffset: 2000, icon: L.divIcon({ className: '', iconSize: [18, 18], iconAnchor: [9, 9], html: '<div class="me-dot" aria-label="내 위치"></div>' }) }).addTo(this.map);
+    this.map.setView([lat, lng], Math.max(this.zoom(), 14));
+  }
   fit(points) {
     if (!points.length) return;
     if (points.length === 1) return this.map.setView([points[0].lat, points[0].lng], 16);
@@ -165,7 +174,7 @@ class NaverEngine extends BaseEngine {
     e.N = naver.maps;
     e.map = new naver.maps.Map(el, { center: new naver.maps.LatLng(SEOUL.lat, SEOUL.lng), zoom: 11, zoomControl: true, zoomControlOptions: { position: naver.maps.Position.TOP_RIGHT } });
     e.markers = [];
-    naver.maps.Event.addListener(e.map, 'idle', () => e.render());
+    naver.maps.Event.addListener(e.map, 'idle', () => { e.render(); e.onView(e.bounds()); });
     e.name = 'naver';
     // 인증 실패는 스크립트 로드 뒤 비동기로 알려진다. 1.5초 안에 오면 기본 지도로 바꾼다.
     await Promise.race([authFailed, new Promise((r) => setTimeout(r, 1500))]);
@@ -203,6 +212,14 @@ class NaverEngine extends BaseEngine {
     if (n - s < 1e-4 && e - w < 1e-4) { this.map.setCenter(new N.LatLng(c.lat, c.lng)); this.map.setZoom(Math.min(this.zoom() + 3, 19)); }
     else this.map.fitBounds(new N.LatLngBounds(new N.LatLng(s, w), new N.LatLng(n, e)), { top: 40, right: 40, bottom: 40, left: 40 });
   }
+  center() { const c = this.map.getCenter(); return { lat: c.lat(), lng: c.lng() }; }
+  showUser(lat, lng) {
+    const N = this.N;
+    this.userMarker?.setMap(null);
+    this.userMarker = new N.Marker({ position: new N.LatLng(lat, lng), map: this.map, zIndex: 2000, icon: { content: '<div class="me-dot" aria-label="내 위치"></div>', anchor: new N.Point(9, 9) } });
+    this.map.setCenter(new N.LatLng(lat, lng));
+    if (this.zoom() < 14) this.map.setZoom(14);
+  }
   focus(p) {
     const N = this.N;
     this.map.setCenter(new N.LatLng(p.lat, p.lng));
@@ -220,10 +237,10 @@ class NaverEngine extends BaseEngine {
   invalidate() { this.map.autoResize?.(); }
 }
 
-export async function createMap(el, { clientId, onSelect, onNote, tiles = true }) {
+export async function createMap(el, { clientId, onSelect, onNote, onView, tiles = true }) {
   if (clientId) {
     try {
-      return await NaverEngine.create(el, { clientId, onSelect });
+      return await NaverEngine.create(el, { clientId, onSelect, onView });
     } catch (err) {
       el.innerHTML = '';
       onNote?.(`네이버 지도를 불러오지 못해 기본 지도로 표시합니다. (${err.message})`);
@@ -232,7 +249,7 @@ export async function createMap(el, { clientId, onSelect, onNote, tiles = true }
     if (tiles) onNote?.('네이버 지도 Client ID가 설정되지 않아 기본 지도(OpenStreetMap)로 표시합니다. 각 식당은 ‘네이버지도에서 보기’로 열 수 있습니다.');
   }
   try {
-    return await LeafletEngine.create(el, { onSelect, tiles });
+    return await LeafletEngine.create(el, { onSelect, onView, tiles });
   } catch (err) {
     onNote?.('지도를 불러오지 못했습니다. 목록과 네이버지도 링크는 그대로 쓸 수 있습니다.');
     return null;

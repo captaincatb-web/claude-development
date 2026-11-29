@@ -53,19 +53,27 @@ export default {
   id: 'lifemaster',
   minCount: 1,
   scope: '서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 회차만',
-  async fetch({ fetchText, log, today, prev, maxPages = 2 }) {
+  async fetch({ fetchText, log, today, prev, maxPages = 2, probe = 25 }) {
     const prevRecords = prev?.records || [];
     const known = new Set(prevRecords.map((r) => r.badge?.boardNo).filter(Boolean));
     const posts = [];
     for (let page = 1; page <= maxPages; page++) {
-      const list = parseBoardList(await fetchText(LIST + page));
+      let list = [];
+      try { list = parseBoardList(await fetchText(LIST + page)); } catch (e) { log(`lifemaster 목록 ${page}쪽 실패: ${e.message}`); }
       if (!list.length) break;
       posts.push(...list);
     }
-    if (!posts.length) throw new Error('게시판 목록을 읽지 못함');
+    // 목록이 스크립트로 그려져 링크를 못 읽으면, 마지막으로 아는 게시물 번호 다음 번호를 직접 열어 본다.
+    if (!posts.length) {
+      const maxKnown = Math.max(0, ...[...known].map(Number));
+      if (!maxKnown) throw new Error('게시판 목록을 읽지 못함');
+      for (let n = maxKnown + 1; n <= maxKnown + probe; n++) posts.push({ boardNo: String(n), episode: null, title: '' });
+    }
     const fresh = posts.filter((p) => !known.has(p.boardNo));
     log(`lifemaster: 게시물 ${posts.length}건 중 새 게시물 ${fresh.length}건`);
-    const parsed = await mapLimit(fresh, 2, async (p) => ({ p, d: parsePost(await fetchText(POST + p.boardNo)) }));
+    const parsed = (await mapLimit(fresh, 2, async (p) => {
+      try { return { p, d: parsePost(await fetchText(POST + p.boardNo)) }; } catch (e) { log(`lifemaster 게시물 ${p.boardNo} 실패: ${e.message}`); return null; }
+    })).filter((x) => x && (x.d.episode || x.p.episode));
     const added = [];
     for (const { p, d } of parsed) {
       const episode = d.episode || p.episode;

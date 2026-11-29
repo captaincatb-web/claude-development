@@ -1,39 +1,39 @@
 {
- "generatedAt": "2026-11-24",
+ "generatedAt": "2026-11-30",
  "totals": {
-  "restaurants": 120,
-  "onMap": 93,
-  "noCoord": 27,
+  "restaurants": 221,
+  "onMap": 180,
+  "noCoord": 41,
   "multiBadge": 2,
-  "retired": 0
+  "retired": 2
  },
  "guides": {
   "michelin": {
    "label": "미쉐린 가이드",
-   "restaurants": 93,
+   "restaurants": 184,
    "bySido": {
-    "서울": 93,
+    "서울": 184,
     "경기": 0
    },
-   "onMap": 93,
+   "onMap": 180,
    "asOf": {
-    "from": "2025-08-21",
-    "to": "2026-11-22"
+    "from": "2026-11-29",
+    "to": "2026-11-29"
    },
    "status": "ok",
-   "lastAttempt": "2026-11-24",
-   "lastSuccess": "2026-11-24",
-   "note": "초기 자료: 미쉐린 가이드 공식 사이트의 서울 2026 셀렉션(빕 구르망 51곳, 스타 42곳) 레스토랑 페이지에서 주소·좌표 확인",
+   "lastAttempt": "2026-11-29",
+   "lastSuccess": "2026-11-29",
+   "note": "미쉐린 가이드 공식 사이트 서울 셀렉션(2026-11-29 목록 기준): 스타 41곳, 빕 구르망 51곳, 선정 92곳",
    "scope": "서울(미쉐린 가이드 서울 & 부산). 경기도는 미쉐린 가이드 발간 지역이 아님",
    "sourceUrls": [
     "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
-    "https://guide.michelin.com/kr/ko/article/michelin-guide-ceremony/all-the-stars-michelin-guide-seoul-busan-2026",
-    "https://guide.michelin.com/kr/ko/article/michelin-guide-ceremony/korea-bib-gourmand-2026"
+    "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/1-star-michelin",
+    "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/the-plate-michelin"
    ],
    "missing": [
     "미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음",
-    "미쉐린 \"선정(플레이트)\" 레스토랑은 아직 미수록, 스타·빕 구르망만 수록",
-    "12곳(할매집·맷돌·니시무라멘·미필담·진중 우육면관·가겐·고료리 켄·기와강·뛰뚜아멍·레귬·빈호·소설한남)은 2026 목록 수록은 확인했지만 주소·좌표 페이지는 2026년 3월 발표 이전 사본으로 확인 — 다음 갱신 때 재확인"
+    "일부 레스토랑은 목록 수록은 2026-11-29에 확인했지만 주소·좌표 페이지는 그 이전 사본(상세의 페이지 확인일 참고)",
+    "미쉐린 좌표가 주소의 구와 맞지 않는 곳은 좌표를 쓰지 않고 목록에만 표시"
    ]
   },
   "bluer": {
@@ -59,20 +59,20 @@
   },
   "lifemaster": {
    "label": "SBS 생활의 달인",
-   "restaurants": 25,
+   "restaurants": 35,
    "bySido": {
-    "서울": 21,
-    "경기": 4
+    "서울": 30,
+    "경기": 5
    },
    "onMap": 1,
    "asOf": {
     "from": "2026-11-24",
-    "to": "2026-11-24"
+    "to": "2026-11-29"
    },
    "status": "ok",
-   "lastAttempt": "2026-11-24",
-   "lastSuccess": "2026-11-24",
-   "note": "초기 자료: SBS 생활의 달인 공식 방송정보 게시판 1041~1054회의 방송협조 주소(서울·경기 음식점)",
+   "lastAttempt": "2026-11-29",
+   "lastSuccess": "2026-11-29",
+   "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)",
    "scope": "서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 회차만",
    "sourceUrls": [
     "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list"
@@ -80,7 +80,8 @@
    "missing": [
     "SBS 공식 방송정보 게시판에서 주소가 공개된 회차만 수록(초기 회차 대부분 미수록)",
     "좌표를 제공하지 않아 지도 핀 없이 목록·네이버지도 검색으로만 표시",
-    "1040회 이전 회차, 1044·1046·1051회(서울·경기 음식점 없음), 1055회 이후는 다음 갱신 때 추가"
+    "1036~1038회는 게시물 본문을 열지 못해 미수록, 1034회 이전 회차는 다음 갱신 때 확인",
+    "1035회 미락제면(용인)은 게시물 주소에 번지가 없어 제외"
    ]
   },
   "baeknyeon": {
@@ -110,5 +111,42 @@
    ]
   }
  },
- "review": []
+ "review": [
+  {
+   "type": "coord-outside-address",
+   "id": "gm-5da9c2c5",
+   "name": "삼청동 수제비",
+   "source": "michelin",
+   "lat": 37.58449,
+   "lng": 126.89189,
+   "note": "michelin 좌표가 종로구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-41c05ee8",
+   "name": "소바쥬",
+   "source": "michelin",
+   "lat": 37.54126,
+   "lng": 126.94629,
+   "note": "michelin 좌표가 강남구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-a5b5489e",
+   "name": "역전회관",
+   "source": "michelin",
+   "lat": 37.566,
+   "lng": 126.947,
+   "note": "michelin 좌표가 마포구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-f39f7bc1",
+   "name": "오부이용",
+   "source": "michelin",
+   "lat": 37.5311165,
+   "lng": 127.0073647,
+   "note": "michelin 좌표가 성동구 밖이라 지도 핀에서 제외"
+  }
+ ]
 }

@@ -15,7 +15,10 @@ test('정상 데이터는 통과', () => {
 });
 
 test('좌표가 주소의 시군구와 맞지 않으면 거부(추정·오입력 좌표 차단)', () => {
-  const r = validateDataset(ds([rec({ lat: 37.2636, lng: 127.0286 })]));
+  const d = ds([rec()]);
+  d.restaurants[0].lat = 37.2636; // 수원 좌표를 중구 식당에 직접 넣은 경우
+  d.restaurants[0].lng = 127.0286;
+  const r = validateDataset(d);
   assert.equal(r.ok, false);
   assert.match(r.errors[0], /범위 밖/);
 });

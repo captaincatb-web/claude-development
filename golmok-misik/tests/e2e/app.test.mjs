@@ -27,8 +27,8 @@ after(async () => {
   server?.close();
 });
 
-async function open({ viewport = { width: 1280, height: 860 }, query = '', setup } = {}) {
-  const ctx = await browser.newContext({ viewport });
+async function open({ viewport = { width: 1280, height: 860 }, query = '', setup, ctxOpts = {} } = {}) {
+  const ctx = await browser.newContext({ viewport, ...ctxOpts });
   const page = await ctx.newPage();
   const errors = [];
   page.on('pageerror', (e) => errors.push(e.message));
@@ -207,4 +207,35 @@ test('타일 없이도 행정구역·하천·도로 지도를 그리고, 지역�
   await page.selectOption('#sigungu', '강남구');
   assert.match(await page.locator('#curated a').getAttribute('href'), /naver\.me\/GctQNDXb/);
   await ctx.close();
+});
+
+test('정렬·지도 범위만 보기·내 위치·공유 링크·주소 복사', async () => {
+  const { page, ctx } = await open({ ctxOpts: { geolocation: { latitude: 37.5797, longitude: 126.9709 }, permissions: ['geolocation', 'clipboard-read', 'clipboard-write'] } });
+  // 이름순
+  await page.selectOption('#sort', 'name');
+  const names = await cardNames(page);
+  assert.ok(names[0].localeCompare(names[1], 'ko') <= 0);
+  // 내 위치(통인동) → 가까운 순, 내 위치 점 표시
+  await page.click('#locate');
+  await page.waitForFunction(() => document.querySelector('#sort').value === 'distance' && document.querySelector('.me-dot'));
+  assert.ok(['용금옥', '호라파'].includes((await cardNames(page))[0]));
+  // 지도 범위만 보기: 목록이 지도에 보이는 곳으로 줄어든다
+  const before = DATA.restaurants.length;
+  await page.check('#inView');
+  await page.waitForFunction(() => /지도 범위 안/.test(document.querySelector('#count').textContent));
+  const inView = Number((await page.locator('#count b').textContent()));
+  assert.ok(inView > 0 && inView < before, `${inView} < ${before}`);
+  await page.uncheck('#inView');
+  // 공유 링크: 상세를 열면 주소에 #r-ID, 그 주소로 들어오면 바로 열림
+  await page.locator('.card[data-id] .open').first().click();
+  const hash = await page.evaluate(() => location.hash);
+  assert.match(hash, /^#r-gm-[0-9a-f]{8}$/);
+  const name = await page.locator('#detailName').textContent();
+  await page.click('#detail [data-copy]');
+  await page.waitForFunction(() => /복사됨|선택됨/.test(document.querySelector('#detail [data-copy]').textContent));
+  await ctx.close();
+  const again = await open({ query: hash });
+  await again.page.waitForSelector('#detail:not([hidden])');
+  assert.equal(await again.page.locator('#detailName').textContent(), name);
+  await again.ctx.close();
 });

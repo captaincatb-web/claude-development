@@ -13,7 +13,7 @@ function isHttpsUrl(u) {
 }
 
 // 배포 전에 데이터 전체를 검사한다. errors가 하나라도 있으면 반영하지 않는다.
-export function validateDataset(data, previous = null) {
+export function validateDataset(data, previous = null, { coordCheck = null } = {}) {
   const errors = [];
   const warnings = [];
   const list = data?.restaurants;
@@ -34,7 +34,7 @@ export function validateDataset(data, previous = null) {
     const hasLat = r.lat !== null && r.lat !== undefined;
     const hasLng = r.lng !== null && r.lng !== undefined;
     if (hasLat !== hasLng) errors.push(`${tag}: 위도·경도 중 하나만 있음`);
-    if (hasLat && hasLng && !coordFitsRegion(r.sido, r.sigungu, r.lat, r.lng)) errors.push(`${tag}: 좌표가 ${r.sido} ${r.sigungu} 범위 밖 (${r.lat}, ${r.lng})`);
+    if (hasLat && hasLng && (coordCheck?.(r.sido, r.sigungu, r.lat, r.lng) === false || !coordFitsRegion(r.sido, r.sigungu, r.lat, r.lng))) errors.push(`${tag}: 좌표가 ${r.sido} ${r.sigungu} 범위 밖 (${r.lat}, ${r.lng})`);
     if (hasLat && !r.coordSource) errors.push(`${tag}: 좌표 출처 없음`);
     if (!Array.isArray(r.badges) || !r.badges.length) errors.push(`${tag}: 가이드 배지 없음`);
     for (const b of r.badges || []) {

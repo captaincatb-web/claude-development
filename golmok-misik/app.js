@@ -1,6 +1,6 @@
 import { GUIDES, GUIDE_ORDER, badgeText } from './lib/guides.js';
 import { REGIONS, sigunguList } from './lib/regions.js';
-import { filterRestaurants, sortRestaurants, haystack } from './lib/search.js';
+import { filterRestaurants, sortRestaurants, haystack, inBounds } from './lib/search.js';
 import { naverMapUrl } from './lib/links.js';
 import { loadFavorites, saveFavorites, toggleFavorite, resolveFavorites } from './lib/favorites.js';
 import { createMap } from './map.js';
@@ -25,6 +25,10 @@ const state = {
   selected: null,
   map: null,
   filtered: [],
+  sort: 'rank',
+  inView: false,
+  viewBounds: null,
+  origin: null,
 };
 
 let storage = null;
@@ -40,7 +44,7 @@ function badgesHtml(r) {
   const seen = new Set();
   return r.badges
     .filter((b) => (seen.has(b.guide + (b.episode || '')) ? false : seen.add(b.guide + (b.episode || ''))))
-    .map((b) => `<span class="badge b-${b.guide}">${esc(badgeText(b))}</span>`)
+    .map((b) => `<span class="badge b-${b.guide}${b.distinction === 'selected' ? ' plate' : ''}">${esc(badgeText(b))}</span>`)
     .join('');
 }
 function place(r) {
@@ -83,14 +87,16 @@ function ghostCardHtml(item) {
   </li>`;
 }
 
-function applyFilters({ fit = false } = {}) {
+function applyFilters({ fit = false, skipMap = false } = {}) {
   const favSet = new Set(Object.keys(state.favs));
-  state.filtered = sortRestaurants(
-    filterRestaurants(state.data.restaurants, { q: state.q, sido: state.sido, sigungu: state.sigungu, guides: state.guides, favoritesOnly: state.favoritesOnly, favorites: favSet }),
-  );
+  const matched = filterRestaurants(state.data.restaurants, { q: state.q, sido: state.sido, sigungu: state.sigungu, guides: state.guides, favoritesOnly: state.favoritesOnly, favorites: favSet });
+  const origin = state.origin || (state.sort === 'distance' ? state.map?.center?.() : null);
+  state.filtered = sortRestaurants(state.inView && state.viewBounds ? matched.filter((r) => inBounds(r, state.viewBounds)) : matched, state.sort, origin);
   const list = state.filtered;
-  const onMap = list.filter((r) => r.lat != null);
-  $('#count').innerHTML = `<b>${list.length}</b>곳 · 지도 표시 ${onMap.length}곳 · 위치 미확인 ${list.length - onMap.length}곳`;
+  const onMap = matched.filter((r) => r.lat != null);
+  $('#count').innerHTML = state.inView
+    ? `지도 범위 안 <b>${list.length}</b>곳`
+    : `<b>${list.length}</b>곳 · 지도 표시 ${onMap.length}곳 · 위치 미확인 ${list.length - onMap.length}곳`;
   const cl = curatedLink(state.sido, state.sigungu);
   $('#curated').innerHTML = `함께 보기 <a href="${cl.url}" target="_blank" rel="noopener">${CURATED.name} · ${esc(cl.label)}</a><span>네이버지도 저장 목록</span>`;
   let html = list.slice(0, state.shown).map(cardHtml).join('');
@@ -102,7 +108,7 @@ function applyFilters({ fit = false } = {}) {
   $('#more').hidden = list.length <= state.shown;
   $('#empty').hidden = Boolean(html);
   renderChips();
-  if (state.map) {
+  if (state.map && !skipMap) {
     state.map.setPoints(onMap.map((r) => ({ id: r.id, lat: r.lat, lng: r.lng, name: r.name, color: GUIDES[topGuide(r)]?.color, guides: guideCount(r) })));
     if (fit) state.map.fit(onMap);
   }
@@ -118,6 +124,7 @@ function sourceItem(b) {
   }
   if (b.year && b.guide !== 'michelin') bits.push(`${b.year}년 선정`);
   bits.push(`확인일 ${b.checkedAt}`);
+  if (b.pageCheckedAt && b.pageCheckedAt !== b.checkedAt) bits.push(`주소·좌표 페이지 ${b.pageCheckedAt}`);
   const ev = (b.evidenceUrls || []).map((u, i) => ` · <a href="${esc(u)}" target="_blank" rel="noopener">보조 자료${i + 1}</a>`).join('');
   return `<li><span class="badge b-${b.guide}">${esc(badgeText(b))}</span>
     <div><a href="${esc(b.sourceUrl)}" target="_blank" rel="noopener">${esc(g.long)} 출처 보기</a>${ev}</div>
@@ -140,7 +147,7 @@ function openDetail(id, from) {
     </div>
     <dl>
       ${r.menu?.length ? `<dt>메뉴</dt><dd>${esc(r.menu.join(', '))}</dd>` : ''}
-      <dt>주소</dt><dd>${esc(r.roadAddress || r.jibunAddress)}${r.roadAddress && r.jibunAddress ? `<br><span style="color:var(--muted)">지번 ${esc(r.jibunAddress)}</span>` : ''}</dd>
+      <dt>주소</dt><dd><span id="addrText">${esc(r.roadAddress || r.jibunAddress)}</span><button type="button" class="copy" data-copy>복사</button>${r.roadAddress && r.jibunAddress ? `<br><span style="color:var(--muted)">지번 ${esc(r.jibunAddress)}</span>` : ''}</dd>
       <dt>지역</dt><dd>${esc(r.sido === '서울' ? '서울특별시' : '경기도')} ${esc(place(r))}</dd>
       ${r.addressHistory?.length ? `<dt>이전 주소</dt><dd>${r.addressHistory.map((h) => esc(h.address)).join('<br>')}</dd>` : ''}
     </dl>
@@ -161,10 +168,13 @@ function openDetail(id, from) {
   if (state.map && r.lat != null) state.map.select(id, { pan: from !== 'map' });
   else state.map?.select(null, { pan: false });
   if (from !== 'map') d.querySelector('[data-close-detail]')?.focus({ preventScroll: true });
+  try { history.replaceState(null, '', `#r-${id}`); } catch { /* 일부 보기 화면은 주소를 못 바꿈 */ }
+  if (window.innerWidth < 900 && r.lat != null) window.scrollTo({ top: 0, behavior: 'smooth' });
 }
 
 function closeDetail() {
   $('#detail').hidden = true;
+  try { history.replaceState(null, '', location.pathname + location.search); } catch { /* 무시 */ }
   const id = state.selected;
   state.selected = null;
   state.map?.select(null, { pan: false });
@@ -206,7 +216,7 @@ function renderCoverage() {
     <section class="cov" style="margin-top:10px"><h3>함께 보는 지도</h3>
       <div style="font-size:13px"><a href="${CURATED.home}" target="_blank" rel="noopener">${CURATED.name}</a> (${CURATED.owner}님 네이버지도 공개 리스트) · <a href="${CURATED.publicList}" target="_blank" rel="noopener">공개 리스트</a></div>
       <ul><li>개인이 만든 네이버지도 저장 목록이라 장소 목록은 로그인한 네이버 화면에서만 열립니다. 골목미식 데이터에는 합치지 않고 지역별 바로가기로만 연결합니다.</li></ul></section>
-    ${m.review?.length ? `<p style="font-size:13px;color:var(--muted);margin-top:12px">검토 대기 ${m.review.length}건(도로명/지번 대조, 좌표 불일치 등)은 자동 병합하지 않았습니다.</p>` : ''}`;
+    ${m.review?.length ? `<section class="cov" style="margin-top:10px"><h3>검토 대기 ${m.review.length}건</h3><ul>${m.review.map((x) => `<li>${esc(x.name || '')}: ${esc(x.note || (x.type === 'coord-mismatch' ? `출처끼리 좌표가 ${x.distanceM}m 다름` : x.type))}</li>`).join('')}</ul></section>` : ''}`;
 }
 
 function fillSigungu() {
@@ -250,11 +260,36 @@ function bind() {
     const fav = e.target.closest('[data-fav-id]');
     if (fav) return toggleFav(fav.dataset.favId);
     if (e.target.closest('[data-close-detail]')) closeDetail();
+    const cp = e.target.closest('[data-copy]');
+    if (cp) {
+      const text = $('#addrText')?.textContent || '';
+      const done = () => { cp.textContent = '복사됨'; setTimeout(() => { cp.textContent = '복사'; }, 1500); };
+      navigator.clipboard?.writeText(text).then(done, () => { const range = document.createRange(); range.selectNodeContents($('#addrText')); getSelection().removeAllRanges(); getSelection().addRange(range); cp.textContent = '선택됨'; });
+    }
   });
   document.addEventListener('keydown', (e) => { if (e.key === 'Escape' && !$('#detail').hidden && !$('#coverage').open) closeDetail(); });
   $('#more').addEventListener('click', () => { state.shown += PAGE; applyFilters(); });
+  $('#sort').addEventListener('change', (e) => { state.sort = e.target.value; if (state.sort === 'distance' && !state.origin) locate(true); state.shown = PAGE; applyFilters(); });
+  $('#inView').addEventListener('change', (e) => { state.inView = e.target.checked; state.viewBounds = state.viewBounds || state.map?.bounds?.(); state.shown = PAGE; applyFilters({ skipMap: true }); });
+  $('#locate').addEventListener('click', () => locate(false));
   $('#coverageBtn').addEventListener('click', () => { renderCoverage(); $('#coverage').showModal(); });
   $('#coverage').addEventListener('click', (e) => { if (e.target.closest('[data-close]') || e.target === e.currentTarget) $('#coverage').close(); });
+}
+
+function locate(quiet) {
+  const note = (m) => { const n = $('#mapNote'); n.textContent = m; n.hidden = false; setTimeout(() => { n.hidden = true; }, 6000); };
+  if (!navigator.geolocation) { if (!quiet) note('이 브라우저에서는 위치를 확인할 수 없습니다.'); return; }
+  navigator.geolocation.getCurrentPosition(
+    (pos) => {
+      state.origin = { lat: pos.coords.latitude, lng: pos.coords.longitude };
+      state.map?.showUser?.(state.origin.lat, state.origin.lng);
+      state.sort = 'distance';
+      $('#sort').value = 'distance';
+      applyFilters();
+    },
+    () => note(quiet ? '위치 권한이 없어 지도 가운데를 기준으로 가까운 순으로 정렬합니다.' : '위치를 확인하지 못했습니다. 브라우저의 위치 권한을 확인해 주세요.'),
+    { enableHighAccuracy: false, timeout: 8000, maximumAge: 300000 },
+  );
 }
 
 async function loadJson(url) {
@@ -285,10 +320,27 @@ async function main() {
     clientId,
     tiles: window.GOLMOK_CONFIG?.tiles !== false,
     onSelect: (id, from) => openDetail(id, from),
+    onView: (b) => {
+      state.viewBounds = b;
+      if (state.inView || (state.sort === 'distance' && !state.origin)) { clearTimeout(state.viewTimer); state.viewTimer = setTimeout(() => applyFilters({ skipMap: true }), 150); }
+    },
     onNote: (msg) => { const n = $('#mapNote'); n.textContent = msg; n.hidden = false; setTimeout(() => { n.hidden = true; }, 9000); },
   });
   document.documentElement.dataset.mapEngine = state.map?.name || 'none';
-  applyFilters({ fit: true });
+  const target = hashTarget();
+  applyFilters({ fit: !target });
+  if (target) openDetail(target.id, 'link');
+  window.addEventListener('hashchange', () => {
+    const t = hashTarget();
+    if (t && t.id !== state.selected) openDetail(t.id, 'link');
+    else if (!t && !$('#detail').hidden) closeDetail();
+  });
+}
+
+// #r-gm-xxxxxxxx 링크로 식당을 바로 연다. 합쳐진 옛 ID도 따라간다.
+function hashTarget() {
+  const linked = (location.hash.match(/^#r-(gm-[0-9a-f]{8})$/) || [])[1];
+  return linked ? state.byId.get(linked) || state.byId.get(state.data.idAliases?.[linked]) || null : null;
 }
 
 main();

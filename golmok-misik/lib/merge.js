@@ -1,7 +1,7 @@
 // 여러 출처의 레코드를 "같은 지점" 단위로 합치고, 기존 ID를 최대한 유지한다.
 import { parseAddress, splitBranch, normName } from './address.js';
 import { SOURCE_PRIORITY } from './guides.js';
-import { distanceKm } from './regions.js';
+import { distanceKm, coordFitsRegion } from './regions.js';
 
 export function fnv1a(str) {
   let h = 0x811c9dc5;
@@ -49,7 +49,7 @@ export function prepareRecord(rec, aliases) {
   };
 }
 
-export function mergeRecords(records, previous = null, { aliases = {}, today } = {}) {
+export function mergeRecords(records, previous = null, { aliases = {}, today, coordCheck = null } = {}) {
   const report = { excluded: [], added: [], updated: [], addressChanged: [], retired: [], revived: [], merged: [], review: [] };
   const groups = new Map();
   for (const rec of records) {
@@ -109,7 +109,14 @@ export function mergeRecords(records, previous = null, { aliases = {}, today } =
     badges.sort((a, b) => prio(a.guide) - prio(b.guide) || String(a.sourceKey).localeCompare(String(b.sourceKey)));
 
     // 좌표: 출처가 좌표를 준 경우만 사용. 서로 150m 이상 다르면 검토 대상으로 남긴다.
-    const withCoord = items.filter((p) => typeof p.rec.lat === 'number' && typeof p.rec.lng === 'number');
+    // 출처 좌표라도 주소의 시·군·구와 맞지 않으면 쓰지 않는다(출처 쪽 핀 오류). 대신 검토 목록에 남긴다.
+    const withCoord = items.filter((p) => {
+      if (typeof p.rec.lat !== 'number' || typeof p.rec.lng !== 'number') return false;
+      const exact = coordCheck ? coordCheck(head.sido, head.sigungu, p.rec.lat, p.rec.lng) : null;
+      if (exact === true || (exact === null && coordFitsRegion(head.sido, head.sigungu, p.rec.lat, p.rec.lng))) return true;
+      report.review.push({ type: 'coord-outside-address', id, name: head.base, source: p.rec.source, lat: p.rec.lat, lng: p.rec.lng, note: `${p.rec.source} 좌표가 ${head.sigungu} 밖이라 지도 핀에서 제외` });
+      return false;
+    });
     let lat = null;
     let lng = null;
     let coordSource = null;
