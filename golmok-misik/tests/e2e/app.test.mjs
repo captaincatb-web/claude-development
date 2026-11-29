@@ -193,3 +193,18 @@ test('자료 현황 창에 가이드별 수록 건수·기준일·미확보 범�
   await page.click('#coverage [data-close]');
   await ctx.close();
 });
+
+test('타일 없이도 행정구역·하천·도로 지도를 그리고, 지역에 맞는 외부 지도 바로가기를 보여 준다', async () => {
+  const { page, ctx } = await open({ setup: (p) => p.route('**/config.js', (r) => r.fulfill({ body: "window.GOLMOK_CONFIG={naverMapsClientId:'',tiles:false};", contentType: 'text/javascript' })) });
+  await page.waitForFunction(() => document.querySelectorAll('.leaflet-basemap-pane path').length > 50);
+  assert.equal(await page.locator('.leaflet-tile').count(), 0, '외부 타일 요청 없음');
+  assert.ok((await page.locator('.map-label', { hasText: '마포구' }).count()) === 1);
+  assert.equal(await mapTotal(page), onMapTotal);
+  assert.match(await page.locator('#curated a').getAttribute('href'), /naver\.me\/FWT5eAul/);
+  await page.selectOption('#sido', '경기');
+  assert.match(await page.locator('#curated a').getAttribute('href'), /naver\.me\/xxo1AfsZ/);
+  await page.selectOption('#sido', '서울');
+  await page.selectOption('#sigungu', '강남구');
+  assert.match(await page.locator('#curated a').getAttribute('href'), /naver\.me\/GctQNDXb/);
+  await ctx.close();
+});

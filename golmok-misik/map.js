@@ -52,6 +52,49 @@ class BaseEngine {
   }
 }
 
+// 행정구역(통계청 2018)·하천·도로(Natural Earth) GeoJSON으로 그리는 기본 지도
+async function addVectorBasemap(e) {
+  const L = e.L;
+  const css = getComputedStyle(document.documentElement);
+  const v = (n) => css.getPropertyValue(n).trim();
+  const get = async (f) => (await fetch(new URL(`./data/basemap/${f}`, import.meta.url))).json();
+  const [districts, rivers, roads] = await Promise.all([get('districts.json'), get('rivers.json'), get('roads.json')]);
+  e.map.createPane('basemap').style.zIndex = 150;
+  e.map.createPane('basemapLabels').style.zIndex = 160;
+  const pane = { pane: 'basemap', interactive: false };
+  L.geoJSON(districts, { ...pane, style: (f) => ({ color: v('--map-line'), weight: f.properties.sido === '서울' ? 1 : 0.8, fillColor: f.properties.sido === '인천' ? v('--map-land-2') : v('--map-land'), fillOpacity: 1 }) }).addTo(e.map);
+  L.geoJSON(roads, { ...pane, style: () => ({ color: v('--map-road'), weight: 1.6, opacity: 0.9 }) }).addTo(e.map);
+  L.geoJSON(rivers, { ...pane, style: (f) => ({ color: v('--map-water'), weight: f.properties.name === 'Han' ? 7 : 4, opacity: 1, lineCap: 'round' }) }).addTo(e.map);
+  // 이름표: 서울은 구, 경기는 시·군 단위(일반구는 묶어서 한 번만)
+  const groups = new Map();
+  for (const f of districts.features) {
+    const p = f.properties;
+    if (p.sido === '인천') continue;
+    const key = p.name;
+    const g = groups.get(key) || { sido: p.sido, name: p.name, pts: [] };
+    for (const poly of f.geometry.coordinates) for (const [x, y] of poly[0]) g.pts.push([y, x]);
+    groups.set(key, g);
+  }
+  const seoulLabels = L.layerGroup();
+  const ggLabels = L.layerGroup();
+  for (const g of groups.values()) {
+    const lats = g.pts.map((p) => p[0]);
+    const lngs = g.pts.map((p) => p[1]);
+    const c = [(Math.min(...lats) + Math.max(...lats)) / 2, (Math.min(...lngs) + Math.max(...lngs)) / 2];
+    const m = L.marker(c, { pane: 'basemapLabels', interactive: false, keyboard: false, icon: L.divIcon({ className: '', iconSize: [0, 0], html: `<div class="map-label${g.sido === '경기' ? ' city' : ''}">${g.name.replace(/(시|군)$/, '')}</div>` }) });
+    (g.sido === '서울' ? seoulLabels : ggLabels).addLayer(m);
+  }
+  const syncLabels = () => {
+    const z = e.map.getZoom();
+    const show = (layer, on) => (on ? layer.addTo(e.map) : layer.remove());
+    show(ggLabels, z >= 9 && z <= 13);
+    show(seoulLabels, z >= 11 && z <= 15);
+  };
+  e.map.on('zoomend', syncLabels);
+  syncLabels();
+  e.map.attributionControl.addAttribution('행정구역 © 통계청(KOSTAT) · 하천·도로 Natural Earth');
+}
+
 class LeafletEngine extends BaseEngine {
   static async create(el, opts) {
     if (!window.L) await loadScript(new URL('./vendor/leaflet/leaflet.js', import.meta.url).href, 10000);
@@ -59,11 +102,15 @@ class LeafletEngine extends BaseEngine {
     if (!L) throw new Error('Leaflet 없음');
     const e = new LeafletEngine(el, opts);
     e.L = L;
-    e.map = L.map(el, { zoomControl: true, attributionControl: true }).setView([SEOUL.lat, SEOUL.lng], 11);
-    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
-      maxZoom: 19,
-      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
-    }).addTo(e.map);
+    e.map = L.map(el, { zoomControl: true, attributionControl: true, minZoom: 8, maxZoom: 19 }).setView([SEOUL.lat, SEOUL.lng], 11);
+    // 함께 실린 행정구역·하천·도로 지도를 타일 아래에 깔아 둔다. 타일을 못 불러오는 환경에서도 지도가 보인다.
+    await addVectorBasemap(e).catch(() => {});
+    if (opts.tiles !== false) {
+      L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+        maxZoom: 19,
+        attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>',
+      }).addTo(e.map);
+    }
     e.layer = L.layerGroup().addTo(e.map);
     e.map.on('moveend zoomend', () => e.render());
     e.name = 'leaflet';
@@ -173,7 +220,7 @@ class NaverEngine extends BaseEngine {
   invalidate() { this.map.autoResize?.(); }
 }
 
-export async function createMap(el, { clientId, onSelect, onNote }) {
+export async function createMap(el, { clientId, onSelect, onNote, tiles = true }) {
   if (clientId) {
     try {
       return await NaverEngine.create(el, { clientId, onSelect });
@@ -182,10 +229,10 @@ export async function createMap(el, { clientId, onSelect, onNote }) {
       onNote?.(`네이버 지도를 불러오지 못해 기본 지도로 표시합니다. (${err.message})`);
     }
   } else {
-    onNote?.('네이버 지도 Client ID가 설정되지 않아 기본 지도(OpenStreetMap)로 표시합니다. 각 식당은 ‘네이버지도에서 보기’로 열 수 있습니다.');
+    if (tiles) onNote?.('네이버 지도 Client ID가 설정되지 않아 기본 지도(OpenStreetMap)로 표시합니다. 각 식당은 ‘네이버지도에서 보기’로 열 수 있습니다.');
   }
   try {
-    return await LeafletEngine.create(el, { onSelect });
+    return await LeafletEngine.create(el, { onSelect, tiles });
   } catch (err) {
     onNote?.('지도를 불러오지 못했습니다. 목록과 네이버지도 링크는 그대로 쓸 수 있습니다.');
     return null;

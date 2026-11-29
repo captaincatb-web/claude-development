@@ -23,7 +23,7 @@ Node.js 20 이상이면 됩니다. 설치할 의존성은 없습니다(Leaflet�
 
 ## 네이버 지도 설정 (NAVER Maps JavaScript API v3)
 
-Client ID가 없어도 기본 지도(OpenStreetMap)로 탐색할 수 있고, 각 식당은 `네이버지도에서 보기`로 열 수 있습니다.
+Client ID가 없어도 기본 지도로 탐색할 수 있습니다. 기본 지도는 OpenStreetMap 타일 아래에 행정구역(통계청 2018)·하천·도로(Natural Earth) 지도를 함께 깔아 두어, 타일을 못 불러오는 곳(claude.ai 미리보기 등)에서도 지도가 보입니다. `config.js`의 `tiles: false`로 타일을 끌 수 있습니다. 또, 각 식당은 `네이버지도에서 보기`로 열 수 있습니다.
 앱 안의 지도를 네이버 지도로 바꾸려면:
 
 1. [네이버 클라우드 플랫폼 콘솔](https://console.ncloud.com) → **Services → Application Services → Maps**
@@ -83,6 +83,11 @@ data/
 - 새 ID는 상호+주소 키의 해시라, 같은 자료로 몇 번을 돌려도 같은 ID가 나옵니다.
 - 기존 골목미식 데이터가 있으면 `data/restaurants.json` 자리에 두고 갱신을 돌리면 됩니다. 위 규칙대로 기존 ID를 이어받습니다.
 
+### 함께 보는 지도: 조선팔도맛집지도
+
+josunclass님이 네이버지도 저장 목록으로 만든 [조선팔도맛집지도](https://litt.ly/josunclass_map)를 목록 위 `함께 보기`와 자료 현황 창에서 지역별로 연결합니다(`lib/curated.js`).
+이 저장 목록은 로그인한 네이버 화면에서만 장소가 열리고 개인의 큐레이션이라, 골목미식 데이터에는 합치지 않았습니다. 장소 목록을 받아 합치려면 운영자의 허락과 함께 `data/imports/`에 상호·주소 목록을 넣어 출처로 추가하면 됩니다.
+
 ## 데이터 갱신
 
 ### 바로 갱신(수동)
@@ -126,7 +131,7 @@ GitHub의 예약 실행은 이 워크플로 파일이 **기본 브랜치에 있�
 
 ```bash
 npm test          # 단위 테스트 41개: 주소 정규화, 병합, 검사, 갱신 파이프라인, 검색·클러스터·즐겨찾기, 출처 파서, 초기 데이터
-npm run test:e2e  # 브라우저 테스트 9개(Playwright 필요: npm i -D playwright && npx playwright install chromium)
+npm run test:e2e  # 브라우저 테스트 10개(Playwright 필요: npm i -D playwright && npx playwright install chromium)
 ```
 
 브라우저 테스트는 외부 네트워크 없이 돌도록 지도 타일과 네이버 지도 스크립트를 가로채고, 네이버 지도는 `tests/e2e/fake-naver-maps.js` 대역으로 대신합니다.

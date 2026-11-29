@@ -4,6 +4,7 @@ import { filterRestaurants, sortRestaurants, haystack } from './lib/search.js';
 import { naverMapUrl } from './lib/links.js';
 import { loadFavorites, saveFavorites, toggleFavorite, resolveFavorites } from './lib/favorites.js';
 import { createMap } from './map.js';
+import { CURATED, curatedLink } from './lib/curated.js';
 
 const $ = (s) => document.querySelector(s);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
@@ -90,6 +91,8 @@ function applyFilters({ fit = false } = {}) {
   const list = state.filtered;
   const onMap = list.filter((r) => r.lat != null);
   $('#count').innerHTML = `<b>${list.length}</b>곳 · 지도 표시 ${onMap.length}곳 · 위치 미확인 ${list.length - onMap.length}곳`;
+  const cl = curatedLink(state.sido, state.sigungu);
+  $('#curated').innerHTML = `함께 보기 <a href="${cl.url}" target="_blank" rel="noopener">${CURATED.name} · ${esc(cl.label)}</a><span>네이버지도 저장 목록</span>`;
   let html = list.slice(0, state.shown).map(cardHtml).join('');
   if (state.favoritesOnly) {
     const { items } = resolveFavorites(state.favs, state.data);
@@ -200,6 +203,9 @@ function renderCoverage() {
         ${x.sourceUrls?.length ? `<div style="font-size:12.5px;margin-top:6px">${x.sourceUrls.map((u, i) => `<a href="${esc(u)}" target="_blank" rel="noopener">출처 ${i + 1}</a>`).join(' · ')}</div>` : ''}
       </section>`;
     }).join('')}</div>
+    <section class="cov" style="margin-top:10px"><h3>함께 보는 지도</h3>
+      <div style="font-size:13px"><a href="${CURATED.home}" target="_blank" rel="noopener">${CURATED.name}</a> (${CURATED.owner}님 네이버지도 공개 리스트) · <a href="${CURATED.publicList}" target="_blank" rel="noopener">공개 리스트</a></div>
+      <ul><li>개인이 만든 네이버지도 저장 목록이라 장소 목록은 로그인한 네이버 화면에서만 열립니다. 골목미식 데이터에는 합치지 않고 지역별 바로가기로만 연결합니다.</li></ul></section>
     ${m.review?.length ? `<p style="font-size:13px;color:var(--muted);margin-top:12px">검토 대기 ${m.review.length}건(도로명/지번 대조, 좌표 불일치 등)은 자동 병합하지 않았습니다.</p>` : ''}`;
 }
 
@@ -277,6 +283,7 @@ async function main() {
   const clientId = params.get('ncpKeyId') || window.GOLMOK_CONFIG?.naverMapsClientId || '';
   state.map = await createMap($('#map'), {
     clientId,
+    tiles: window.GOLMOK_CONFIG?.tiles !== false,
     onSelect: (id, from) => openDetail(id, from),
     onNote: (msg) => { const n = $('#mapNote'); n.textContent = msg; n.hidden = false; setTimeout(() => { n.hidden = true; }, 9000); },
   });
