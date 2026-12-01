@@ -1,8 +1,8 @@
 {
  "source": "baeknyeon",
  "status": "manual",
- "lastAttempt": "2026-11-24",
- "note": "초기 자료: 공공데이터 파일을 아직 반영하지 못해 백년가게 누리집·발표 자료에서 직접 확인한 4곳만 수록",
+ "lastAttempt": "2026-12-02",
+ "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지",
  "sourceUrls": [
   "https://www.data.go.kr/data/15132695/fileData.do",
   "https://www.sbiz.or.kr/hdst/main/ohndMarketListSmba.do"

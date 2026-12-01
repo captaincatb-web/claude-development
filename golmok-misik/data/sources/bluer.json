@@ -1,8 +1,8 @@
 {
  "source": "bluer",
- "status": "unlicensed",
- "lastAttempt": "2026-11-24",
- "note": "블루리본 데이터 이용 권한 미확보",
+ "status": "manual",
+ "lastAttempt": "2026-12-02",
+ "note": "이용 권한 있는 블루리본 데이터 미제공",
  "sourceUrls": [
   "https://www.bluer.co.kr"
  ],

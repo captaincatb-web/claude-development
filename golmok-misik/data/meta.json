@@ -20,10 +20,10 @@
     "from": "2026-11-29",
     "to": "2026-11-29"
    },
-   "status": "ok",
-   "lastAttempt": "2026-11-29",
+   "status": "failed",
+   "lastAttempt": "2026-12-02",
    "lastSuccess": "2026-11-29",
-   "note": "미쉐린 가이드 공식 사이트 서울 셀렉션(2026-11-29 목록 기준): 스타 41곳, 빕 구르망 51곳, 선정 92곳",
+   "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)",
    "scope": "서울(미쉐린 가이드 서울 & 부산). 경기도는 미쉐린 가이드 발간 지역이 아님",
    "sourceUrls": [
     "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
@@ -45,10 +45,10 @@
    },
    "onMap": 0,
    "asOf": null,
-   "status": "unlicensed",
-   "lastAttempt": "2026-11-24",
+   "status": "manual",
+   "lastAttempt": "2026-12-02",
    "lastSuccess": null,
-   "note": "블루리본 데이터 이용 권한 미확보",
+   "note": "이용 권한 있는 블루리본 데이터 미제공",
    "scope": "이용 권한이 있는 블루리본 데이터를 넣은 경우에만",
    "sourceUrls": [
     "https://www.bluer.co.kr"
@@ -70,12 +70,12 @@
     "to": "2026-11-29"
    },
    "status": "ok",
-   "lastAttempt": "2026-11-29",
-   "lastSuccess": "2026-11-29",
-   "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)",
+   "lastAttempt": "2026-12-02",
+   "lastSuccess": "2026-12-02",
+   "note": null,
    "scope": "서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 회차만",
    "sourceUrls": [
-    "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list"
+    "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1"
    ],
    "missing": [
     "SBS 공식 방송정보 게시판에서 주소가 공개된 회차만 수록(초기 회차 대부분 미수록)",
@@ -97,9 +97,9 @@
     "to": "2026-11-24"
    },
    "status": "manual",
-   "lastAttempt": "2026-11-24",
+   "lastAttempt": "2026-12-02",
    "lastSuccess": null,
-   "note": "초기 자료: 공공데이터 파일을 아직 반영하지 못해 백년가게 누리집·발표 자료에서 직접 확인한 4곳만 수록",
+   "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지",
    "scope": "서울·경기 음식점업 백년가게",
    "sourceUrls": [
     "https://www.data.go.kr/data/15132695/fileData.do",

@@ -1,31 +1,31 @@
 {
- "ranAt": "2026-11-29T15:17:12.315Z",
+ "ranAt": "2026-12-01T18:29:45.284Z",
  "ok": true,
  "changed": false,
  "sources": [
   {
    "id": "michelin",
-   "status": "ok",
+   "status": "failed",
    "records": 184,
-   "note": "미쉐린 가이드 공식 사이트 서울 셀렉션(2026-11-29 목록 기준): 스타 41곳, 빕 구르망 51곳, 선정 92곳"
+   "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)"
   },
   {
    "id": "bluer",
-   "status": "unlicensed",
+   "status": "manual",
    "records": 0,
-   "note": "블루리본 데이터 이용 권한 미확보"
+   "note": "이용 권한 있는 블루리본 데이터 미제공"
   },
   {
    "id": "lifemaster",
    "status": "ok",
    "records": 35,
-   "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)"
+   "note": null
   },
   {
    "id": "baeknyeon",
    "status": "manual",
    "records": 4,
-   "note": "초기 자료: 공공데이터 파일을 아직 반영하지 못해 백년가게 누리집·발표 자료에서 직접 확인한 4곳만 수록"
+   "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지"
   }
  ],
  "errors": [],

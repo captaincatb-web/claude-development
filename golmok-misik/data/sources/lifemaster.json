@@ -1,11 +1,11 @@
 {
  "source": "lifemaster",
  "status": "ok",
- "lastSuccess": "2026-11-29",
- "lastAttempt": "2026-11-29",
- "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)",
+ "lastSuccess": "2026-12-02",
+ "lastAttempt": "2026-12-02",
+ "note": null,
  "sourceUrls": [
-  "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list"
+  "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1"
  ],
  "extraMissing": [
   "1036~1038회는 게시물 본문을 열지 못해 미수록, 1034회 이전 회차는 다음 갱신 때 확인",

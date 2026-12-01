@@ -1,9 +1,9 @@
 {
  "source": "michelin",
- "status": "ok",
+ "status": "failed",
  "lastSuccess": "2026-11-29",
- "lastAttempt": "2026-11-29",
- "note": "미쉐린 가이드 공식 사이트 서울 셀렉션(2026-11-29 목록 기준): 스타 41곳, 빕 구르망 51곳, 선정 92곳",
+ "lastAttempt": "2026-12-02",
+ "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)",
  "sourceUrls": [
   "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
   "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/1-star-michelin",
