@@ -21,7 +21,7 @@
     "to": "2026-11-29"
    },
    "status": "failed",
-   "lastAttempt": "2026-12-08",
+   "lastAttempt": "2026-12-16",
    "lastSuccess": "2026-11-29",
    "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)",
    "scope": "서울(미쉐린 가이드 서울 & 부산). 경기도는 미쉐린 가이드 발간 지역이 아님",
@@ -46,7 +46,7 @@
    "onMap": 0,
    "asOf": null,
    "status": "manual",
-   "lastAttempt": "2026-12-08",
+   "lastAttempt": "2026-12-16",
    "lastSuccess": null,
    "note": "이용 권한 있는 블루리본 데이터 미제공",
    "scope": "이용 권한이 있는 블루리본 데이터를 넣은 경우에만",
@@ -70,8 +70,8 @@
     "to": "2026-11-29"
    },
    "status": "ok",
-   "lastAttempt": "2026-12-08",
-   "lastSuccess": "2026-12-08",
+   "lastAttempt": "2026-12-16",
+   "lastSuccess": "2026-12-16",
    "note": null,
    "scope": "서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 회차만",
    "sourceUrls": [
@@ -97,7 +97,7 @@
     "to": "2026-11-24"
    },
    "status": "manual",
-   "lastAttempt": "2026-12-08",
+   "lastAttempt": "2026-12-16",
    "lastSuccess": null,
    "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지",
    "scope": "서울·경기 음식점업 백년가게",

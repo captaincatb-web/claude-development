@@ -2,7 +2,7 @@
  "source": "michelin",
  "status": "failed",
  "lastSuccess": "2026-11-29",
- "lastAttempt": "2026-12-08",
+ "lastAttempt": "2026-12-16",
  "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)",
  "sourceUrls": [
   "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
