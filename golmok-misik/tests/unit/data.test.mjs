@@ -34,7 +34,7 @@ test('좌표가 없는 곳은 핀 없이(좌표 null) 목록에 남는다', () =
 });
 
 test('자료 현황에 가이드별 건수·기준일·미확보 범위가 있다', () => {
-  for (const g of ['michelin', 'bluer', 'lifemaster', 'baeknyeon']) {
+  for (const g of ['michelin', 'bluer', 'lifemaster', 'baeknyeon', 'avpn']) {
     const x = meta.guides[g];
     assert.equal(typeof x.restaurants, 'number');
     assert.ok(Array.isArray(x.missing) && x.missing.length > 0, `${g} 미확보 범위`);

@@ -950,6 +950,38 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-26b88011",
+   "name": "엘리스 리틀 이태리",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "송파구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 송파구 백제고분로41길 43-21",
+   "jibunAddress": null,
+   "entityKey": "엘리스리틀이태리@서울|송파구|백제고분로41길|43-21",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1251",
+     "memberNo": 1251,
+     "memberSince": "2026-05-28",
+     "year": 2026,
+     "registeredName": "Ellie's Little Italy",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1640-ellie_s_little_italy",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1251 (Ellie's Little Italy), 회원 등록 2026-05-28. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gm-27485523",
    "name": "오스테리아 오르조",
    "branch": null,
@@ -1834,6 +1866,38 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "id": "gm-47408e7b",
+   "name": "볼라레",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "서초구",
+   "gu": null,
+   "dong": "반포동",
+   "roadAddress": null,
+   "jibunAddress": "서울 서초구 반포동 107-2",
+   "entityKey": "볼라레@서울|서초구|반포동|107-2",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:386",
+     "memberNo": 386,
+     "memberSince": "2011-12-20",
+     "year": 2011,
+     "registeredName": "Pizzeria Volare",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/332-pizzeria_volare",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 386 (Pizzeria Volare), 회원 등록 2011-12-20. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gm-479b100a",
    "name": "무구옥",
    "branch": null,
@@ -2694,6 +2758,38 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-698f66fb",
+   "name": "마리오네",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "성동구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 성동구 성수이로12길 15",
+   "jibunAddress": null,
+   "entityKey": "마리오네@서울|성동구|성수이로12길|15",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1051",
+     "memberNo": 1051,
+     "memberSince": "2023-11-14",
+     "year": 2023,
+     "registeredName": "Marione",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1030-marione",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1051 (Marione), 회원 등록 2023-11-14. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gm-6bfb408f",
    "name": "유림면",
    "branch": null,
@@ -2996,6 +3092,38 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-78b5495f",
+   "name": "핏제리아 오",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 동숭길 86 1·2층",
+   "jibunAddress": null,
+   "entityKey": "핏제리아오@서울|종로구|동숭길|86",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1228",
+     "memberNo": 1228,
+     "memberSince": "2025-10-14",
+     "year": 2025,
+     "registeredName": "pizzeria O",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1564-pizzeria_o",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1228 (pizzeria O), 회원 등록 2025-10-14. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gm-7ba26332",
    "name": "무궁화",
    "branch": null,
@@ -3117,6 +3245,38 @@
     }
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-7dda446d",
+   "name": "베라 피자 나폴리",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "용산구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 용산구 이태원로 272",
+   "jibunAddress": null,
+   "entityKey": "베라피자나폴리@서울|용산구|이태원로|272",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:436",
+     "memberNo": 436,
+     "memberSince": "2013-05-10",
+     "year": 2013,
+     "registeredName": "Vera Pizza Napoli",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/382-vera_pizza_napoli",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 436 (Vera Pizza Napoli), 회원 등록 2013-05-10. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "gm-7f18a90f",
@@ -4395,6 +4555,38 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "id": "gm-ace8b72b",
+   "name": "오스테리아 소띠",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "종로구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 종로구 자하문로10길 10-19",
+   "jibunAddress": null,
+   "entityKey": "오스테리아소띠@서울|종로구|자하문로10길|10-19",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1246",
+     "memberNo": 1246,
+     "memberSince": "2026-04-30",
+     "year": 2026,
+     "registeredName": "Osteria Sotti",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1562-osteria_sotti",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1246 (Osteria Sotti), 회원 등록 2026-04-30. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gm-acffb32f",
    "name": "누누타코야끼",
    "branch": null,
@@ -4737,6 +4929,38 @@
    "firstSeen": "2026-11-24"
   },
   {
+   "id": "gm-b5d6e21d",
+   "name": "빠넬로",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "마포구",
+   "gu": null,
+   "dong": "서교동",
+   "roadAddress": null,
+   "jibunAddress": "서울 마포구 서교동 400-22",
+   "entityKey": "빠넬로@서울|마포구|서교동|400-22",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:552",
+     "memberNo": 552,
+     "memberSince": "2015-08-25",
+     "year": 2015,
+     "registeredName": "Panello",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/502-panello",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 552 (Panello), 회원 등록 2015-08-25. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
+  },
+  {
    "id": "gm-b8691764",
    "name": "서령",
    "branch": null,
@@ -4795,6 +5019,38 @@
     }
    ],
    "firstSeen": "2026-11-30"
+  },
+  {
+   "id": "gm-b9f37aa5",
+   "name": "480 그라디",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "강남구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 강남구 도산대로54길 17 1층",
+   "jibunAddress": null,
+   "entityKey": "480그라디@서울|강남구|도산대로54길|17",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1244",
+     "memberNo": 1244,
+     "memberSince": "2026-04-22",
+     "year": 2026,
+     "registeredName": "480 Gradi",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1535-480_gradi",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1244 (480 Gradi), 회원 등록 2026-04-22. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "gm-ba3f7b2b",
@@ -5280,6 +5536,38 @@
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-ccb15db0",
+   "name": "이짜",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "서울",
+   "sigungu": "성동구",
+   "gu": null,
+   "dong": null,
+   "roadAddress": "서울 성동구 광나루로4가길 33",
+   "jibunAddress": null,
+   "entityKey": "이짜@서울|성동구|광나루로4가길|33",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1272",
+     "memberNo": 1272,
+     "memberSince": "2026-09-07",
+     "year": 2026,
+     "registeredName": "Izza",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1589-izza",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1272 (Izza), 회원 등록 2026-09-07. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "gm-ce44f82f",
@@ -6069,6 +6357,38 @@
     }
    ],
    "firstSeen": "2026-11-24"
+  },
+  {
+   "id": "gm-e71e2ce5",
+   "name": "포폴로피자",
+   "branch": null,
+   "menu": [
+    "나폴리 피자"
+   ],
+   "sido": "경기",
+   "sigungu": "고양시",
+   "gu": "일산동구",
+   "dong": null,
+   "roadAddress": "경기 고양시 일산동구 정발산로 43-20 센트럴프라자 102·103호",
+   "jibunAddress": null,
+   "entityKey": "포폴로피자@경기|고양시|일산동구|정발산로|43-20",
+   "lat": null,
+   "lng": null,
+   "coordSource": null,
+   "badges": [
+    {
+     "guide": "avpn",
+     "sourceKey": "avpn:1078",
+     "memberNo": 1078,
+     "memberSince": "2024-04-24",
+     "year": 2024,
+     "registeredName": "Pizzeria del Popolo",
+     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1061-pizzeria_del_popolo",
+     "checkedAt": "2026-12-21",
+     "note": "AVPN 회원 번호 1078 (Pizzeria del Popolo), 회원 등록 2024-04-24. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
+    }
+   ],
+   "firstSeen": "2026-12-21"
   },
   {
    "id": "gm-e7e2ecc2",

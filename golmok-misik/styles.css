@@ -12,6 +12,7 @@
   --bluer: #1f5fbf;
   --lifemaster: #c46a00;
   --baeknyeon: #7a5a2f;
+  --avpn: #0b8a4a;
   --shadow: 0 1px 2px rgb(31 27 22 / 6%), 0 6px 20px rgb(31 27 22 / 8%);
   --radius: 14px;
   --map-bg: #e4e0d8; --map-land: #fbfaf6; --map-land-2: #efece5; --map-line: #c9bfae; --map-water: #a9cbe0; --map-road: #e8b77a; --map-label: #5f564b;
@@ -22,7 +23,7 @@
   :root:not([data-theme="light"]) {
     --bg: #141210; --surface: #1d1a17; --surface-2: #25211d; --ink: #f1ece4; --muted: #a89f94;
     --line: #322d27; --accent: #e0774f; --accent-ink: #1a0f0a; --focus: #7fb0ff;
-    --michelin: #ff5a6e; --bluer: #6fa2ff; --lifemaster: #ffa94d; --baeknyeon: #d2a66a;
+    --michelin: #ff5a6e; --bluer: #6fa2ff; --lifemaster: #ffa94d; --baeknyeon: #d2a66a; --avpn: #4fd38a;
     --shadow: 0 1px 2px rgb(0 0 0 / 40%), 0 6px 20px rgb(0 0 0 / 35%);
     --map-bg: #0f0e0c; --map-land: #23201c; --map-land-2: #1a1815; --map-line: #4a4238; --map-water: #2f5a73; --map-road: #8a6a3e; --map-label: #c9bfb2;
     color-scheme: dark;
@@ -31,7 +32,7 @@
 :root[data-theme="dark"] {
   --bg: #141210; --surface: #1d1a17; --surface-2: #25211d; --ink: #f1ece4; --muted: #a89f94;
   --line: #322d27; --accent: #e0774f; --accent-ink: #1a0f0a; --focus: #7fb0ff;
-  --michelin: #ff5a6e; --bluer: #6fa2ff; --lifemaster: #ffa94d; --baeknyeon: #d2a66a;
+  --michelin: #ff5a6e; --bluer: #6fa2ff; --lifemaster: #ffa94d; --baeknyeon: #d2a66a; --avpn: #4fd38a;
   --map-bg: #0f0e0c; --map-land: #23201c; --map-land-2: #1a1815; --map-line: #4a4238; --map-water: #2f5a73; --map-road: #8a6a3e; --map-label: #c9bfb2;
   color-scheme: dark;
 }
@@ -157,6 +158,7 @@ button, input, select { font: inherit; color: inherit; }
 .b-bluer { --c: var(--bluer); }
 .b-lifemaster { --c: var(--lifemaster); }
 .b-baeknyeon { --c: var(--baeknyeon); }
+.b-avpn { --c: var(--avpn); }
 
 .more { display: block; margin: 14px auto 0; }
 .more, .btn {

@@ -1,5 +1,5 @@
 {
- "ranAt": "2026-12-15T21:06:40.791Z",
+ "ranAt": "2026-12-21T13:43:02.475Z",
  "ok": true,
  "changed": false,
  "sources": [
@@ -26,6 +26,12 @@
    "status": "manual",
    "records": 4,
    "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지"
+  },
+  {
+   "id": "avpn",
+   "status": "ok",
+   "records": 10,
+   "note": "나폴리피자협회(AVPN) 공식 회원 페이지에서 확인한 서울·경기 인증 매장 10곳"
   }
  ],
  "errors": [],
