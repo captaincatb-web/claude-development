@@ -122,7 +122,8 @@ function sourceItem(b) {
     if (b.airDate) bits.push(`방송 ${b.airDate}`);
     else if (b.postedAt) bits.push(`게시 ${b.postedAt}`);
   }
-  if (b.year && b.guide !== 'michelin') bits.push(`${b.year}년 선정`);
+  if (b.guide === 'avpn' && b.memberSince) bits.push(`회원 등록 ${b.memberSince} · 회원 번호 ${b.memberNo}`);
+  else if (b.year && b.guide !== 'michelin') bits.push(`${b.year}년 선정`);
   bits.push(`확인일 ${b.checkedAt}`);
   if (b.pageCheckedAt && b.pageCheckedAt !== b.checkedAt) bits.push(`주소·좌표 페이지 ${b.pageCheckedAt}`);
   const ev = (b.evidenceUrls || []).map((u, i) => ` · <a href="${esc(u)}" target="_blank" rel="noopener">보조 자료${i + 1}</a>`).join('');

@@ -68,3 +68,27 @@ test('생활의 달인: 목록을 못 읽으면 다음 게시물 번호를 직�
   assert.equal(added.badge.episode, 1050);
   assert.equal(res.records.length, 2, '기존 기록 유지 + 새 회차 1곳');
 });
+
+test('AVPN: 회원 목록에서 한국 매장만, 회원 페이지에서 등록일·영문 주소 추출', async () => {
+  const { parseKoreaMembers, parseMemberPage } = await import('../../scripts/sources/avpn.mjs');
+  const list = `<table><tr><td>386</td><td><a href="https://pizzanapoletana.org/en/associati/332-pizzeria_volare"><strong>Pizzeria Volare</strong></a></td><td>Seoul</td><td></td><td></td><td>Corea del Sud</td><td>Asia</td></tr>
+  <tr><td>375</td><td><a href="https://pizzanapoletana.org/en/associati/318-pizzeria_pilaw"><strong>Pizzeria Pilaw</strong></a></td><td>Miyazaki</td><td></td><td></td><td>Giappone</td><td>Asia</td></tr></table>`;
+  assert.deepEqual(parseKoreaMembers(list).map((m) => [m.memberNo, m.name, m.slug]), [[386, 'Pizzeria Volare', '332-pizzeria_volare']]);
+  const page = '<h4>Member number: 1272</h4><h4>Member since: 09/07/2026</h4><h4>contact details</h4><p>33, Gwangnaru-ro 4ga-gil, Seongdong-gu, Seoul, Republic of Korea,<br>04792 Seoul (SEONG SU) / Corea del Sud</p>';
+  const d = parseMemberPage(page);
+  assert.equal(d.memberSince, '2026-09-07');
+  assert.match(d.addressEn, /Gwangnaru-ro 4ga-gil/);
+});
+
+test('AVPN: 이미 한글 주소가 있는 회원은 이전 자료 유지, 목록에서 빠진 회원은 제외', async () => {
+  const { default: avpn } = await import('../../scripts/sources/avpn.mjs');
+  const prev = { records: [
+    { source: 'avpn', sourceKey: 'avpn:386', name: '볼라레', address: '서울 서초구 반포동 107-2', menu: [], badge: { memberNo: 386, sourceUrl: 'https://x', checkedAt: '2026-12-01' } },
+    { source: 'avpn', sourceKey: 'avpn:999', name: '폐업', address: '서울 중구 명동길 1', menu: [], badge: { memberNo: 999, sourceUrl: 'https://x', checkedAt: '2026-12-01' } },
+  ] };
+  const list = '<tr><td>386</td><td><a href="/en/associati/332-pizzeria_volare"><strong>Pizzeria Volare</strong></a></td><td>Seoul</td><td>Corea del Sud</td></tr>';
+  const res = await avpn.fetch({ fetchText: async () => list, log: () => {}, today: '2026-12-29', prev });
+  assert.deepEqual(res.records.map((r) => r.name), ['볼라레']);
+  assert.equal(res.records[0].address, '서울 서초구 반포동 107-2');
+  assert.equal(res.records[0].badge.checkedAt, '2026-12-29');
+});

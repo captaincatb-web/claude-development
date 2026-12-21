@@ -19,15 +19,17 @@ import michelin from './sources/michelin.mjs';
 import lifemaster from './sources/lifemaster.mjs';
 import baeknyeon from './sources/baeknyeon.mjs';
 import bluer from './sources/bluer.mjs';
+import avpn from './sources/avpn.mjs';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
-export const DEFAULT_ADAPTERS = [michelin, bluer, lifemaster, baeknyeon];
+export const DEFAULT_ADAPTERS = [michelin, bluer, lifemaster, baeknyeon, avpn];
 
 // 출처별로 "아직 확보하지 못한 범위"를 앱에 보여주기 위한 설명
 const COVERAGE_NOTES = {
   michelin: ['미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음'],
   bluer: ['블루리본 서베이는 공개 API가 없고 데이터 재배포 권한이 필요 — 권한 있는 데이터를 받기 전까지 0곳'],
   lifemaster: ['SBS 공식 방송정보 게시판에서 주소가 공개된 회차만 수록(초기 회차 대부분 미수록)', '좌표를 제공하지 않아 지도 핀 없이 목록·네이버지도 검색으로만 표시'],
+  avpn: ['나폴리피자협회 공식 회원 목록 기준. 새 회원은 협회 페이지 주소가 영문이라 한글 주소를 확인한 뒤 반영(그 전까지 갱신 보고서의 제외 목록에 표시)'],
   baeknyeon: ['공공데이터포털 전체 목록(전국 1,511건) 반영에는 서비스키 또는 CSV가 필요', '서울시 자료에는 좌표가 없어 목록·네이버지도 검색으로만 표시'],
 };
 

@@ -1,7 +1,7 @@
 {
- "ranAt": "2026-11-29T15:17:12.315Z",
+ "ranAt": "2026-12-21T13:41:38.261Z",
  "ok": true,
- "changed": false,
+ "changed": true,
  "sources": [
   {
    "id": "michelin",
@@ -26,10 +26,67 @@
    "status": "manual",
    "records": 4,
    "note": "초기 자료: 공공데이터 파일을 아직 반영하지 못해 백년가게 누리집·발표 자료에서 직접 확인한 4곳만 수록"
+  },
+  {
+   "id": "avpn",
+   "status": "ok",
+   "records": 10,
+   "note": "나폴리피자협회(AVPN) 공식 회원 페이지에서 확인한 서울·경기 인증 매장 10곳"
   }
  ],
  "errors": [],
- "added": [],
+ "added": [
+  {
+   "id": "gm-b9f37aa5",
+   "name": "480 그라디",
+   "sigungu": "강남구"
+  },
+  {
+   "id": "gm-698f66fb",
+   "name": "마리오네",
+   "sigungu": "성동구"
+  },
+  {
+   "id": "gm-7dda446d",
+   "name": "베라 피자 나폴리",
+   "sigungu": "용산구"
+  },
+  {
+   "id": "gm-47408e7b",
+   "name": "볼라레",
+   "sigungu": "서초구"
+  },
+  {
+   "id": "gm-b5d6e21d",
+   "name": "빠넬로",
+   "sigungu": "마포구"
+  },
+  {
+   "id": "gm-26b88011",
+   "name": "엘리스 리틀 이태리",
+   "sigungu": "송파구"
+  },
+  {
+   "id": "gm-ace8b72b",
+   "name": "오스테리아 소띠",
+   "sigungu": "종로구"
+  },
+  {
+   "id": "gm-ccb15db0",
+   "name": "이짜",
+   "sigungu": "성동구"
+  },
+  {
+   "id": "gm-e71e2ce5",
+   "name": "포폴로피자",
+   "sigungu": "고양시"
+  },
+  {
+   "id": "gm-78b5495f",
+   "name": "핏제리아 오",
+   "sigungu": "종로구"
+  }
+ ],
  "updated": [],
  "addressChanged": [],
  "retired": [],
