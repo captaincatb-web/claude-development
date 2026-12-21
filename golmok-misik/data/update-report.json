@@ -1,31 +1,31 @@
 {
- "ranAt": "2026-12-21T13:41:38.261Z",
+ "ranAt": "2026-12-21T13:43:02.475Z",
  "ok": true,
- "changed": true,
+ "changed": false,
  "sources": [
   {
    "id": "michelin",
-   "status": "ok",
+   "status": "failed",
    "records": 184,
-   "note": "미쉐린 가이드 공식 사이트 서울 셀렉션(2026-11-29 목록 기준): 스타 41곳, 빕 구르망 51곳, 선정 92곳"
+   "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)"
   },
   {
    "id": "bluer",
-   "status": "unlicensed",
+   "status": "manual",
    "records": 0,
-   "note": "블루리본 데이터 이용 권한 미확보"
+   "note": "이용 권한 있는 블루리본 데이터 미제공"
   },
   {
    "id": "lifemaster",
    "status": "ok",
    "records": 35,
-   "note": "SBS 생활의 달인 공식 방송정보 게시판 1035·1039~1056회 방송협조 주소(서울·경기 음식점)"
+   "note": null
   },
   {
    "id": "baeknyeon",
    "status": "manual",
    "records": 4,
-   "note": "초기 자료: 공공데이터 파일을 아직 반영하지 못해 백년가게 누리집·발표 자료에서 직접 확인한 4곳만 수록"
+   "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지"
   },
   {
    "id": "avpn",
@@ -35,58 +35,7 @@
   }
  ],
  "errors": [],
- "added": [
-  {
-   "id": "gm-b9f37aa5",
-   "name": "480 그라디",
-   "sigungu": "강남구"
-  },
-  {
-   "id": "gm-698f66fb",
-   "name": "마리오네",
-   "sigungu": "성동구"
-  },
-  {
-   "id": "gm-7dda446d",
-   "name": "베라 피자 나폴리",
-   "sigungu": "용산구"
-  },
-  {
-   "id": "gm-47408e7b",
-   "name": "볼라레",
-   "sigungu": "서초구"
-  },
-  {
-   "id": "gm-b5d6e21d",
-   "name": "빠넬로",
-   "sigungu": "마포구"
-  },
-  {
-   "id": "gm-26b88011",
-   "name": "엘리스 리틀 이태리",
-   "sigungu": "송파구"
-  },
-  {
-   "id": "gm-ace8b72b",
-   "name": "오스테리아 소띠",
-   "sigungu": "종로구"
-  },
-  {
-   "id": "gm-ccb15db0",
-   "name": "이짜",
-   "sigungu": "성동구"
-  },
-  {
-   "id": "gm-e71e2ce5",
-   "name": "포폴로피자",
-   "sigungu": "고양시"
-  },
-  {
-   "id": "gm-78b5495f",
-   "name": "핏제리아 오",
-   "sigungu": "종로구"
-  }
- ],
+ "added": [],
  "updated": [],
  "addressChanged": [],
  "retired": [],
