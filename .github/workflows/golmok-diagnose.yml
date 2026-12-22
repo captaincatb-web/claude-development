@@ -1,0 +1,23 @@
+# 진단 전용(데이터 변경 없음): 출처 사이트 응답 확인
+name: golmok-misik diagnose
+on:
+  push:
+    branches: [claude/golmok-misik-webapp-kbrk4v]
+    paths: ['.github/workflows/golmok-diagnose.yml', 'golmok-misik/scripts/diagnose.mjs']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: |
+          node golmok-misik/scripts/diagnose.mjs \
+            https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand \
+            https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak \
+            "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1" \
+            "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7612" \
+            https://www.pizzanapoletana.org/en/associati
