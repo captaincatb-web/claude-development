@@ -94,7 +94,13 @@ test('지역·검색·가이드 필터', async () => {
   await page.click('.chip[data-guide="baeknyeon"]');
   await page.click('.chip[data-guide="lifemaster"]');
   const either = DATA.restaurants.filter((r) => r.badges.some((b) => ['baeknyeon', 'lifemaster'].includes(b.guide))).length;
-  await page.waitForFunction((n) => document.querySelectorAll('.card[data-id]').length === n, either);
+  // 120곳이 넘으면 '더 보기'로 이어서 보여 준다
+  for (let shown = Math.min(120, either); ; shown = Math.min(shown + 120, either)) {
+    await page.waitForFunction((n) => document.querySelectorAll('.card[data-id]').length === n, shown);
+    if (shown === either) break;
+    await page.click('#more');
+  }
+  assert.equal(await page.locator('#more').isHidden(), true);
   assert.equal(await page.locator('.chip[data-guide="baeknyeon"]').getAttribute('aria-pressed'), 'true');
   await ctx.close();
 });

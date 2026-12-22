@@ -43,6 +43,7 @@ export function parseAddress(raw) {
   s = s.replace(/\([^)]*\)/g, ' ');
   s = s.split(',')[0];
   s = s.replace(/^경(?=서울)/, ''); // SBS 게시물의 오타 "경서울특별시" 보정
+  s = s.replace(/([가-힣]로\d+)\s+(번길|길)/g, '$1$2').replace(/길(\d+(?:-\d+)?)\.?(?=\s|$)/g, '길 $1').replace(/([가-힣]로)(\d+(?:-\d+)?)(?![\d-]|[가-힣]|\s*(?:번|가|나|다)?길)/g, '$1 $2').replace(/(\d)\.(?=\s|$)/g, '$1'); // 띄어쓰기 누락: '동일로304', '76길22', '397.'
   let tokens = s.split(/\s+/).filter(Boolean);
   let sido = normSido(tokens[0] || '');
   if (sido) tokens.shift();

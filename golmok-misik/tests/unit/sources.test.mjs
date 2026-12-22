@@ -1,10 +1,11 @@
 // 출처 파서: 실제 페이지 구조를 본뜬 고정 HTML로 검사
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parsePost, parseBoardList } from '../../scripts/sources/lifemaster.mjs';
+import lifemaster, { parsePost, isFood, menuFrom } from '../../scripts/sources/lifemaster.mjs';
 import { parseListing, parseDetail } from '../../scripts/sources/michelin.mjs';
+import { parseAddress } from '../../lib/address.js';
 import { rowsToRecords } from '../../scripts/sources/baeknyeon.mjs';
-import { parseCsv } from '../../scripts/sources/util.mjs';
+import { parseCsv, makeFetchText } from '../../scripts/sources/util.mjs';
 
 const POST = `<div class="board_view"><h3>[1,049회] 은둔식달- 9년 연속 M슐랭 강북 최고 우동</h3>
 <span>등록일</span> 2026.10.06 13:07<div class="text">
@@ -22,9 +23,21 @@ test('생활의 달인 게시물: 회차·게시일·서울경기 음식점만 �
   assert.equal(d.shops[0].address, '서울특별시 마포구 성지길 39 1 층');
 });
 
-test('생활의 달인 게시판 목록 파싱', () => {
-  const html = `<a href="/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7599">[1054회] 은둔식달 - 보문동</a><a href="?cmd=view&board_no=7582">[1,053회] 천안 피자 달인</a>`;
-  assert.deepEqual(parseBoardList(html).map((p) => [p.boardNo, p.episode]), [['7599', 1054], ['7582', 1053]]);
+test('생활의 달인: 음식점 판별과 메뉴 추출', () => {
+  assert.ok(isFood('꽈배기 덕후', '옥수당'));
+  assert.ok(isFood('서울 바게트 BEST4', '따팡'));
+  assert.ok(!isFood('884회 캠핑카 끝판왕', '라이카니트레일러'), "'884회'를 음식 '회'로 읽지 않는다");
+  assert.ok(!isFood('세차장 덕후 달인', '뉴광크린텍세차'));
+  assert.ok(!isFood('비빔면의 달인', '팔도비빔면 연구소'));
+  assert.deepEqual(menuFrom('반지하에 숨은 내공 초밥 달인'), ['초밥']);
+  assert.deepEqual(menuFrom('은둔식달 - 부천 탕수육 • 간짜장 달인'), [], '음식이 여럿이면 어느 집 메뉴인지 추정하지 않는다');
+});
+
+test('생활의 달인: 이름 앞 별표, 경서울 오타 처리', () => {
+  const d = parsePost('<p>* 방송협조 *</p><p>1. 은둔식달 – 탕수육 달인</p><p>*&lt;금곡반점&gt;</p><p>경기 파주시 법원읍 술이홀로1333번길 25</p><p>2. 떡 달인</p><p>&lt;앙꼬&gt;</p><p>경서울특별시 강남구 학동로56길 32</p>', { title: '[1,059회] 은둔식달', date: '2026-12-17 10:15:16' });
+  assert.equal(d.episode, 1059);
+  assert.equal(d.postedAt, '2026-12-17');
+  assert.deepEqual(d.shops.map((s) => [s.name, s.address]), [['금곡반점', '경기 파주시 법원읍 술이홀로1333번길 25'], ['앙꼬', '서울특별시 강남구 학동로56길 32']]);
 });
 
 test('미쉐린 목록·상세 파싱(JSON-LD 우선, 없으면 본문 좌표 링크)', () => {
@@ -52,21 +65,46 @@ test('미쉐린 목록: 아래쪽 \'새롭게 선정된 레스토랑\' 칸은 �
   assert.deepEqual(parseListing(html).slugs, ['mingles']);
 });
 
-test('생활의 달인: 목록을 못 읽으면 다음 게시물 번호를 직접 열어 새 회차를 찾는다', async () => {
-  const { default: lm } = await import('../../scripts/sources/lifemaster.mjs');
-  const prev = { records: [{ sourceKey: 'lifemaster:1049:교다이야', badge: { boardNo: '7568' } }] };
-  const pages = { '7569': POST.replace('1,049', '1,050').replace('교다이야', '옛진미칼국수').replace('서울특별시 마포구 성지길 39 1 층', '경기 광명시 오리로 932').replace('9 년 연속 M 슐랭 강북 최고 우동', '광명 칼국수') };
-  const fetchText = async (url) => {
-    if (url.includes('cmd=list')) return '<div id="list"></div>';
-    const n = url.match(/board_no=(\d+)/)[1];
-    if (pages[n]) return pages[n];
-    throw new Error('HTTP 404');
-  };
-  const res = await lm.fetch({ fetchText, log: () => {}, today: '2026-12-01', prev, probe: 3 });
+const jsonp = (o) => `undefined(${JSON.stringify(o)});`;
+const sbs = (list, details) => async (url) => {
+  if (url.includes('/lists?')) return jsonp({ list: url.includes('offset=0&') ? list : [] });
+  const no = url.match(/detail\/(\d+)/)[1];
+  if (!details[no]) throw new Error('HTTP 500');
+  return jsonp({ Response_Data_For_Detail: details[no] });
+};
+const post = (name, addr) => `<p>* 방송협조 *</p><p>1. 칼국수 달인</p><p>&lt;${name}&gt;</p><p>${addr}</p>`;
+
+test('생활의 달인: 공개 API에서 새 회차만 더하고, SBS가 고친 게시물은 주소를 다시 읽는다', async () => {
+  const old = (key, name, no) => ({ sourceKey: key, name, address: '서울 중구 옛길 1', menu: ['직접확인'], badge: { episode: 1, boardNo: no, checkedAt: '2026-12-01' } });
+  const prev = { records: [old('lifemaster:1049:교다이야', '교다이야', '7568'), old('lifemaster:1048:수정집', '수정집', '7567')] };
+  const list = [{ NO: 7569, TITLE: '[1,050회] a', REG_DATE: '2026-12-07 10:00:00', UPDATE_DATE: null }, { NO: 7568, TITLE: '[1,049회] b', REG_DATE: '2026-10-06 10:00:00', UPDATE_DATE: null }, { NO: 7567, TITLE: '[1,048회] c', REG_DATE: '2026-09-14 10:00:00', UPDATE_DATE: '2026-12-05 09:00:00' }];
+  const fetchText = sbs(list, { 7569: { TITLE: '[1,050회] a', CONTENT: post('옛진미칼국수', '경기 광명시 오리로 932'), REG_DATE: '2026-12-07 10:00:00' }, 7567: { TITLE: '[1,048회] c', CONTENT: post('수정집', '서울 중구 새길 2') } });
+  const res = await lifemaster.fetch({ fetchText, log: () => {}, today: '2026-12-08', prev });
+  assert.equal(res.records.length, 3);
   const added = res.records.find((r) => r.name === '옛진미칼국수');
-  assert.ok(added);
   assert.equal(added.badge.episode, 1050);
-  assert.equal(res.records.length, 2, '기존 기록 유지 + 새 회차 1곳');
+  assert.equal(added.badge.postedAt, '2026-12-07');
+  const fixed = res.records.find((r) => r.name === '수정집');
+  assert.equal(fixed.address, '서울 중구 새길 2');
+  assert.deepEqual(fixed.menu, ['직접확인']);
+  assert.equal(res.records.find((r) => r.name === '교다이야').badge.checkedAt, '2026-12-01');
+});
+
+test('생활의 달인: 목록이 비거나, 열리지 않거나, 형식이 바뀌면 조용히 넘기지 않고 실패로 알린다', async () => {
+  const run = (fetchText) => lifemaster.fetch({ fetchText, log: () => {}, today: '2026-12-08', prev: { records: [] } });
+  const list = [1, 2, 3].map((n) => ({ NO: n, TITLE: `[${n}회] x`, REG_DATE: '2026-12-01' }));
+  await assert.rejects(run(sbs([], {})), /비어 있음/);
+  await assert.rejects(run(sbs(list, {})), /읽지 못함/);
+  await assert.rejects(run(sbs(list, Object.fromEntries(list.map((p) => [p.NO, { TITLE: p.TITLE, CONTENT: '<p>본문</p>' }])))), /방송협조/);
+  await assert.rejects(run(async () => '<html>점검 중</html>'), /형식/);
+});
+
+test('빈 202 응답(사이트의 자동 접근 차단)은 성공으로 보지 않고 재시도하지도 않는다', async () => {
+  const real = globalThis.fetch;
+  let calls = 0;
+  globalThis.fetch = async () => { calls++; return new Response('', { status: 202 }); };
+  try { await assert.rejects(makeFetchText()('https://example.com'), /자동 접근/); } finally { globalThis.fetch = real; }
+  assert.equal(calls, 1);
 });
 
 test('AVPN: 회원 목록에서 한국 매장만, 회원 페이지에서 등록일·영문 주소 추출', async () => {
@@ -91,4 +129,12 @@ test('AVPN: 이미 한글 주소가 있는 회원은 이전 자료 유지, 목�
   assert.deepEqual(res.records.map((r) => r.name), ['볼라레']);
   assert.equal(res.records[0].address, '서울 서초구 반포동 107-2');
   assert.equal(res.records[0].badge.checkedAt, '2026-12-29');
+});
+
+test('주소: 도로명과 건물번호가 붙어 있거나 마침표가 붙어도 읽는다', () => {
+  assert.equal(parseAddress('서울시 광진구 군자동 동일로304 1층').key, '서울|광진구|동일로|304');
+  assert.equal(parseAddress('서울 성북구 한천로76길22').key, '서울|성북구|한천로76길|22');
+  assert.equal(parseAddress('경기 부천시 오정구 석천로 397. 203동 지하1층').key, '경기|부천시|오정구|석천로|397');
+  assert.equal(parseAddress('경기 부천시 원미구 석천로178 번길 27').key, '경기|부천시|원미구|석천로178번길|27');
+  assert.equal(parseAddress('서울 중구 을지로4가 174').key, '서울|중구|을지로4가|174');
 });
