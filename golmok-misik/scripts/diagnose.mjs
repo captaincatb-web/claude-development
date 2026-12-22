@@ -15,3 +15,14 @@ for (const url of urls) {
     console.log(JSON.stringify({ url, error: e.message }));
   }
 }
+
+// SBS 게시판: 껍데기 페이지의 게시판 설정과 공개 API 응답 확인
+const get = async (u) => { const r = await fetch(u, { headers: { 'user-agent': UA, 'accept-language': 'ko-KR,ko;q=0.9' } }); return { status: r.status, type: r.headers.get('content-type'), text: await r.text() }; };
+const shell = (await get('https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1')).text;
+for (const m of shell.matchAll(/board/gi)) if (!globalThis.lastIdx || m.index - globalThis.lastIdx > 300) { globalThis.lastIdx = m.index; console.log('SHELL', shell.slice(Math.max(0, m.index - 100), m.index + 300).replace(/\s+/g, ' ')); }
+const codes = new Set([...shell.matchAll(/board[_-]?code["']?\s*[:=]\s*["']([\w-]+)["']/gi)].map((m) => m[1]));
+codes.add('lifemaster_info');
+for (const c of codes) for (const u of [
+  `https://api.board.sbs.co.kr/bbs/V2.0/basic/board/lists?board_code=${c}&offset=0&limit=5&action_type=callback`,
+  `https://api.board.sbs.co.kr/bbs/V2.0/basic/board/detail/7612?board_code=${c}&action_type=callback`,
+]) { try { const r = await get(u); console.log('API', u, r.status, r.type, r.text.length, r.text.slice(0, 3000)); } catch (e) { console.log('API', u, e.message); } }

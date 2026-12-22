@@ -16,8 +16,5 @@ jobs:
         with: { node-version: 22 }
       - run: |
           node golmok-misik/scripts/diagnose.mjs \
-            https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand \
-            https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurant/woo-lae-oak \
             "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1" \
-            "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7612" \
-            https://www.pizzanapoletana.org/en/associati
+            "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7612"
