@@ -4,10 +4,10 @@ const API = 'https://api.board.sbs.co.kr/bbs/V2.0/basic/board';
 const fetchText = makeFetchText();
 const body = (t) => JSON.parse(t.slice(t.indexOf('(') + 1, t.lastIndexOf(')')));
 const posts = [];
-for (let off = 0; ; off += 100) {
-  const j = body(await fetchText(`${API}/lists?board_code=lifemaster_bd01&offset=${off}&limit=100&action_type=callback`));
+for (let off = 0; ; off += 15) {
+  const j = body(await fetchText(`${API}/lists?board_code=lifemaster_bd01&offset=${off}&limit=15&action_type=callback`));
   posts.push(...j.list);
-  if (!j.list.length || posts.length >= j.total_rows) break;
+  if (!j.list.length || j.list.at(-1).REG_DATE < '2024-01-01') break;
 }
 console.log('COUNT', posts.length);
 await mapLimit(posts, 3, async (p) => {
