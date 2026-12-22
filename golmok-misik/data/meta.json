@@ -21,9 +21,9 @@
     "to": "2026-11-29"
    },
    "status": "failed",
-   "lastAttempt": "2026-12-16",
+   "lastAttempt": "2026-12-22",
    "lastSuccess": "2026-11-29",
-   "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)",
+   "note": "조회 실패로 이전 자료 유지: HTTP 404 https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand/page/3",
    "scope": "서울(미쉐린 가이드 서울 & 부산). 경기도는 미쉐린 가이드 발간 지역이 아님",
    "sourceUrls": [
     "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
@@ -47,7 +47,7 @@
    "onMap": 0,
    "asOf": null,
    "status": "manual",
-   "lastAttempt": "2026-12-16",
+   "lastAttempt": "2026-12-22",
    "lastSuccess": null,
    "note": "이용 권한 있는 블루리본 데이터 미제공",
    "scope": "이용 권한이 있는 블루리본 데이터를 넣은 경우에만",
@@ -99,7 +99,7 @@
     "to": "2026-11-24"
    },
    "status": "manual",
-   "lastAttempt": "2026-12-16",
+   "lastAttempt": "2026-12-22",
    "lastSuccess": null,
    "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지",
    "scope": "서울·경기 음식점업 백년가게",
@@ -121,13 +121,13 @@
    },
    "onMap": 0,
    "asOf": {
-    "from": "2026-12-21",
-    "to": "2026-12-21"
+    "from": "2026-12-22",
+    "to": "2026-12-22"
    },
    "status": "ok",
-   "lastAttempt": "2026-12-21",
-   "lastSuccess": "2026-12-21",
-   "note": "나폴리피자협회(AVPN) 공식 회원 페이지에서 확인한 서울·경기 인증 매장 10곳",
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": "2026-12-22",
+   "note": null,
    "scope": "서울·경기 AVPN 인증 피자집(협회 공식 회원 목록)",
    "sourceUrls": [
     "https://www.pizzanapoletana.org/en/associati"

@@ -1,9 +1,9 @@
 {
  "source": "avpn",
  "status": "ok",
- "lastSuccess": "2026-12-21",
- "lastAttempt": "2026-12-21",
- "note": "나폴리피자협회(AVPN) 공식 회원 페이지에서 확인한 서울·경기 인증 매장 10곳",
+ "lastSuccess": "2026-12-22",
+ "lastAttempt": "2026-12-22",
+ "note": null,
  "sourceUrls": [
   "https://www.pizzanapoletana.org/en/associati"
  ],
@@ -28,7 +28,7 @@
     "year": 2011,
     "registeredName": "Pizzeria Volare",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/332-pizzeria_volare",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 386 (Pizzeria Volare), 회원 등록 2011-12-20. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -48,7 +48,7 @@
     "year": 2013,
     "registeredName": "Vera Pizza Napoli",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/382-vera_pizza_napoli",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 436 (Vera Pizza Napoli), 회원 등록 2013-05-10. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -68,7 +68,7 @@
     "year": 2015,
     "registeredName": "Panello",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/502-panello",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 552 (Panello), 회원 등록 2015-08-25. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -88,7 +88,7 @@
     "year": 2023,
     "registeredName": "Marione",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1030-marione",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1051 (Marione), 회원 등록 2023-11-14. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -108,7 +108,7 @@
     "year": 2024,
     "registeredName": "Pizzeria del Popolo",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1061-pizzeria_del_popolo",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1078 (Pizzeria del Popolo), 회원 등록 2024-04-24. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -128,7 +128,7 @@
     "year": 2025,
     "registeredName": "pizzeria O",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1564-pizzeria_o",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1228 (pizzeria O), 회원 등록 2025-10-14. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -148,7 +148,7 @@
     "year": 2026,
     "registeredName": "480 Gradi",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1535-480_gradi",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1244 (480 Gradi), 회원 등록 2026-04-22. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -168,7 +168,7 @@
     "year": 2026,
     "registeredName": "Osteria Sotti",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1562-osteria_sotti",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1246 (Osteria Sotti), 회원 등록 2026-04-30. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -188,7 +188,7 @@
     "year": 2026,
     "registeredName": "Ellie's Little Italy",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1640-ellie_s_little_italy",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1251 (Ellie's Little Italy), 회원 등록 2026-05-28. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   },
@@ -208,7 +208,7 @@
     "year": 2026,
     "registeredName": "Izza",
     "sourceUrl": "https://www.pizzanapoletana.org/en/associati/1589-izza",
-    "checkedAt": "2026-12-21",
+    "checkedAt": "2026-12-22",
     "note": "AVPN 회원 번호 1272 (Izza), 회원 등록 2026-09-07. 주소는 협회 공식 페이지의 영문 주소를 한글로 옮김"
    }
   }

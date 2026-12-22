@@ -1,13 +1,13 @@
 {
- "ranAt": "2026-12-22T04:23:38.727Z",
+ "ranAt": "2026-12-22T04:25:58.663Z",
  "ok": true,
- "changed": false,
+ "changed": true,
  "sources": [
   {
    "id": "michelin",
    "status": "failed",
    "records": 184,
-   "note": "조회 실패로 이전 자료 유지: 불완전 응답: 0건 (이전 184건, 최소 60건)"
+   "note": "조회 실패로 이전 자료 유지: HTTP 404 https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand/page/3"
   },
   {
    "id": "bluer",
@@ -31,7 +31,7 @@
    "id": "avpn",
    "status": "ok",
    "records": 10,
-   "note": "나폴리피자협회(AVPN) 공식 회원 페이지에서 확인한 서울·경기 인증 매장 10곳"
+   "note": null
   }
  ],
  "errors": [],
