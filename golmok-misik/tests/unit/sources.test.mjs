@@ -161,5 +161,7 @@ test('미쉐린: 마지막 쪽에서 멈추고, 상세를 못 읽은 곳은 이�
   const res = await michelin.fetch({ fetchText, log: () => {}, today: '2026-12-22', prev });
   assert.equal(res.records.length, 12);
   assert.ok(res.records.some((r) => r.name === '이전기록'));
+  const english = async (url) => (await fetchText(url)).replace(/중구 창경궁로 (\d+)/, '$1, Changgyeonggung-ro, Jung-gu');
+  await assert.rejects(michelin.fetch({ fetchText: english, log: () => {}, today: '2026-12-22', prev }), /주소 표기를 읽지 못함/);
   await assert.rejects(michelin.fetch({ fetchText: async () => '<html></html>', log: () => {}, today: '2026-12-22', prev }), /찾지 못함/);
 });

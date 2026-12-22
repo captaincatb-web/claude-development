@@ -1,6 +1,7 @@
 // 미쉐린 가이드 공식 사이트(서울 셀렉션)에서 스타·빕 구르망 레스토랑을 읽는다.
 // 미쉐린 가이드 한국판은 서울·부산만 다루므로 경기도는 수록 대상이 아니다.
 import { decodeEntities, mapLimit } from './util.mjs';
+import { parseAddress } from '../../lib/address.js';
 
 const BASE = 'https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants';
 const LISTS = { '3star': '3-stars-michelin', '2star': '2-stars-michelin', '1star': '1-star-michelin', bib: 'bib-gourmand', selected: 'the-plate-michelin' };
@@ -79,6 +80,13 @@ export default {
     });
     const good = details.filter((d) => d && d.name && d.address);
     if (good.length < slugs.length * 0.9) throw new Error(`상세 페이지 응답 부족 ${good.length}/${slugs.length}`);
+    // 주소 표기가 바뀌었으면 미쉐린만 이전 자료로 두고, 다른 출처 갱신은 막지 않는다.
+    const keyOf = (addr) => parseAddress(addr)?.key || null;
+    const unread = good.filter((d) => !keyOf(d.address));
+    if (unread.length > good.length * 0.1) throw new Error(`주소 표기를 읽지 못함 ${unread.length}/${good.length} (예: ${unread[0].address})`);
+    const known = good.filter((d) => prevByKey.has(`michelin:${d.slug}`));
+    const moved = known.filter((d) => keyOf(d.address) !== keyOf(prevByKey.get(`michelin:${d.slug}`).address));
+    if (known.length >= 20 && moved.length > known.length * 0.2) throw new Error(`주소가 한꺼번에 바뀜 ${moved.length}/${known.length} (표기 변경 의심, 예: ${moved[0].address})`);
     // 목록에는 있는데 상세만 못 읽은 곳은 빠뜨리지 않고 이전 기록을 유지한다.
     const read = new Set(good.map((d) => d.slug));
     const kept = slugs.filter((x) => !read.has(x) && prevByKey.has(`michelin:${x}`)).map((x) => prevByKey.get(`michelin:${x}`));
