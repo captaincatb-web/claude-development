@@ -15,6 +15,4 @@ jobs:
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
       - run: |
-          node golmok-misik/scripts/diagnose.mjs \
-            "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1" \
-            "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7612"
+          node golmok-misik/scripts/diagnose.mjs
