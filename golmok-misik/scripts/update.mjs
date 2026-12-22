@@ -26,7 +26,7 @@ export const DEFAULT_ADAPTERS = [michelin, bluer, lifemaster, baeknyeon, avpn];
 
 // 출처별로 "아직 확보하지 못한 범위"를 앱에 보여주기 위한 설명
 const COVERAGE_NOTES = {
-  michelin: ['미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음', '미쉐린 사이트가 자동 접근을 막아 매주 자동 갱신되지 않음 — 표시된 기준일의 목록'],
+  michelin: ['미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음', '미쉐린 사이트가 자동 접근을 막는 주에는 갱신되지 않고 표시된 기준일의 목록을 유지'],
   bluer: ['블루리본 서베이는 공개 API가 없고 데이터 재배포 권한이 필요 — 권한 있는 데이터를 받기 전까지 0곳'],
   lifemaster: ['SBS 공식 방송정보 게시판에 주소가 공개된 2024년 이후 회차만 수록(그 이전 회차는 폐업·이전이 많아 제외)', '방송 당시 주소라 폐업·이전했을 수 있음', '좌표를 제공하지 않아 지도 핀 없이 목록·네이버지도 검색으로만 표시'],
   avpn: ['나폴리피자협회 공식 회원 목록 기준. 새 회원은 협회 페이지 주소가 영문이라 한글 주소를 확인한 뒤 반영(그 전까지 갱신 보고서의 제외 목록에 표시)'],
@@ -193,6 +193,11 @@ export async function runUpdate({
   }
   if (dryRun) {
     log('✔ 검사 통과(dry-run, 파일 변경 없음)');
+    const names = (l) => `${l.length}곳${l.length ? ': ' + l.slice(0, 60).map((r) => (r.to ? `${r.name}(${r.from} → ${r.to})` : r.name)).join(', ') : ''}`;
+    log(`추가 ${names(report.added)}\n변경 ${names(report.updated)}\n주소변경 ${names(report.addressChanged)}\n목록 제외 ${names(report.retired)}\n읽지 못한 주소 ${names(report.excluded)}`);
+    const before = new Map((prevData?.restaurants || []).map((r) => [r.id, r]));
+    const brief = (r) => [r.name, r.roadAddress || r.jibunAddress, r.lat, r.lng, r.menu.join('/'), ...r.badges.map((b) => `${b.guide}:${b.distinction || b.episode || ''}:${b.year || ''}`)].join(' | ');
+    for (const u of report.updated.slice(0, 60)) log(`- ${brief(before.get(u.id))}\n+ ${brief(merged.restaurants.find((r) => r.id === u.id))}`);
     return report;
   }
   // 임시 폴더에 모두 쓴 뒤 한 번에 교체

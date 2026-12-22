@@ -7,12 +7,13 @@ const LISTS = { '3star': '3-stars-michelin', '2star': '2-stars-michelin', '1star
 const RANK = { '3star': 0, '2star': 1, '1star': 2, bib: 3, selected: 4 };
 
 // 목록 본문만 읽는다. 페이지 아래의 '새롭게 선정된 레스토랑'·'가장 가까운 레스토랑' 칸은 등급과 무관하다.
-export function parseListing(html) {
+export function parseListing(html, page = 1) {
   const cut = html.search(/새롭게 선정된 레스토랑|가장 가까운 레스토랑을 찾아보세요|Discover the newly added|Discover the nearest/);
   if (cut > 0) html = html.slice(0, cut);
   const slugs = new Set();
   for (const m of html.matchAll(/\/kr\/ko\/seoul-capital-area\/kr-seoul\/restaurant\/([a-z0-9-]+)/g)) slugs.add(m[1]);
-  const hasNext = /\/page\/\d+["']/.test(html) && /pagination/.test(html);
+  // 마지막 쪽에도 앞쪽 번호 링크가 있으므로 '바로 다음 쪽' 링크가 있을 때만 넘어간다.
+  const hasNext = new RegExp(`/page/${page + 1}(?!\\d)`).test(html);
   return { slugs: [...slugs], hasNext };
 }
 
@@ -59,7 +60,8 @@ export default {
       for (let page = 1; page <= 6; page++) {
         const url = `${BASE}/${path}${page > 1 ? `/page/${page}` : ''}`;
         const html = await fetchText(url);
-        const { slugs, hasNext } = parseListing(html);
+        const { slugs, hasNext } = parseListing(html, page);
+        if (page === 1 && !slugs.length) throw new Error(`${dist} 목록에서 식당을 찾지 못함`);
         for (const s of slugs) if (!distinctionOf.has(s) || RANK[dist] < RANK[distinctionOf.get(s)]) distinctionOf.set(s, dist);
         log(`michelin ${dist} p${page}: ${slugs.length}`);
         if (!hasNext || !slugs.length) break;
@@ -74,8 +76,12 @@ export default {
         return null;
       }
     });
-    const records = details
-      .filter((d) => d && d.name && d.address)
+    const good = details.filter((d) => d && d.name && d.address);
+    if (good.length < slugs.length * 0.9) throw new Error(`상세 페이지 응답 부족 ${good.length}/${slugs.length}`);
+    // 목록에는 있는데 상세만 못 읽은 곳은 빠뜨리지 않고 이전 기록을 유지한다.
+    const read = new Set(good.map((d) => d.slug));
+    const kept = slugs.filter((x) => !read.has(x) && prevByKey.has(`michelin:${x}`)).map((x) => prevByKey.get(`michelin:${x}`));
+    const records = good
       .map((d) => ({
         source: 'michelin',
         sourceKey: `michelin:${d.slug}`,
@@ -87,7 +93,6 @@ export default {
         menu: d.cuisine ? d.cuisine.split(/,\s*/) : [],
         badge: { distinction: distinctionOf.get(d.slug), year: prevByKey.get(`michelin:${d.slug}`)?.badge?.distinction === distinctionOf.get(d.slug) ? prevByKey.get(`michelin:${d.slug}`).badge.year : edition, sourceUrl: `${BASE.replace('/restaurants', '')}/restaurant/${d.slug}`, checkedAt: today },
       }));
-    if (records.length < slugs.length * 0.9) throw new Error(`상세 페이지 응답 부족 ${records.length}/${slugs.length}`);
-    return { records, sourceUrls: Object.values(LISTS).map((p) => `${BASE}/${p}`) };
+    return { records: [...records, ...kept], sourceUrls: Object.values(LISTS).map((p) => `${BASE}/${p}`) };
   },
 };

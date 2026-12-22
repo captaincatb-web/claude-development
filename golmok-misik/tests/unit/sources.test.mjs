@@ -138,3 +138,27 @@ test('주소: 도로명과 건물번호가 붙어 있거나 마침표가 붙어�
   assert.equal(parseAddress('경기 부천시 원미구 석천로178 번길 27').key, '경기|부천시|원미구|석천로178번길|27');
   assert.equal(parseAddress('서울 중구 을지로4가 174').key, '서울|중구|을지로4가|174');
 });
+
+test('미쉐린: 마지막 쪽에서 멈추고, 상세를 못 읽은 곳은 이전 기록을 유지한다', async () => {
+  const { default: michelin } = await import('../../scripts/sources/michelin.mjs');
+  const a = (n) => `<a href="/kr/ko/seoul-capital-area/kr-seoul/restaurant/s${n}">x</a>`;
+  const nav = '<ul class="pagination"><a href="/x/page/1">1</a><a href="/x/page/2">2</a></ul>';
+  const fetchText = async (url) => {
+    const d = url.match(/\/restaurant\/s(\d+)$/);
+    if (d) {
+      if (d[1] === '12') throw new Error('HTTP 503');
+      return `<script type="application/ld+json">{"@type":"Restaurant","name":"식당${d[1]}","address":{"streetAddress":"중구 창경궁로 ${d[1]}","addressLocality":"Seoul"}}</script>`;
+    }
+    if (url.includes('bib-gourmand')) {
+      if (url.endsWith('/page/2')) return a(12) + nav;
+      if (url.includes('/page/')) throw new Error(`HTTP 404 ${url}`);
+      return [5, 6, 7, 8, 9, 10, 11].map(a).join('') + nav;
+    }
+    return a(['3-stars', '2-stars', '1-star', 'the-plate'].findIndex((k) => url.includes(k)) + 1);
+  };
+  const prev = { records: [{ sourceKey: 'michelin:s12', name: '이전기록', badge: { distinction: 'bib', year: 2026 } }] };
+  const res = await michelin.fetch({ fetchText, log: () => {}, today: '2026-12-22', prev });
+  assert.equal(res.records.length, 12);
+  assert.ok(res.records.some((r) => r.name === '이전기록'));
+  await assert.rejects(michelin.fetch({ fetchText: async () => '<html></html>', log: () => {}, today: '2026-12-22', prev }), /찾지 못함/);
+});
