@@ -3,7 +3,7 @@
  "status": "failed",
  "lastSuccess": "2026-11-29",
  "lastAttempt": "2026-12-22",
- "note": "조회 실패로 이전 자료 유지: HTTP 404 https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand/page/3",
+ "note": "조회 실패로 이전 자료 유지: 사이트가 자동 접근을 막음(HTTP 202 빈 응답) guide.michelin.com",
  "sourceUrls": [
   "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
   "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/1-star-michelin",

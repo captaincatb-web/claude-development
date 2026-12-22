@@ -23,7 +23,7 @@
    "status": "failed",
    "lastAttempt": "2026-12-22",
    "lastSuccess": "2026-11-29",
-   "note": "조회 실패로 이전 자료 유지: HTTP 404 https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand/page/3",
+   "note": "조회 실패로 이전 자료 유지: 사이트가 자동 접근을 막음(HTTP 202 빈 응답) guide.michelin.com",
    "scope": "서울(미쉐린 가이드 서울 & 부산). 경기도는 미쉐린 가이드 발간 지역이 아님",
    "sourceUrls": [
     "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
