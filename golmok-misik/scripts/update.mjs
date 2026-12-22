@@ -3,7 +3,7 @@
 //   node scripts/update.mjs              모든 출처 조회 → 검사 → 통과 시 data/ 반영
 //   node scripts/update.mjs --offline    출처를 조회하지 않고 data/sources 스냅숏만 다시 병합
 //   node scripts/update.mjs --only=michelin,lifemaster
-//   node scripts/update.mjs --dry-run    검사만 하고 파일은 바꾸지 않음
+//   node scripts/update.mjs --dry-run    검사만 하고 바뀔 내용을 출력. 파일은 바꾸지 않음
 // 원본 조회 실패·불완전 응답이면 해당 출처는 이전 스냅숏을 그대로 쓰고,
 // 최종 검사에 실패하면 data/ 를 전혀 바꾸지 않고 종료 코드 1로 끝난다.
 import fs from 'node:fs';
@@ -187,6 +187,7 @@ export async function runUpdate({
   };
 
   if (!check.ok) {
+    if (report.excluded.length) log(`읽지 못한 주소 ${report.excluded.length}곳: ${report.excluded.slice(0, 8).map((r) => `${r.name}(${r.address}, ${r.reason})`).join(' / ')}`);
     log(`✖ 검사 실패 — 현재 배포 데이터를 유지합니다.\n  ${check.errors.slice(0, 20).join('\n  ')}`);
     if (!dryRun) writeJson(path.join(dataDir, 'last-failed-report.json'), report);
     return report;

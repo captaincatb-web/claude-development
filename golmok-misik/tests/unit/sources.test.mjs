@@ -46,6 +46,7 @@ test('미쉐린 목록·상세 파싱(JSON-LD 우선, 없으면 본문 좌표 �
   const ld = parseDetail('<script type="application/ld+json">{"@type":"Restaurant","name":"우래옥","address":{"streetAddress":"중구 창경궁로 62-29","addressLocality":"Seoul"},"latitude":37.56815,"longitude":126.99866,"servesCuisine":"냉면"}</script>', 'woo-lae-oak');
   assert.equal(ld.name, '우래옥');
   assert.equal(ld.lat, 37.56815);
+  assert.equal(parseAddress(ld.address).key, '서울|중구|창경궁로|62-29');
   const fb = parseDetail('<title>안덕 – Seoul - 의 미쉐린 가이드 레스토랑</title><div>종로구 자하문로 17길 18, Seoul, 03035, 한국</div><a href="/kr/ko/restaurants?lat=37.5814300&amp;lon=126.9696900">가까운 레스토랑</a>', 'andeok');
   assert.equal(fb.name, '안덕');
   assert.equal(fb.address, '종로구 자하문로 17길 18, Seoul, 03035, 한국');

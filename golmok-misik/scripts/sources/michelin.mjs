@@ -27,7 +27,8 @@ export function parseDetail(html, slug) {
         if (/Restaurant/i.test(o['@type'] || '')) {
           name = name || o.name;
           const a = o.address || {};
-          address = address || [a.addressRegion, a.addressLocality, a.streetAddress].filter(Boolean).join(' ') || null;
+          // 저장된 자료와 같은 표기로 만든다: "중구 퇴계로48길 17, Seoul, 04619, 한국"
+          address = address || (a.streetAddress ? [a.streetAddress.replace(/,?\s*Seoul\b.*$/i, ''), 'Seoul', a.postalCode, '한국'].filter(Boolean).join(', ') : null);
           if (o.streetAddress) address = address || o.streetAddress;
           lat = lat ?? (Number(o.latitude ?? o.geo?.latitude) || null);
           lng = lng ?? (Number(o.longitude ?? o.geo?.longitude) || null);
