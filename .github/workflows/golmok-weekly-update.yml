@@ -10,6 +10,10 @@ on:
         description: '특정 출처만 갱신 (예: michelin,lifemaster). 비우면 전체'
         required: false
         default: ''
+      preview:
+        description: '미리보기: 바뀔 내용만 출력하고 저장·배포하지 않음'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -38,16 +42,17 @@ jobs:
         run: npm test
       - name: 데이터 갱신(임시 파일 → 검사 → 통과 시 반영)
         env:
+          ONLY: ${{ github.event.inputs.only }}
+          PREVIEW: ${{ github.event.inputs.preview }}
           DATA_GO_KR_SERVICE_KEY: ${{ secrets.DATA_GO_KR_SERVICE_KEY }}
           NCP_API_KEY_ID: ${{ secrets.NCP_API_KEY_ID }}
           NCP_API_KEY: ${{ secrets.NCP_API_KEY }}
           GEOCODE: ${{ vars.GOLMOK_GEOCODE }}
         run: |
-          if [ -n "${{ github.event.inputs.only }}" ]; then
-            node scripts/update.mjs --only=${{ github.event.inputs.only }}
-          else
-            node scripts/update.mjs
-          fi
+          args=()
+          if [ -n "$ONLY" ]; then args+=("--only=$ONLY"); fi
+          if [ "$PREVIEW" = "true" ]; then args+=(--dry-run); fi
+          node scripts/update.mjs "${args[@]}"
       - name: 갱신 보고서
         if: always()
         run: |

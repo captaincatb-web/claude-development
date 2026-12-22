@@ -125,7 +125,7 @@ GitHub의 예약 실행은 이 워크플로 파일이 **기본 브랜치에 있�
 
 | 가이드 | 방식 | 필요한 것 |
 |---|---|---|
-| 미쉐린 | 공식 사이트 서울 셀렉션 목록(3·2·1스타, 빕 구르망) → 레스토랑 페이지에서 주소·좌표. **GitHub Actions에서는 사이트가 자동 접근을 막아(빈 202 응답) 갱신되지 않고 이전 목록을 유지** | — |
+| 미쉐린 | 공식 사이트 서울 셀렉션 목록(3·2·1스타, 빕 구르망) → 레스토랑 페이지에서 주소·좌표. 사이트가 자동 접근을 막는 날(빈 202 응답)에는 우회하지 않고 이전 목록을 유지 | — |
 | 생활의 달인 | SBS 방송정보 게시판의 공개 API(게시판 화면이 쓰는 것과 같은 API)에서 최근 30건을 보고 새 회차와 수정된 게시물의 '방송협조' 주소만 반영. 과거 회차 채우기: `LIFEMASTER_SINCE=2024-01-01 npm run update -- --only=lifemaster` | 없음 |
 | 백년가게 | 공공데이터포털 [소상공인시장진흥공단_전국 백년가게 지정리스트](https://www.data.go.kr/data/15132695/fileData.do) | 저장소 Secret `DATA_GO_KR_SERVICE_KEY`(포털에서 이 데이터 **활용신청** 후 받은 일반 인증키) 또는 포털에서 내려받은 CSV를 `data/imports/baeknyeon.csv`에 저장 |
 | 블루리본 | 공개 API 없음 | 이용 권한이 있는 데이터를 `data/imports/bluer.json`으로 저장. 형식: `[{"name","address","ribbons","year","sourceUrl","lat"?,"lng"?}]` |
@@ -136,7 +136,7 @@ GitHub의 예약 실행은 이 워크플로 파일이 **기본 브랜치에 있�
 ## 테스트
 
 ```bash
-npm test          # 단위 테스트 52개: 주소 정규화, 병합, 검사, 갱신 파이프라인, 검색·클러스터·즐겨찾기, 출처 파서, 초기 데이터
+npm test          # 단위 테스트 53개: 주소 정규화, 병합, 검사, 갱신 파이프라인, 검색·클러스터·즐겨찾기, 출처 파서, 초기 데이터
 npm run test:e2e  # 브라우저 테스트 11개(Playwright 필요: npm i -D playwright && npx playwright install chromium)
 ```
 
