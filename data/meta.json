@@ -1,0 +1,180 @@
+{
+ "generatedAt": "2026-12-22",
+ "totals": {
+  "restaurants": 531,
+  "onMap": 180,
+  "noCoord": 351,
+  "multiBadge": 6,
+  "retired": 2
+ },
+ "guides": {
+  "michelin": {
+   "label": "미쉐린 가이드",
+   "restaurants": 184,
+   "bySido": {
+    "서울": 184,
+    "경기": 0
+   },
+   "onMap": 180,
+   "asOf": {
+    "from": "2026-11-29",
+    "to": "2026-11-29"
+   },
+   "status": "failed",
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": "2026-11-29",
+   "note": "조회 실패로 이전 자료 유지: 사이트가 자동 접근을 막음(HTTP 202 빈 응답) guide.michelin.com",
+   "scope": "서울(미쉐린 가이드 서울 & 부산). 경기도는 미쉐린 가이드 발간 지역이 아님",
+   "sourceUrls": [
+    "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/bib-gourmand",
+    "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/1-star-michelin",
+    "https://guide.michelin.com/kr/ko/seoul-capital-area/kr-seoul/restaurants/the-plate-michelin"
+   ],
+   "missing": [
+    "미쉐린 가이드 한국판은 서울·부산만 발간 — 경기도 31개 시·군은 해당 없음",
+    "미쉐린 사이트가 자동 접근을 막는 주에는 갱신되지 않고 표시된 기준일의 목록을 유지",
+    "일부 레스토랑은 목록 수록은 2026-11-29에 확인했지만 주소·좌표 페이지는 그 이전 사본(상세의 페이지 확인일 참고)",
+    "미쉐린 좌표가 주소의 구와 맞지 않는 곳은 좌표를 쓰지 않고 목록에만 표시"
+   ]
+  },
+  "bluer": {
+   "label": "블루리본 서베이",
+   "restaurants": 0,
+   "bySido": {
+    "서울": 0,
+    "경기": 0
+   },
+   "onMap": 0,
+   "asOf": null,
+   "status": "manual",
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": null,
+   "note": "이용 권한 있는 블루리본 데이터 미제공",
+   "scope": "이용 권한이 있는 블루리본 데이터를 넣은 경우에만",
+   "sourceUrls": [
+    "https://www.bluer.co.kr"
+   ],
+   "missing": [
+    "블루리본 서베이는 공개 API가 없고 데이터 재배포 권한이 필요 — 권한 있는 데이터를 받기 전까지 0곳"
+   ]
+  },
+  "lifemaster": {
+   "label": "SBS 생활의 달인",
+   "restaurants": 339,
+   "bySido": {
+    "서울": 288,
+    "경기": 51
+   },
+   "onMap": 5,
+   "asOf": {
+    "from": "2026-11-24",
+    "to": "2026-12-22"
+   },
+   "status": "ok",
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": "2026-12-22",
+   "note": null,
+   "scope": "서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 2024년 이후 회차",
+   "sourceUrls": [
+    "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1"
+   ],
+   "missing": [
+    "SBS 공식 방송정보 게시판에 주소가 공개된 2024년 이후 회차만 수록(그 이전 회차는 폐업·이전이 많아 제외)",
+    "방송 당시 주소라 폐업·이전했을 수 있음",
+    "좌표를 제공하지 않아 지도 핀 없이 목록·네이버지도 검색으로만 표시",
+    "1036~1038회는 게시물 본문을 열지 못해 미수록, 1034회 이전 회차는 다음 갱신 때 확인",
+    "1035회 미락제면(용인)은 게시물 주소에 번지가 없어 제외"
+   ]
+  },
+  "baeknyeon": {
+   "label": "백년가게(중기부·소진공)",
+   "restaurants": 4,
+   "bySido": {
+    "서울": 3,
+    "경기": 1
+   },
+   "onMap": 1,
+   "asOf": {
+    "from": "2026-11-24",
+    "to": "2026-11-24"
+   },
+   "status": "manual",
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": null,
+   "note": "공공데이터 키 또는 CSV가 없어 이전 자료 유지",
+   "scope": "서울·경기 음식점업 백년가게",
+   "sourceUrls": [
+    "https://www.data.go.kr/data/15132695/fileData.do",
+    "https://www.sbiz.or.kr/hdst/main/ohndMarketListSmba.do"
+   ],
+   "missing": [
+    "공공데이터포털 전체 목록(전국 1,511건) 반영에는 서비스키 또는 CSV가 필요",
+    "서울시 자료에는 좌표가 없어 목록·네이버지도 검색으로만 표시"
+   ]
+  },
+  "avpn": {
+   "label": "나폴리피자협회(AVPN) 인증",
+   "restaurants": 10,
+   "bySido": {
+    "서울": 9,
+    "경기": 1
+   },
+   "onMap": 0,
+   "asOf": {
+    "from": "2026-12-22",
+    "to": "2026-12-22"
+   },
+   "status": "ok",
+   "lastAttempt": "2026-12-22",
+   "lastSuccess": "2026-12-22",
+   "note": null,
+   "scope": "서울·경기 AVPN 인증 피자집(협회 공식 회원 목록)",
+   "sourceUrls": [
+    "https://www.pizzanapoletana.org/en/associati"
+   ],
+   "missing": [
+    "나폴리피자협회 공식 회원 목록 기준. 새 회원은 협회 페이지 주소가 영문이라 한글 주소를 확인한 뒤 반영(그 전까지 갱신 보고서의 제외 목록에 표시)",
+    "국내 인증 16곳 중 인천(베르데)·대전·대구·강원·전북 6곳은 서울·경기 범위 밖이라 제외",
+    "협회 페이지에 좌표가 없어 지도 핀 없이 목록·네이버지도 검색으로 표시"
+   ]
+  }
+ },
+ "review": [
+  {
+   "type": "coord-outside-address",
+   "id": "gm-5da9c2c5",
+   "name": "삼청동 수제비",
+   "source": "michelin",
+   "lat": 37.58449,
+   "lng": 126.89189,
+   "note": "michelin 좌표가 종로구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-41c05ee8",
+   "name": "소바쥬",
+   "source": "michelin",
+   "lat": 37.54126,
+   "lng": 126.94629,
+   "note": "michelin 좌표가 강남구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-a5b5489e",
+   "name": "역전회관",
+   "source": "michelin",
+   "lat": 37.566,
+   "lng": 126.947,
+   "note": "michelin 좌표가 마포구 밖이라 지도 핀에서 제외"
+  },
+  {
+   "type": "coord-outside-address",
+   "id": "gm-f39f7bc1",
+   "name": "오부이용",
+   "source": "michelin",
+   "lat": 37.5311165,
+   "lng": 127.0073647,
+   "note": "michelin 좌표가 성동구 밖이라 지도 핀에서 제외"
+  }
+ ]
+}
