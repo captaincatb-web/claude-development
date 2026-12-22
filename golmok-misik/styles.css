@@ -161,6 +161,7 @@ button, input, select { font: inherit; color: inherit; }
 .b-avpn { --c: var(--avpn); }
 
 .more { display: block; margin: 14px auto 0; }
+.more[hidden] { display: none; }
 .more, .btn {
   border: 1px solid var(--line); background: var(--surface); border-radius: 10px; padding: 9px 16px; cursor: pointer;
 }

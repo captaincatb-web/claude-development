@@ -1,8 +1,8 @@
 {
  "source": "lifemaster",
  "status": "ok",
- "lastSuccess": "2026-12-16",
- "lastAttempt": "2026-12-16",
+ "lastSuccess": "2026-12-22",
+ "lastAttempt": "2026-12-22",
  "note": null,
  "sourceUrls": [
   "https://programs.sbs.co.kr/culture/lifemaster/boards/55736?cmd=list&page=1"
@@ -716,7 +716,6213 @@
     "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7550",
     "checkedAt": "2026-11-29"
    }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1060:핫코베이커리",
+   "name": "핫코베이커리",
+   "address": "서울 강남구 역삼동 686-1",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1060,
+    "title": "빵의 전쟁 서울 최고의 빵",
+    "postedAt": "2026-12-21",
+    "airDate": null,
+    "boardNo": "7630",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7630",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1060:하티하티하우스",
+   "name": "하티하티하우스",
+   "address": "서울 종로구 안국동 114-1",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1060,
+    "title": "빵의 전쟁 서울 최고의 빵",
+    "postedAt": "2026-12-21",
+    "airDate": null,
+    "boardNo": "7630",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7630",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1060:박쿤스트",
+   "name": "박쿤스트",
+   "address": "서울 관악구 봉천동 738-126",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1060,
+    "title": "빵의 전쟁 서울 최고의 빵",
+    "postedAt": "2026-12-21",
+    "airDate": null,
+    "boardNo": "7630",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7630",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1060:신진원",
+   "name": "신진원",
+   "address": "서울 성북구 보문동5가 51",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1060,
+    "title": "은둔식달 BEST",
+    "postedAt": "2026-12-21",
+    "airDate": null,
+    "boardNo": "7630",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7630",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1059:금곡반점",
+   "name": "금곡반점",
+   "address": "경기 파주시 법원읍 술이홀로1333번길 25",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "탕수육"
+   ],
+   "badge": {
+    "episode": 1059,
+    "title": "은둔식달 – 파주 3대 중식당 옛날 탕수육 달인",
+    "postedAt": "2026-12-17",
+    "airDate": null,
+    "boardNo": "7627",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7627",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1058:띤꾸이",
+   "name": "띤꾸이",
+   "address": "서울 강남구 신사동 543-3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "쌀국수"
+   ],
+   "badge": {
+    "episode": 1058,
+    "title": "2027년 미슐○ 선정 - 베트남 분짜 · 쌀국수 달인",
+    "postedAt": "2026-12-07",
+    "airDate": null,
+    "boardNo": "7623",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7623",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1058:잉글",
+   "name": "잉글",
+   "address": "서울 성동구 성수동1가 13-383",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1058,
+    "title": "바비큐 샌드위치 · 대만 도넛 달인",
+    "postedAt": "2026-12-07",
+    "airDate": null,
+    "boardNo": "7623",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7623",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1058:오도넛한남점",
+   "name": "오도넛 한남점",
+   "address": "서울 용산구 한남동 683-57",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1058,
+    "title": "바비큐 샌드위치 · 대만 도넛 달인",
+    "postedAt": "2026-12-07",
+    "airDate": null,
+    "boardNo": "7623",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7623",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1057:백세칼국수마포본점",
+   "name": "백세칼국수 마포본점",
+   "address": "서울 마포구 마포대로12길 17",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1057,
+    "title": "은둔식달 – 강북 최고의 칼국수・만두 달인",
+    "postedAt": "2026-11-30",
+    "airDate": null,
+    "boardNo": "7621",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7621",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1057:호떡매니아",
+   "name": "호떡매니아",
+   "address": "서울특별시 송파구 석촌호수로 72-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "호떡"
+   ],
+   "badge": {
+    "episode": 1057,
+    "title": "청결 끝판왕 반도체 호떡 달인",
+    "postedAt": "2026-11-30",
+    "airDate": null,
+    "boardNo": "7621",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7621",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1037:장만만두",
+   "name": "장만만두",
+   "address": "서울특별시 종로구 보문로 21",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "만두"
+   ],
+   "badge": {
+    "episode": 1037,
+    "title": "전설의 귀환! M슐랭 만두",
+    "postedAt": "2026-06-29",
+    "airDate": null,
+    "boardNo": "7552",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7552",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1036:샛별반점",
+   "name": "샛별반점",
+   "address": "경기 포천시 소흘읍 직동리 399-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "탕수육"
+   ],
+   "badge": {
+    "episode": 1036,
+    "title": "상추 쌈 탕수육 달인",
+    "postedAt": "2026-06-22",
+    "airDate": null,
+    "boardNo": "7551",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7551",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1036:부요네뜨",
+   "name": "부요네뜨",
+   "address": "서울 성동구 금호동1가 1775-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 1036,
+    "title": "빵의 전쟁 – 서울 최고의 바게트는 과연?",
+    "postedAt": "2026-06-22",
+    "airDate": null,
+    "boardNo": "7551",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7551",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1036:바게틴",
+   "name": "바게틴",
+   "address": "서울 서초구 방배동 983-11 103호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 1036,
+    "title": "빵의 전쟁 – 서울 최고의 바게트는 과연?",
+    "postedAt": "2026-06-22",
+    "airDate": null,
+    "boardNo": "7551",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7551",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1036:이봄",
+   "name": "이봄",
+   "address": "서울 영등포구 영등포동 624-20",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 1036,
+    "title": "빵의 전쟁 – 서울 최고의 바게트는 과연?",
+    "postedAt": "2026-06-22",
+    "airDate": null,
+    "boardNo": "7551",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7551",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1036:비바디앙",
+   "name": "비바디앙",
+   "address": "서울 강서구 마곡동 794",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 1036,
+    "title": "빵의 전쟁 – 서울 최고의 바게트는 과연?",
+    "postedAt": "2026-06-22",
+    "airDate": null,
+    "boardNo": "7551",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7551",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1036:율베이커리",
+   "name": "율베이커리",
+   "address": "서울 강동구 성내동 381-32",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 1036,
+    "title": "빵의 전쟁 – 서울 최고의 바게트는 과연?",
+    "postedAt": "2026-06-22",
+    "airDate": null,
+    "boardNo": "7551",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7551",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1034:구루몽",
+   "name": "구루몽",
+   "address": "경기 남양주시 다산동 4434",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 1034,
+    "title": "산딸기 바게트 달인",
+    "postedAt": "2026-06-14",
+    "airDate": null,
+    "boardNo": "7549",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7549",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1034:호밀밭",
+   "name": "호밀밭",
+   "address": "서울 서대문구 창천동 4-77",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "빙수"
+   ],
+   "badge": {
+    "episode": 1034,
+    "title": "빙수 덕후",
+    "postedAt": "2026-06-14",
+    "airDate": null,
+    "boardNo": "7549",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7549",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1034:기댈빙",
+   "name": "기댈빙",
+   "address": "서울 성동구 성수동1가 685-414",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "빙수"
+   ],
+   "badge": {
+    "episode": 1034,
+    "title": "빙수 덕후",
+    "postedAt": "2026-06-14",
+    "airDate": null,
+    "boardNo": "7549",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7549",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1034:무심",
+   "name": "무심",
+   "address": "서울 용산구 후암동 105-109",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "빙수"
+   ],
+   "badge": {
+    "episode": 1034,
+    "title": "빙수 덕후",
+    "postedAt": "2026-06-14",
+    "airDate": null,
+    "boardNo": "7549",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7549",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1034:코리야성수",
+   "name": "코리야 성수",
+   "address": "서울 성동구 성수동1가 656-640",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "빙수"
+   ],
+   "badge": {
+    "episode": 1034,
+    "title": "빙수 덕후",
+    "postedAt": "2026-06-14",
+    "airDate": null,
+    "boardNo": "7549",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7549",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1033:장블랑제리",
+   "name": "장블랑제리",
+   "address": "서울 관악구 봉천동 1660-6",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "단팥빵"
+   ],
+   "badge": {
+    "episode": 1033,
+    "title": "빵의 전쟁 – 대한민국 최고의 단팥빵",
+    "postedAt": "2026-06-12",
+    "airDate": null,
+    "boardNo": "7548",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7548",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1033:팥알로",
+   "name": "팥알로",
+   "address": "서울 용산구 한남동 72-17",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "단팥빵"
+   ],
+   "badge": {
+    "episode": 1033,
+    "title": "빵의 전쟁 – 대한민국 최고의 단팥빵",
+    "postedAt": "2026-06-12",
+    "airDate": null,
+    "boardNo": "7548",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7548",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1033:이야빠빵",
+   "name": "이야빠빵",
+   "address": "서울 도봉구 도봉동 600",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "단팥빵"
+   ],
+   "badge": {
+    "episode": 1033,
+    "title": "빵의 전쟁 – 대한민국 최고의 단팥빵",
+    "postedAt": "2026-06-12",
+    "airDate": null,
+    "boardNo": "7548",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7548",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1032:타이24",
+   "name": "타이 24",
+   "address": "서울 중구 을지로2가 199-64",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1032,
+    "title": "태국 대사가 추천하는 태국 요리 달인",
+    "postedAt": "2026-05-25",
+    "airDate": null,
+    "boardNo": "7546",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7546",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1031:철산장",
+   "name": "철산장",
+   "address": "서울 영등포구 문래동2가 34-11",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "냉면"
+   ],
+   "badge": {
+    "episode": 1031,
+    "title": "평양냉면의 달인",
+    "postedAt": "2026-05-18",
+    "airDate": null,
+    "boardNo": "7543",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7543",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1031:옛날칼국수",
+   "name": "옛날칼국수",
+   "address": "서울 노원구 동일로 1417",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "칼국수"
+   ],
+   "badge": {
+    "episode": 1031,
+    "title": "은둔식달 - 2대째 칼국수, 열무김치(보리밥) 달인",
+    "postedAt": "2026-05-18",
+    "airDate": null,
+    "boardNo": "7543",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7543",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1030:망원동막국수",
+   "name": "망원동 막국수",
+   "address": "서울 마포구 망원동 377-12",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "막국수"
+   ],
+   "badge": {
+    "episode": 1030,
+    "title": "은둔식달 – 동해에서 온 막국수 달인",
+    "postedAt": "2026-05-11",
+    "airDate": null,
+    "boardNo": "7542",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7542",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1030:일이사당",
+   "name": "일이사당",
+   "address": "서울 관악구 남현동 1066-7",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 1030,
+    "title": "빵의 전쟁 – 대한민국 최고의 크루아상",
+    "postedAt": "2026-05-11",
+    "airDate": null,
+    "boardNo": "7542",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7542",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1030:트위그패스츄리",
+   "name": "트위그 패스츄리",
+   "address": "서울 노원구 공릉동 561-12",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 1030,
+    "title": "빵의 전쟁 – 대한민국 최고의 크루아상",
+    "postedAt": "2026-05-11",
+    "airDate": null,
+    "boardNo": "7542",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7542",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1030:마므레크로와상",
+   "name": "마므레 크로와상",
+   "address": "경기 부천시 원미구 상동 544-5",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 1030,
+    "title": "빵의 전쟁 – 대한민국 최고의 크루아상",
+    "postedAt": "2026-05-11",
+    "airDate": null,
+    "boardNo": "7542",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7542",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1029:서울진",
+   "name": "서울진",
+   "address": "서울 마포구 와우산로 29 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1029,
+    "title": "은둔식달 - 마포 김치찌개 • 계란말이 달인, 을지로 골뱅이 소면 • 계란말이 달인",
+    "postedAt": "2026-05-04",
+    "airDate": null,
+    "boardNo": "7539",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7539",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1029:동표골뱅이",
+   "name": "동표골뱅이",
+   "address": "서울 중구 명동9길 43",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1029,
+    "title": "은둔식달 - 마포 김치찌개 • 계란말이 달인, 을지로 골뱅이 소면 • 계란말이 달인",
+    "postedAt": "2026-05-04",
+    "airDate": null,
+    "boardNo": "7539",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7539",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1029:K135cm",
+   "name": "K1 35cm",
+   "address": "서울특별시 마포구 홍익로3길 19",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1029,
+    "title": "35cm 아이스크림 달인",
+    "postedAt": "2026-05-04",
+    "airDate": null,
+    "boardNo": "7539",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7539",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1028:엉클스도넛",
+   "name": "엉클스 도넛",
+   "address": "경기 수원시 영통구 망포동 41-51",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "도넛"
+   ],
+   "badge": {
+    "episode": 1028,
+    "title": "경기도를 평정한 도넛 달인",
+    "postedAt": "2026-04-27",
+    "airDate": null,
+    "boardNo": "7536",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7536",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1028:시루원",
+   "name": "시루원",
+   "address": "서울 중랑구 중화동 314-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "호박떡"
+   ],
+   "badge": {
+    "episode": 1028,
+    "title": "빵의 전쟁 – 대한민국 최고의 호박떡",
+    "postedAt": "2026-04-27",
+    "airDate": null,
+    "boardNo": "7536",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7536",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1028:송림병",
+   "name": "송림병",
+   "address": "경기 고양시 일산서구 대화동 866",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "호박떡"
+   ],
+   "badge": {
+    "episode": 1028,
+    "title": "빵의 전쟁 – 대한민국 최고의 호박떡",
+    "postedAt": "2026-04-27",
+    "airDate": null,
+    "boardNo": "7536",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7536",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1028:충무식",
+   "name": "충무식",
+   "address": "서울 서초구 서초동 1712-2",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1028,
+    "title": "통영식 요리 달인",
+    "postedAt": "2026-04-27",
+    "airDate": null,
+    "boardNo": "7536",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7536",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1027:핫코베이커리",
+   "name": "핫코베이커리",
+   "address": "서울 강남구 역삼동 686-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 1027,
+    "title": "빵의 전쟁 – 대한민국 최고의 소금빵",
+    "postedAt": "2026-04-20",
+    "airDate": null,
+    "boardNo": "7531",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7531",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1027:타마노카신세계백화점강남점",
+   "name": "타마노카 신세계백화점 강남점",
+   "address": "서울 서초구 반포동 19-3",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1027,
+    "title": "베이비 카스텔라 달인",
+    "postedAt": "2026-04-20",
+    "airDate": null,
+    "boardNo": "7531",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7531",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1026:풍년비빔국수",
+   "name": "풍년비빔국수",
+   "address": "서울 강동구 성내동 50-26",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "비빔국수"
+   ],
+   "badge": {
+    "episode": 1026,
+    "title": "은둔식달 – 비빔국수",
+    "postedAt": "2026-04-13",
+    "airDate": null,
+    "boardNo": "7525",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7525",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1026:구스베리",
+   "name": "구스베리",
+   "address": "서울 동작구 사당동 141-63",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 1026,
+    "title": "빵의 전쟁 – 대한민국 최고의 소금빵",
+    "postedAt": "2026-04-13",
+    "airDate": null,
+    "boardNo": "7525",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7525",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1026:수원용갈이뷔페",
+   "name": "수원 용갈이 뷔페",
+   "address": "경기 수원시 영통구 원천동 554",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1026,
+    "title": "한식 뷔페 가족 달인",
+    "postedAt": "2026-04-13",
+    "airDate": null,
+    "boardNo": "7525",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7525",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1025:요쇼쿠야코우",
+   "name": "요쇼쿠야코우",
+   "address": "서울 마포구 월드컵북로6길 88 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1025,
+    "title": "비후카츠 달인",
+    "postedAt": "2026-04-06",
+    "airDate": null,
+    "boardNo": "7516",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7516",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1025:호기하우스샌드위치",
+   "name": "호기하우스샌드위치",
+   "address": "서울 강동구 성내동 319-10",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 1025,
+    "title": "1초 샌드위치 포장 달인 & 중국에서 온 도삭면 달인",
+    "postedAt": "2026-04-06",
+    "airDate": null,
+    "boardNo": "7516",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7516",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1025:레타주",
+   "name": "레타주",
+   "address": "서울 성동구 성수동1가 656-686",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1025,
+    "title": "김근호 셰프의 추천 최고의 달인 - 아일랜드 M슐랭 출신 테린 달인",
+    "postedAt": "2026-04-06",
+    "airDate": null,
+    "boardNo": "7516",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7516",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1024:부우",
+   "name": "부우",
+   "address": "서울 송파구 문정동 620",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 1024,
+    "title": "빵의 전쟁 – 대한민국 1등 식빵은?",
+    "postedAt": "2026-03-30",
+    "airDate": null,
+    "boardNo": "7503",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7503",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1024:교토마블",
+   "name": "교토마블",
+   "address": "서울 용산구 용산동5가 24-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 1024,
+    "title": "빵의 전쟁 – 대한민국 1등 식빵은?",
+    "postedAt": "2026-03-30",
+    "airDate": null,
+    "boardNo": "7503",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7503",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1024:로이베이커리카페",
+   "name": "로이베이커리카페",
+   "address": "서울 광진구 자양동 553-476",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 1024,
+    "title": "빵의 전쟁 – 대한민국 1등 식빵은?",
+    "postedAt": "2026-03-30",
+    "airDate": null,
+    "boardNo": "7503",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7503",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1024:참새보리식빵",
+   "name": "참새보리식빵",
+   "address": "경기 부천시 소사구 심곡본동 532-7",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 1024,
+    "title": "빵의 전쟁 – 대한민국 1등 식빵은?",
+    "postedAt": "2026-03-30",
+    "airDate": null,
+    "boardNo": "7503",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7503",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1024:아벡제이",
+   "name": "아벡제이",
+   "address": "서울 강남구 도곡동 909-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 1024,
+    "title": "빵의 전쟁 – 대한민국 1등 식빵은?",
+    "postedAt": "2026-03-30",
+    "airDate": null,
+    "boardNo": "7503",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7503",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1023:고코",
+   "name": "고코",
+   "address": "서울 종로구 내수동 72",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "주먹밥"
+   ],
+   "badge": {
+    "episode": 1023,
+    "title": "김근호 셰프 추천 최고의 달인 - 광화문 주먹밥 달인",
+    "postedAt": "2026-03-23",
+    "airDate": null,
+    "boardNo": "7501",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7501",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1023:밀도메인",
+   "name": "밀도메인",
+   "address": "서울 용산구 한강로2가 426",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "통밀빵"
+   ],
+   "badge": {
+    "episode": 1023,
+    "title": "빵의 전쟁 - 대한민국 통밀빵 최강자는?",
+    "postedAt": "2026-03-23",
+    "airDate": null,
+    "boardNo": "7501",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7501",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1023:숏앤심플사워도우",
+   "name": "숏앤심플사워도우",
+   "address": "서울 서대문구 연희동 80-3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "통밀빵"
+   ],
+   "badge": {
+    "episode": 1023,
+    "title": "빵의 전쟁 - 대한민국 통밀빵 최강자는?",
+    "postedAt": "2026-03-23",
+    "airDate": null,
+    "boardNo": "7501",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7501",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1022:띠디",
+   "name": "띠디",
+   "address": "경기 김포시 구래동 6884-1 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1022,
+    "title": "은둔식달 – 김포를 뒤흔든 中食",
+    "postedAt": "2026-03-16",
+    "airDate": null,
+    "boardNo": "7500",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7500",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1022:밀도메인",
+   "name": "밀도메인",
+   "address": "서울 용산구 한강로2가 426",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "통밀빵"
+   ],
+   "badge": {
+    "episode": 1022,
+    "title": "빵의 전쟁 – 대한민국 최고의 통밀빵",
+    "postedAt": "2026-03-16",
+    "airDate": null,
+    "boardNo": "7500",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7500",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1022:숏앤심플사워도우",
+   "name": "숏앤심플사워도우",
+   "address": "서울 서대문구 연희동 80-3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "통밀빵"
+   ],
+   "badge": {
+    "episode": 1022,
+    "title": "빵의 전쟁 – 대한민국 최고의 통밀빵",
+    "postedAt": "2026-03-16",
+    "airDate": null,
+    "boardNo": "7500",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7500",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1021:하루",
+   "name": "하루",
+   "address": "경기 성남시 분당구 삼평동 680",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1021,
+    "title": "김근호 셰프의 추천! 최고의 달인",
+    "postedAt": "2026-03-02",
+    "airDate": null,
+    "boardNo": "7499",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7499",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1021:아벡제이베이커리",
+   "name": "아벡제이",
+   "address": "서울 강남구 도곡동 909-4",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1021,
+    "title": "맑은 버터 빵의 달인",
+    "postedAt": "2026-03-02",
+    "airDate": null,
+    "boardNo": "7499",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7499",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1021:아벡재이",
+   "name": "아벡재이",
+   "address": "서울 마포구 망원동 484-7",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1021,
+    "title": "프랑스 남부 요리 달인",
+    "postedAt": "2026-03-02",
+    "airDate": null,
+    "boardNo": "7499",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7499",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1020:중국",
+   "name": "중국",
+   "address": "서울 종로구 청운동 59-1",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1020,
+    "title": "은둔식달 – 짬뽕밥·짬뽕·탕수육 달인 & 짬뽕·유린기 달인",
+    "postedAt": "2026-02-23",
+    "airDate": null,
+    "boardNo": "7498",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7498",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1020:중화요리팔공",
+   "name": "중화요리 팔공",
+   "address": "서울 관악구 신림동 10-621",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1020,
+    "title": "은둔식달 – 짬뽕밥·짬뽕·탕수육 달인 & 짬뽕·유린기 달인",
+    "postedAt": "2026-02-23",
+    "airDate": null,
+    "boardNo": "7498",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7498",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1020:비엣남",
+   "name": "비엣남",
+   "address": "경기 파주시 목동동 1052-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "쌀국수"
+   ],
+   "badge": {
+    "episode": 1020,
+    "title": "미국식 쌀국수 달인",
+    "postedAt": "2026-02-23",
+    "airDate": null,
+    "boardNo": "7498",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7498",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1018:스시노바",
+   "name": "스시노바",
+   "address": "서울 용산구 한강로3가 100",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1018,
+    "title": "캘리포니아 롤 달인",
+    "postedAt": "2026-02-09",
+    "airDate": null,
+    "boardNo": "7496",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7496",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1018:은마상가피자느반대치동학원가본점",
+   "name": "은마상가 피자느반 대치동학원가 본점",
+   "address": "서울 강남구 대치동 316",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "피자"
+   ],
+   "badge": {
+    "episode": 1018,
+    "title": "프랑스식 반죽 피자 달인",
+    "postedAt": "2026-02-09",
+    "airDate": null,
+    "boardNo": "7496",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7496",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1018:문식빵",
+   "name": "문식빵",
+   "address": "서울 마포구 동교로39길 4-8 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 1018,
+    "title": "저온 숙성 식빵 달인",
+    "postedAt": "2026-02-09",
+    "airDate": null,
+    "boardNo": "7496",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7496",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1017:바바라스키친",
+   "name": "바바라스키친",
+   "address": "서울 용산구 대사관로5길 17 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1017,
+    "title": "불맛 짜장 떡볶이 달인",
+    "postedAt": "2026-02-02",
+    "airDate": null,
+    "boardNo": "7495",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7495",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1016:새들러하우스",
+   "name": "새들러하우스",
+   "address": "서울 강남구 신사동 561-8",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1016,
+    "title": "두쫀쿠 달인",
+    "postedAt": "2026-01-27",
+    "airDate": null,
+    "boardNo": "7494",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7494",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1016:몬트쿠키김포구래점",
+   "name": "몬트쿠키 김포구래점",
+   "address": "경기도 김포시 김포한강10로 133번길 107 디원시티 시그니처 2층 M231호 몬트쿠키 김포구래점",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1016,
+    "title": "두쫀쿠 달인",
+    "postedAt": "2026-01-27",
+    "airDate": null,
+    "boardNo": "7494",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7494",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1015:할머니만두국",
+   "name": "할머니만두국",
+   "address": "서울 성북구 아리랑로19길 9-8",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "만두"
+   ],
+   "badge": {
+    "episode": 1015,
+    "title": "만두.찐빵 덕후 달인",
+    "postedAt": "2026-01-19",
+    "airDate": null,
+    "boardNo": "7493",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7493",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1015:봉식이옛날왕만두압구정본점",
+   "name": "봉식이옛날왕만두 압구정본점",
+   "address": "서울 강남구 논현로 841 제이비미소빌딩 117호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "만두"
+   ],
+   "badge": {
+    "episode": 1015,
+    "title": "만두.찐빵 덕후 달인",
+    "postedAt": "2026-01-19",
+    "airDate": null,
+    "boardNo": "7493",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7493",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1015:귀일만두",
+   "name": "귀일만두",
+   "address": "서울 성동구 장터길 31 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "만두"
+   ],
+   "badge": {
+    "episode": 1015,
+    "title": "만두.찐빵 덕후 달인",
+    "postedAt": "2026-01-19",
+    "airDate": null,
+    "boardNo": "7493",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7493",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1015:느루찐빵",
+   "name": "느루찐빵",
+   "address": "서울 중랑구 망우로55길 53 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "만두"
+   ],
+   "badge": {
+    "episode": 1015,
+    "title": "만두.찐빵 덕후 달인",
+    "postedAt": "2026-01-19",
+    "airDate": null,
+    "boardNo": "7493",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7493",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1015:맹자네떡복이",
+   "name": "맹자네떡복이",
+   "address": "서울 동대문구 망우로16길 5",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "떡볶이"
+   ],
+   "badge": {
+    "episode": 1015,
+    "title": "동대문 떡볶이 달인",
+    "postedAt": "2026-01-19",
+    "airDate": null,
+    "boardNo": "7493",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7493",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1015:박보영김밥",
+   "name": "박보영김밥",
+   "address": "서울 도봉구 창동 3-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 1015,
+    "title": "박고지 유부 김밥 달인",
+    "postedAt": "2026-01-19",
+    "airDate": null,
+    "boardNo": "7493",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7493",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1014:우리명품한우정직한",
+   "name": "우리명품한우 정직한",
+   "address": "서울 관악구 봉천동 1636-21",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "탕수육"
+   ],
+   "badge": {
+    "episode": 1014,
+    "title": "정육점 탕수육 달인",
+    "postedAt": "2026-01-12",
+    "airDate": null,
+    "boardNo": "7492",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7492",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1013:진국수",
+   "name": "진국수",
+   "address": "경기 고양시 덕양구 호국로 812번길 2 1층 5호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "잔치국수"
+   ],
+   "badge": {
+    "episode": 1013,
+    "title": "은둔식달 – 원당 잔치국수 달인 . 시흥 잔치국수 달인",
+    "postedAt": "2026-01-05",
+    "airDate": null,
+    "boardNo": "7491",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7491",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1013:좋은날국수집",
+   "name": "좋은날국수집",
+   "address": "경기 시흥시 범안로 336번길 6",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "잔치국수"
+   ],
+   "badge": {
+    "episode": 1013,
+    "title": "은둔식달 – 원당 잔치국수 달인 . 시흥 잔치국수 달인",
+    "postedAt": "2026-01-05",
+    "airDate": null,
+    "boardNo": "7491",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7491",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1012:명륜손칼국수",
+   "name": "명륜손칼국수",
+   "address": "서울 종로구 명륜1가 31-23",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1012,
+    "title": "은둔식달 – 칼국수·양지 수육 달인",
+    "postedAt": "2026-01-03",
+    "airDate": null,
+    "boardNo": "7490",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7490",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1012:보영만두잠실점",
+   "name": "보영만두 잠실점",
+   "address": "서울 송파구 방이동 28-2",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1012,
+    "title": "송파 알바 여신",
+    "postedAt": "2026-01-03",
+    "airDate": null,
+    "boardNo": "7490",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7490",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1011:육미간짜장·탕수육달인",
+   "name": "육미 간짜장·탕수육 달인",
+   "address": "서울 동대문구 약령시로 90",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1011,
+    "title": "은둔식달 – 육미 간짜장•탕수육 달인 & 성시경이 극찬한 짬뽕의 달인",
+    "postedAt": "2025-12-22",
+    "airDate": null,
+    "boardNo": "7489",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7489",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1011:성시경이극찬한짬뽕의달인",
+   "name": "성시경이 극찬한 짬뽕의 달인",
+   "address": "서울 강서구 금낭화로24나길 21 이루미팰리스 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1011,
+    "title": "은둔식달 – 육미 간짜장•탕수육 달인 & 성시경이 극찬한 짬뽕의 달인",
+    "postedAt": "2025-12-22",
+    "airDate": null,
+    "boardNo": "7489",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7489",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1010:서교난면방",
+   "name": "서교난면방",
+   "address": "서울 마포구 서교동 444-16",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "국수"
+   ],
+   "badge": {
+    "episode": 1010,
+    "title": "난면 국수 달인",
+    "postedAt": "2025-12-15",
+    "airDate": null,
+    "boardNo": "7457",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7457",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1010:철길떡볶이",
+   "name": "철길떡볶이",
+   "address": "서울 서대문구 충정로3가 143-2",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "떡볶이"
+   ],
+   "badge": {
+    "episode": 1010,
+    "title": "대한민국 1등 밀떡볶이의 귀환",
+    "postedAt": "2025-12-15",
+    "airDate": null,
+    "boardNo": "7457",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7457",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1009:명일칼국수",
+   "name": "명일칼국수",
+   "address": "서울 동작구 여의대방로 22 우성아파트",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "칼국수"
+   ],
+   "badge": {
+    "episode": 1009,
+    "title": "은둔식달 – 서울 칼국수 미식 성지 톱 투",
+    "postedAt": "2025-12-08",
+    "airDate": null,
+    "boardNo": "7420",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7420",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1009:청송손칼국수",
+   "name": "청송손칼국수",
+   "address": "서울 중구 을지로18길 5",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "칼국수"
+   ],
+   "badge": {
+    "episode": 1009,
+    "title": "은둔식달 – 서울 칼국수 미식 성지 톱 투",
+    "postedAt": "2025-12-08",
+    "airDate": null,
+    "boardNo": "7420",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7420",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1009:카시야",
+   "name": "카시야",
+   "address": "서울 서대문구 연희로 117",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "찹쌀떡"
+   ],
+   "badge": {
+    "episode": 1009,
+    "title": "딸기•무화과 찹쌀떡 달인",
+    "postedAt": "2025-12-08",
+    "airDate": null,
+    "boardNo": "7420",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7420",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1009:중화식용산점",
+   "name": "중화식 용산점",
+   "address": "서울 용산구 한강대로62나길 7-4 지하, 지상1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1009,
+    "title": "대만식 덮밥. 족발 달인",
+    "postedAt": "2025-12-08",
+    "airDate": null,
+    "boardNo": "7420",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7420",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1008:귀엽떡볶이",
+   "name": "귀엽 떡볶이",
+   "address": "서울 종로구 돈의동 137 (CGV 피카디리1958 옆)",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "떡볶이"
+   ],
+   "badge": {
+    "episode": 1008,
+    "title": "전설의 귀환 – 종로 한 판 떡볶이 김귀엽 달인",
+    "postedAt": "2025-12-01",
+    "airDate": null,
+    "boardNo": "7419",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7419",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1007:케이크아웃서울",
+   "name": "케이크아웃 서울",
+   "address": "서울 용산구 회나무로13가길 28 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "케이크"
+   ],
+   "badge": {
+    "episode": 1007,
+    "title": "와인잔 케이크 달인",
+    "postedAt": "2025-11-24",
+    "airDate": null,
+    "boardNo": "7418",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7418",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1007:초마면가",
+   "name": "초마면가",
+   "address": "경기 파주시 미래로 603 상가동 103호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1007,
+    "title": "양동근의 보석 같은 우리 동네 중식당 - 군만두. 간짜장 달인, 일산 짬뽕 . 중화비빔밥 달인, 파주 짬뽕 달인",
+    "postedAt": "2025-11-24",
+    "airDate": null,
+    "boardNo": "7418",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7418",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1005:미식당",
+   "name": "미식당",
+   "address": "경기 성남시 분당구 내정로165번길 38 금호행복시장 지하 1층 27호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1005,
+    "title": "쌀국수•팟타이 달인",
+    "postedAt": "2025-11-10",
+    "airDate": null,
+    "boardNo": "7416",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7416",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1005:명동곰돌이",
+   "name": "명동 곰돌이",
+   "address": "서울 서초구 서초동 1696-4",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1005,
+    "title": "은둔식달 – 치킨, 참국수 달인 & 개성식 김치만두 달인",
+    "postedAt": "2025-11-10",
+    "airDate": null,
+    "boardNo": "7416",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7416",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1005:개성김치손만두",
+   "name": "개성김치손만두",
+   "address": "서울 강동구 고덕동 635-3",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1005,
+    "title": "은둔식달 – 치킨, 참국수 달인 & 개성식 김치만두 달인",
+    "postedAt": "2025-11-10",
+    "airDate": null,
+    "boardNo": "7416",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7416",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1005:혜화역계란빵",
+   "name": "혜화역 계란빵",
+   "address": "서울 종로구 동숭동 혜화역 2번출구",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1005,
+    "title": "명동 계란빵 달인, 인천 국화빵 달인, 부산 땅콩빵 달인",
+    "postedAt": "2025-11-10",
+    "airDate": null,
+    "boardNo": "7416",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7416",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1004:대치동꽈배기",
+   "name": "대치동 꽈배기",
+   "address": "서울 강남구 대치동 990",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 1004,
+    "title": "강남 꽈배기 달인",
+    "postedAt": "2025-11-03",
+    "airDate": null,
+    "boardNo": "7415",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7415",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1003:핏제리아루카네",
+   "name": "핏제리아루카네",
+   "address": "경기 양평군 강상면 병산리 431-2",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "피자"
+   ],
+   "badge": {
+    "episode": 1003,
+    "title": "나폴리 화덕 피자 달인",
+    "postedAt": "2025-10-20",
+    "airDate": null,
+    "boardNo": "7414",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7414",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1003:연이네반찬",
+   "name": "연이네 반찬",
+   "address": "서울 강동구 성내동 435-30",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1003,
+    "title": "집 반찬의 달인",
+    "postedAt": "2025-10-20",
+    "airDate": null,
+    "boardNo": "7414",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7414",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1003:베이커리어썸피넛",
+   "name": "베이커리 어썸 피넛",
+   "address": "서울 성북구 동선동2가 125",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1003,
+    "title": "밀죽(풀탕종) 소금빵•식빵 달인",
+    "postedAt": "2025-10-20",
+    "airDate": null,
+    "boardNo": "7414",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7414",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1002:헤이즈밀",
+   "name": "헤이즈밀",
+   "address": "서울 강남구 신사동 546-17",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "사워도우"
+   ],
+   "badge": {
+    "episode": 1002,
+    "title": "M슐랭 3스타 샌프란시스코식 사워도우 달인",
+    "postedAt": "2025-09-29",
+    "airDate": null,
+    "boardNo": "7413",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7413",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1002:율동칼국수",
+   "name": "율동칼국수",
+   "address": "서울 종로구 재동 9",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "칼국수"
+   ],
+   "badge": {
+    "episode": 1002,
+    "title": "대나무 봉 반죽 칼국수 달인",
+    "postedAt": "2025-09-29",
+    "airDate": null,
+    "boardNo": "7413",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7413",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1002:짱모야",
+   "name": "짱모야",
+   "address": "서울 서초구 반포동 19-1",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1002,
+    "title": "은둔식달 외전",
+    "postedAt": "2025-09-29",
+    "airDate": null,
+    "boardNo": "7413",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7413",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1002:오장도너츠맛집",
+   "name": "오장도너츠맛집",
+   "address": "서울 중구 오장동 139-11",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1002,
+    "title": "은둔식달 외전",
+    "postedAt": "2025-09-29",
+    "airDate": null,
+    "boardNo": "7413",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7413",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1002:다람",
+   "name": "다람",
+   "address": "서울 강동구 성내동 443",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 1002,
+    "title": "은둔식달 외전",
+    "postedAt": "2025-09-29",
+    "airDate": null,
+    "boardNo": "7413",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7413",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1001:가츠잇",
+   "name": "가츠잇",
+   "address": "경기 고양시 일산동구 정발산동 1273-6",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "돈가스"
+   ],
+   "badge": {
+    "episode": 1001,
+    "title": "돈가스 달인",
+    "postedAt": "2025-09-22",
+    "airDate": null,
+    "boardNo": "7412",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7412",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:1001:뇨끼테리아피우",
+   "name": "뇨끼테리아 피우",
+   "address": "서울 마포구 동교로 212-8 벽돌집 초록색문",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "뇨키"
+   ],
+   "badge": {
+    "episode": 1001,
+    "title": "토리노식 뇨키 달인",
+    "postedAt": "2025-09-22",
+    "airDate": null,
+    "boardNo": "7412",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7412",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:999:주수사",
+   "name": "주수사",
+   "address": "서울 동대문구 이문동 324-49",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 999,
+    "title": "은둔식달 - 바다가 있는 동네(?)의 초밥 달인",
+    "postedAt": "2025-09-08",
+    "airDate": null,
+    "boardNo": "7410",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7410",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:999:스시준",
+   "name": "스시준",
+   "address": "서울 동대문구 휘경동 281-6",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 999,
+    "title": "은둔식달 - 바다가 있는 동네(?)의 초밥 달인",
+    "postedAt": "2025-09-08",
+    "airDate": null,
+    "boardNo": "7410",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7410",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:999:리넥츠",
+   "name": "리넥츠",
+   "address": "서울 중구 신당동 333-8, 명은(명지)빌딩 4층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 999,
+    "title": "은둔식달 - 바다가 있는 동네(?)의 초밥 달인",
+    "postedAt": "2025-09-08",
+    "airDate": null,
+    "boardNo": "7410",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7410",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:998:하노이맛집",
+   "name": "하노이맛집",
+   "address": "서울 서대문구 충정로2가 99-27",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 998,
+    "title": "베트남 요리 달인",
+    "postedAt": "2025-09-01",
+    "airDate": null,
+    "boardNo": "7409",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7409",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:브릭베이글",
+   "name": "브릭베이글",
+   "address": "서울 마포구 망원동 338-64",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:투떰즈업",
+   "name": "투떰즈업",
+   "address": "서울 마포구 망원동 404-42",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:포틀리에",
+   "name": "포틀리에",
+   "address": "서울 성북구 정릉동 670-5",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:세이지핀치",
+   "name": "세이지핀치",
+   "address": "서울 종로구 필운동 82-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:메종조",
+   "name": "메종조",
+   "address": "서울 서초구 서초동 1476-10",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:감자집",
+   "name": "감자집",
+   "address": "서울 강동구 천호대로168나길 46 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:997:베카프리미엄델리샵",
+   "name": "베카프리미엄델리샵",
+   "address": "서울 강남구 대치동 953-22",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 997,
+    "title": "샌드위치 덕후 달인",
+    "postedAt": "2025-08-25",
+    "airDate": null,
+    "boardNo": "7408",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7408",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:995:소곤면옥양천향교본점",
+   "name": "소곤면옥 양천향교본점",
+   "address": "서울 강서구 양천로47길 20",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "냉면"
+   ],
+   "badge": {
+    "episode": 995,
+    "title": "전설의 냉면 할머니",
+    "postedAt": "2025-08-11",
+    "airDate": null,
+    "boardNo": "7404",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7404",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:995:태천면옥",
+   "name": "태천면옥",
+   "address": "서울 광진구 광장동 258-39",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "냉면"
+   ],
+   "badge": {
+    "episode": 995,
+    "title": "은둔식달 – 숨어 있는 진짜 평양냉면의 달인",
+    "postedAt": "2025-08-11",
+    "airDate": null,
+    "boardNo": "7404",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7404",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:995:서평면옥",
+   "name": "서평면옥",
+   "address": "서울 동작구 신대방동 395-70",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "냉면"
+   ],
+   "badge": {
+    "episode": 995,
+    "title": "은둔식달 – 숨어 있는 진짜 평양냉면의 달인",
+    "postedAt": "2025-08-11",
+    "airDate": null,
+    "boardNo": "7404",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7404",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:994:부산밀면냉면",
+   "name": "부산밀면냉면",
+   "address": "서울 동대문구 이문동 339-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "밀면"
+   ],
+   "badge": {
+    "episode": 994,
+    "title": "동대문 밀면 달인 & 시흥 밀면 달인",
+    "postedAt": "2025-08-04",
+    "airDate": null,
+    "boardNo": "7403",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7403",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:994:방아밀면",
+   "name": "방아밀면",
+   "address": "경기 시흥시 조남동 537-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "밀면"
+   ],
+   "badge": {
+    "episode": 994,
+    "title": "동대문 밀면 달인 & 시흥 밀면 달인",
+    "postedAt": "2025-08-04",
+    "airDate": null,
+    "boardNo": "7403",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7403",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:994:쉐프스라운지",
+   "name": "쉐프스라운지",
+   "address": "경기 안산시 단원구 고잔동 716-6",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "파스타"
+   ],
+   "badge": {
+    "episode": 994,
+    "title": "토마토 해물 파스타의 달인",
+    "postedAt": "2025-08-04",
+    "airDate": null,
+    "boardNo": "7403",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7403",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:993:우라프라우드",
+   "name": "우라프라우드",
+   "address": "서울 마포구 동교로38길 6 4층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 993,
+    "title": "이산 출신 태국 왕실 요리 달인",
+    "postedAt": "2025-07-28",
+    "airDate": null,
+    "boardNo": "7402",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7402",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:992:돌담집",
+   "name": "돌담집",
+   "address": "서울 종로구 신문로1가 238",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "달걀말이"
+   ],
+   "badge": {
+    "episode": 992,
+    "title": "서울 양대산맥 달걀말이",
+    "postedAt": "2025-07-21",
+    "airDate": null,
+    "boardNo": "7401",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7401",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:992:현대정육식당",
+   "name": "현대정육식당",
+   "address": "서울 강남구 청담동 1-25",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "달걀말이"
+   ],
+   "badge": {
+    "episode": 992,
+    "title": "서울 양대산맥 달걀말이",
+    "postedAt": "2025-07-21",
+    "airDate": null,
+    "boardNo": "7401",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7401",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:992:쁘띠브루통",
+   "name": "쁘띠브루통",
+   "address": "서울 마포구 대흥동 241-24",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 992,
+    "title": "크루아상 · 퀸아망 달인",
+    "postedAt": "2025-07-21",
+    "airDate": null,
+    "boardNo": "7401",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7401",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:991:나랑가",
+   "name": "나랑가",
+   "address": "서울 마포구 성미산로 71 1층 나랑가",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 991,
+    "title": "은둔식달 - 일본 가가와식 냉우동 달인 & 참치 초밥 달인",
+    "postedAt": "2025-07-14",
+    "airDate": null,
+    "boardNo": "7400",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7400",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:991:해주옥덤벙소고기국밥",
+   "name": "해주옥덤벙 소고기국밥",
+   "address": "서울 강남구 언주로98길 33 지상1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "국수"
+   ],
+   "badge": {
+    "episode": 991,
+    "title": "황해도 해주식 덤벙 김치 • 리치말이국수 달인",
+    "postedAt": "2025-07-14",
+    "airDate": null,
+    "boardNo": "7400",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7400",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:990:파작",
+   "name": "파작",
+   "address": "서울 종로구 관철동 43-11",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "샌드위치"
+   ],
+   "badge": {
+    "episode": 990,
+    "title": "피자 샌드위치 달인",
+    "postedAt": "2025-07-07",
+    "airDate": null,
+    "boardNo": "7399",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7399",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:989:오일리버거잠실석촌호수직영점",
+   "name": "오일리버거 잠실석촌호수직영점",
+   "address": "서울 송파구 백제고분로41길 5 1~2층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "햄버거"
+   ],
+   "badge": {
+    "episode": 989,
+    "title": "양파튀김 수제 햄버거 달인",
+    "postedAt": "2025-06-30",
+    "airDate": null,
+    "boardNo": "7398",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7398",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:988:나따드나따",
+   "name": "나따드나따",
+   "address": "서울 성북구 동소문동1가 36",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타르트"
+   ],
+   "badge": {
+    "episode": 988,
+    "title": "에그타르트 달인",
+    "postedAt": "2025-06-23",
+    "airDate": null,
+    "boardNo": "7397",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7397",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:988:63뷔페파빌리온용산",
+   "name": "63뷔페 파빌리온 용산",
+   "address": "서울 용산구 한강로3가 40-999",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 988,
+    "title": "뷔페 달인들",
+    "postedAt": "2025-06-23",
+    "airDate": null,
+    "boardNo": "7397",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7397",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:987:해피누디",
+   "name": "해피누디",
+   "address": "경기 수원시 영통구 이의동 1351-6",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "마카롱"
+   ],
+   "badge": {
+    "episode": 987,
+    "title": "마카롱 달인",
+    "postedAt": "2025-06-16",
+    "airDate": null,
+    "boardNo": "7396",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7396",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:986:메이크베러띵스",
+   "name": "메이크베러띵스",
+   "address": "서울 마포구 망원동 57-88",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타르트"
+   ],
+   "badge": {
+    "episode": 986,
+    "title": "에그타르트 달인",
+    "postedAt": "2025-06-10",
+    "airDate": null,
+    "boardNo": "7395",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7395",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:985:한강초밥",
+   "name": "한강초밥",
+   "address": "서울 용산구 이촌로 224 한강쇼핑센터 지하1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 985,
+    "title": "은둔식달-3대 김초밥",
+    "postedAt": "2025-06-02",
+    "airDate": null,
+    "boardNo": "7394",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7394",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:985:수락",
+   "name": "수락",
+   "address": "서울 용산구 서빙고로 17 용산센트럴파크 해링턴스퀘어상가 1층 110호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 985,
+    "title": "은둔식달-3대 김초밥",
+    "postedAt": "2025-06-02",
+    "airDate": null,
+    "boardNo": "7394",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7394",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:984:평창진부막국수",
+   "name": "평창진부막국수",
+   "address": "경기 김포시 운양동 1152-5",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "막국수"
+   ],
+   "badge": {
+    "episode": 984,
+    "title": "막국수 달인",
+    "postedAt": "2025-05-26",
+    "airDate": null,
+    "boardNo": "7393",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7393",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:984:라그노",
+   "name": "라그노",
+   "address": "경기 부천시 원미구 원미로77번길 40-9 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 984,
+    "title": "부천 깜빠뉴 · 바게트 달인",
+    "postedAt": "2025-05-26",
+    "airDate": null,
+    "boardNo": "7393",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7393",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:983:숭례분식",
+   "name": "숭례분식",
+   "address": "서울특별시 중구 남대문시장 2길 5",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 983,
+    "title": "은둔식달-잔치국수계의 평양냉면",
+    "postedAt": "2025-05-19",
+    "airDate": null,
+    "boardNo": "7392",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7392",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:983:소문난명품잔치국수",
+   "name": "소문난명품잔치국수",
+   "address": "서울 동작구 노량진로26길 11",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 983,
+    "title": "은둔식달-잔치국수계의 평양냉면",
+    "postedAt": "2025-05-19",
+    "airDate": null,
+    "boardNo": "7392",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7392",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:981:빈혜원",
+   "name": "빈혜원",
+   "address": "경기 평택시 조개터로 4",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 981,
+    "title": "은둔식달 - 전국 TOP 평택 볶음밥 달인 & 인천 잔치국수 달인",
+    "postedAt": "2025-05-05",
+    "airDate": null,
+    "boardNo": "7390",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7390",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:981:메종알리스",
+   "name": "메종알리스",
+   "address": "서울 강남구 삼성로119길 14 주호빌딩",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 981,
+    "title": "프랑스 빵 달인",
+    "postedAt": "2025-05-05",
+    "airDate": null,
+    "boardNo": "7390",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7390",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:980:짱구네야끼만두",
+   "name": "짱구네 야끼만두",
+   "address": "서울 동대문구 경동시장로10길 45",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "군만두"
+   ],
+   "badge": {
+    "episode": 980,
+    "title": "튀김 군만두 달인",
+    "postedAt": "2025-04-28",
+    "airDate": null,
+    "boardNo": "7389",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7389",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:할머니국수집",
+   "name": "할머니국수집",
+   "address": "경기 고양시 덕양구 동헌로 205",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "비빔국수"
+   ],
+   "badge": {
+    "episode": 979,
+    "title": "비빔국수 달인",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:국수가",
+   "name": "국수가",
+   "address": "서울특별시 동작구 사당로16가길 18",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "비빔국수"
+   ],
+   "badge": {
+    "episode": 979,
+    "title": "비빔국수 달인",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:응큼떡볶이회기점",
+   "name": "응큼떡볶이 회기점",
+   "address": "서울 동대문구 이문로 20 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 979,
+    "title": "알바 달인",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:경동식당",
+   "name": "경동식당",
+   "address": "서울 동대문구 고산자로42길 12 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 979,
+    "title": "노포 덕후",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:진미통닭",
+   "name": "진미통닭",
+   "address": "서울 노원구 광운로 45",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 979,
+    "title": "노포 덕후",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:간판없는햄버거집",
+   "name": "간판없는 햄버거집",
+   "address": "서울 강서구 공항대로53가길 15",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 979,
+    "title": "노포 덕후",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:미소네",
+   "name": "미소네",
+   "address": "서울 동작구 동작대로7길 32",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 979,
+    "title": "노포 덕후",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:979:로프커피",
+   "name": "로프커피",
+   "address": "서울시 광진구 군자동 동일로304 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 979,
+    "title": "라테아트 달인",
+    "postedAt": "2025-04-21",
+    "airDate": null,
+    "boardNo": "7388",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7388",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:978:이원손칼국수",
+   "name": "이원손칼국수",
+   "address": "서울 중구 동호로 37길 33-16",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "쫄면"
+   ],
+   "badge": {
+    "episode": 978,
+    "title": "은둔식달 - 서울 대표 쫄면 TOP2",
+    "postedAt": "2025-04-14",
+    "airDate": null,
+    "boardNo": "7387",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7387",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:978:드림랜드",
+   "name": "드림랜드",
+   "address": "서울 성북구 월계로 166",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "쫄면"
+   ],
+   "badge": {
+    "episode": 978,
+    "title": "은둔식달 - 서울 대표 쫄면 TOP2",
+    "postedAt": "2025-04-14",
+    "airDate": null,
+    "boardNo": "7387",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7387",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:977:할매칼국수",
+   "name": "할매칼국수",
+   "address": "서울 강서구 월정로 108 (화곡동)",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "비빔국수"
+   ],
+   "badge": {
+    "episode": 977,
+    "title": "비빔국수 대가大家",
+    "postedAt": "2025-04-07",
+    "airDate": null,
+    "boardNo": "7381",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7381",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:977:라라타코야끼",
+   "name": "라라타코야끼",
+   "address": "경기 부천시 소사구 옥길로 116 A동 1층 116-a동 110호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타코야끼"
+   ],
+   "badge": {
+    "episode": 977,
+    "title": "타코야끼 달인",
+    "postedAt": "2025-04-07",
+    "airDate": null,
+    "boardNo": "7381",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7381",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:976:아보로서울",
+   "name": "아보로서울",
+   "address": "서울 강남구 신사동 508",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 976,
+    "title": "재패니즈 프렌치 다이닝 달인",
+    "postedAt": "2025-03-31",
+    "airDate": null,
+    "boardNo": "7380",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7380",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:975:부암김밥",
+   "name": "부암김밥",
+   "address": "서울 종로구 세검정로6나길 1 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 975,
+    "title": "종로 김밥의 성지 – 오징어 장아찌 김밥 달인&숯불 제육 김밥 달인",
+    "postedAt": "2025-03-24",
+    "airDate": null,
+    "boardNo": "7379",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7379",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:975:늘솜김밥",
+   "name": "늘솜김밥",
+   "address": "서울 종로구 삼일대로17길 50 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 975,
+    "title": "종로 김밥의 성지 – 오징어 장아찌 김밥 달인&숯불 제육 김밥 달인",
+    "postedAt": "2025-03-24",
+    "airDate": null,
+    "boardNo": "7379",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7379",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:974:마마꼬마김밥",
+   "name": "마마꼬마김밥",
+   "address": "서울 강남구 대치동 316",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 974,
+    "title": "은둔식달 - 대치동 김밥 TOP2",
+    "postedAt": "2025-03-17",
+    "airDate": null,
+    "boardNo": "7378",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7378",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:974:오로라김밥",
+   "name": "오로라김밥",
+   "address": "서울 강남구 대치동 941-32",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 974,
+    "title": "은둔식달 - 대치동 김밥 TOP2",
+    "postedAt": "2025-03-17",
+    "airDate": null,
+    "boardNo": "7378",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7378",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:973:만두명가담원",
+   "name": "만두명가담원",
+   "address": "서울 동작구 동작대로29길 18 삼성상가 1층 8호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 973,
+    "title": "5억 모은 꽈배기 청년 달인",
+    "postedAt": "2025-03-10",
+    "airDate": null,
+    "boardNo": "7377",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7377",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:972:김군네짬뽕",
+   "name": "김군네 짬뽕",
+   "address": "서울 강북구 오패산로30길 13 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 972,
+    "title": "골목의 내공",
+    "postedAt": "2025-03-03",
+    "airDate": null,
+    "boardNo": "7376",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7376",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:972:꼰미고",
+   "name": "꼰미고",
+   "address": "서울 강동구 성안로 9 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 972,
+    "title": "컵라면에 味친 달인",
+    "postedAt": "2025-03-03",
+    "airDate": null,
+    "boardNo": "7376",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7376",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:971:주가네쌀떡볶이",
+   "name": "주가네 쌀 떡볶이",
+   "address": "서울 강동구 천호옛길 90",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "떡볶이"
+   ],
+   "badge": {
+    "episode": 971,
+    "title": "은둔식달 – 강동구 떡볶이 달인 & 43년 떡볶이 달인",
+    "postedAt": "2025-02-24",
+    "airDate": null,
+    "boardNo": "7375",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7375",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:971:형태네",
+   "name": "형태네",
+   "address": "경기 과천시 향촌길 5-13 굴다리시장 20호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "떡볶이"
+   ],
+   "badge": {
+    "episode": 971,
+    "title": "은둔식달 – 강동구 떡볶이 달인 & 43년 떡볶이 달인",
+    "postedAt": "2025-02-24",
+    "airDate": null,
+    "boardNo": "7375",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7375",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:970:미소의집",
+   "name": "미소의집",
+   "address": "서울 서초구 신반포로 27-6 한신상가 지하 2층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 970,
+    "title": "은둔식달 - 즉석 떡볶이•튀김 순대 달인 & 충무김밥 달인",
+    "postedAt": "2025-02-17",
+    "airDate": null,
+    "boardNo": "7374",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7374",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:970:헤이도우",
+   "name": "헤이도우",
+   "address": "경기 안양시 동안구 관악대로 450",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 970,
+    "title": "화덕 빵 달인",
+    "postedAt": "2025-02-17",
+    "airDate": null,
+    "boardNo": "7374",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7374",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:970:만나꼬마김밥",
+   "name": "만나꼬마김밥",
+   "address": "경기 평택시 통복시장2로9번길 3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 970,
+    "title": "꼬마 김밥 달인",
+    "postedAt": "2025-02-17",
+    "airDate": null,
+    "boardNo": "7374",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7374",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:969:팔가",
+   "name": "팔가",
+   "address": "경기 의정부시 평화로 564 1층 좌측",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "동파육"
+   ],
+   "badge": {
+    "episode": 969,
+    "title": "은둔식달-동파육•유포면 달인 & 조개볶음•궈톄 달인",
+    "postedAt": "2025-02-10",
+    "airDate": null,
+    "boardNo": "7373",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7373",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:969:향미",
+   "name": "향미",
+   "address": "서울 중구 남대문로 52-5 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "동파육"
+   ],
+   "badge": {
+    "episode": 969,
+    "title": "은둔식달-동파육•유포면 달인 & 조개볶음•궈톄 달인",
+    "postedAt": "2025-02-10",
+    "airDate": null,
+    "boardNo": "7373",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7373",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:968:대동원회시장",
+   "name": "대동원회시장",
+   "address": "서울 종로구 창경궁로34길 18-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 968,
+    "title": "은둔식달 – 가장 극찬받은 초밥 달인 & 가성비 甲 초밥 달인",
+    "postedAt": "2025-02-03",
+    "airDate": null,
+    "boardNo": "7371",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7371",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:968:대흥떡집",
+   "name": "대흥떡집",
+   "address": "서울 성북구 종암로 132 우림카이져팰리스 상가 1층 대흥떡집",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "찹쌀떡"
+   ],
+   "badge": {
+    "episode": 968,
+    "title": "통밤 찹쌀떡 달인",
+    "postedAt": "2025-02-03",
+    "airDate": null,
+    "boardNo": "7371",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7371",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:968:스필아웃",
+   "name": "스필아웃",
+   "address": "서울 마포구 동교로38길 6-5 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "피자"
+   ],
+   "badge": {
+    "episode": 968,
+    "title": "뉴저지 피자 달인",
+    "postedAt": "2025-02-03",
+    "airDate": null,
+    "boardNo": "7371",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7371",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:967:전주백반",
+   "name": "전주백반",
+   "address": "서울 동대문구 고산자로 36길 3 신관 지하1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 967,
+    "title": "백반 쟁반 배달 달인",
+    "postedAt": "2025-01-27",
+    "airDate": null,
+    "boardNo": "7370",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7370",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:967:뽕씨네얼큰수제비",
+   "name": "뽕씨네얼큰수제비",
+   "address": "서울 영등포구 영중로10길 16",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "수제비"
+   ],
+   "badge": {
+    "episode": 967,
+    "title": "김치 수제비의 달인",
+    "postedAt": "2025-01-27",
+    "airDate": null,
+    "boardNo": "7370",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7370",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:966:노이덴",
+   "name": "노이덴",
+   "address": "서울 용산구 한강대로 373 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "쌀국수"
+   ],
+   "badge": {
+    "episode": 966,
+    "title": "베트남 쌀국수 달인",
+    "postedAt": "2025-01-20",
+    "airDate": null,
+    "boardNo": "7369",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7369",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:965:만두박사",
+   "name": "만두박사",
+   "address": "서울특별시 중랑구 공릉로 66-1",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 965,
+    "title": "꽈배기 덕후",
+    "postedAt": "2025-01-13",
+    "airDate": null,
+    "boardNo": "7368",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7368",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:965:옥수당",
+   "name": "옥수당",
+   "address": "서울 용산구 이태원로 174 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 965,
+    "title": "꽈배기 덕후",
+    "postedAt": "2025-01-13",
+    "airDate": null,
+    "boardNo": "7368",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7368",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:965:동성로왕찹쌀꽈배기",
+   "name": "동성로왕찹쌀꽈배기",
+   "address": "서울 종로구 세종대로21길 77 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 965,
+    "title": "꽈배기 덕후",
+    "postedAt": "2025-01-13",
+    "airDate": null,
+    "boardNo": "7368",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7368",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:965:근덕이삼척꽈배기",
+   "name": "근덕이삼척꽈배기",
+   "address": "서울 관악구 신림로23길 20-11 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 965,
+    "title": "꽈배기 덕후",
+    "postedAt": "2025-01-13",
+    "airDate": null,
+    "boardNo": "7368",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7368",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:965:중경소면관",
+   "name": "중경소면관",
+   "address": "서울 광진구 아차산로30길 42",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 965,
+    "title": "꽈배기 덕후",
+    "postedAt": "2025-01-13",
+    "airDate": null,
+    "boardNo": "7368",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7368",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:965:지상낙원왕찹쌀꽈배기",
+   "name": "지상낙원왕찹쌀꽈배기",
+   "address": "서울 종로구 수표로 115-2 구두수선대",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "꽈배기"
+   ],
+   "badge": {
+    "episode": 965,
+    "title": "꽈배기 덕후",
+    "postedAt": "2025-01-13",
+    "airDate": null,
+    "boardNo": "7368",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7368",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:수밀블랑제리",
+   "name": "수밀 블랑제리",
+   "address": "서울 구로구 중앙로 100 1층 103호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 964,
+    "title": "신년 특집 – 서울 최고의 빵",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:숏앤심플사워도우",
+   "name": "숏앤심플사워도우",
+   "address": "서울 서대문구 연희로22길 3",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 964,
+    "title": "신년 특집 – 서울 최고의 빵",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:포포브레드",
+   "name": "포포브레드",
+   "address": "서울 마포구 동교로18길 13 세원빌딩 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 964,
+    "title": "신년 특집 – 서울 최고의 빵",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:보나베띠브레드",
+   "name": "보나베띠브레드",
+   "address": "서울 도봉구 삼양로 574-29 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 964,
+    "title": "신년 특집 – 서울 최고의 빵",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:온혜화",
+   "name": "온혜화",
+   "address": "서울 종로구 대학로12길 80 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 964,
+    "title": "신년 특집 – 서울 최고의 빵",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:마포짚불곱창",
+   "name": "마포짚불곱창",
+   "address": "서울 강남구 논현로 404 정안빌딩",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "곱창"
+   ],
+   "badge": {
+    "episode": 964,
+    "title": "불곱창 달인",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:964:삼미분식",
+   "name": "삼미분식",
+   "address": "경기 이천시 중리천로21번길 9",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 964,
+    "title": "분식의 전설 달인",
+    "postedAt": "2025-01-07",
+    "airDate": null,
+    "boardNo": "7366",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7366",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:963:일루퓨전한식뷔페",
+   "name": "일루 퓨전한식뷔페",
+   "address": "서울 송파구 송파대로 201 테라타워2 지하1층 B동 G117~119호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 963,
+    "title": "2024년 생활의 달인 보고서",
+    "postedAt": "2024-12-23",
+    "airDate": null,
+    "boardNo": "7365",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7365",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:963:목노집",
+   "name": "목노집",
+   "address": "서울 은평구 연서로28길 10",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 963,
+    "title": "은둔식달 3대 맛의 달인",
+    "postedAt": "2024-12-23",
+    "airDate": null,
+    "boardNo": "7365",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7365",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:963:밀양손칼국수",
+   "name": "밀양손칼국수",
+   "address": "서울 성북구 동소문로26길 13",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 963,
+    "title": "은둔식달 3대 맛의 달인",
+    "postedAt": "2024-12-23",
+    "airDate": null,
+    "boardNo": "7365",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7365",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:963:황금장중화요리",
+   "name": "황금장중화요리",
+   "address": "경기 부천시 소사구 심곡로 66",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 963,
+    "title": "은둔식달 3대 맛의 달인",
+    "postedAt": "2024-12-23",
+    "airDate": null,
+    "boardNo": "7365",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7365",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:962:황금장중화요리",
+   "name": "황금장중화요리",
+   "address": "경기 부천시 소사구 심곡로 66",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 962,
+    "title": "은둔식달 – 부천 간짜장·탕수육 달인",
+    "postedAt": "2024-12-16",
+    "airDate": null,
+    "boardNo": "7364",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7364",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:960:총각호떡",
+   "name": "총각호떡",
+   "address": "서울 중구 남대문시장4길 9",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "호떡"
+   ],
+   "badge": {
+    "episode": 960,
+    "title": "남대문 호떡 달인",
+    "postedAt": "2024-12-02",
+    "airDate": null,
+    "boardNo": "7362",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7362",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:번동식당",
+   "name": "번동식당",
+   "address": "서울 강북구 덕릉로40길 11",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:꼬숑돈까스",
+   "name": "꼬숑돈까스",
+   "address": "서울 서대문구 명물1길 2",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:혼고집",
+   "name": "혼고집",
+   "address": "서울 중구 명동3길 40 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:한상차림밥상",
+   "name": "한상차림밥상",
+   "address": "서울 동대문구 한빛로 28 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:집밥한끼",
+   "name": "집밥한끼",
+   "address": "서울 강남구 선릉로 418 103호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:집밥한끼잠실새내점",
+   "name": "집밥한끼 잠실새내점",
+   "address": "서울 송파구 백제고분로9길 23 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:여기래",
+   "name": "여기래",
+   "address": "서울 용산구 후암로23길 3-7",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "직장인 점심 덕후 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:959:프라자손칼국수",
+   "name": "프라자손칼국수",
+   "address": "서울 송파구 동남로18길 40 프라자아파트",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 959,
+    "title": "서울 3대 만두·칼국수 달인",
+    "postedAt": "2024-11-25",
+    "airDate": null,
+    "boardNo": "7361",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7361",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:958:가마솥선지해장국",
+   "name": "가마솥 선지 해장국",
+   "address": "서울 성북구 한천로76길22",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 958,
+    "title": "직장인 점심 먹기 달인",
+    "postedAt": "2024-11-18",
+    "airDate": null,
+    "boardNo": "7360",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7360",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:958:이가네솥밥한식뷔페",
+   "name": "이가네 솥밥 한식뷔페",
+   "address": "경기 부천시 오정구 석천로 397. 203동 지하1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 958,
+    "title": "직장인 점심 먹기 달인",
+    "postedAt": "2024-11-18",
+    "airDate": null,
+    "boardNo": "7360",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7360",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:958:가화만두부페",
+   "name": "가화만두부페",
+   "address": "서울 영등포구 디지털로37다길 19",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 958,
+    "title": "직장인 점심 먹기 달인",
+    "postedAt": "2024-11-18",
+    "airDate": null,
+    "boardNo": "7360",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7360",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:957:고향칼국수",
+   "name": "고향칼국수",
+   "address": "서울 종로구 종로32길 5",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "칼국수"
+   ],
+   "badge": {
+    "episode": 957,
+    "title": "은둔식달 – 광장시장 칼국수 달인",
+    "postedAt": "2024-11-11",
+    "airDate": null,
+    "boardNo": "7359",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7359",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:956:후토시",
+   "name": "후토시",
+   "address": "서울 강남구 삼성로 212 은마종합상가 A블럭 지하 40호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 956,
+    "title": "초밥 & 일식 반찬 달인",
+    "postedAt": "2024-11-04",
+    "airDate": null,
+    "boardNo": "7358",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7358",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:955:끌",
+   "name": "끌",
+   "address": "서울 송파구 백제고분로7길 29 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 955,
+    "title": "달인 쇼츠 Ⅰ - 꽃게구이",
+    "postedAt": "2024-10-28",
+    "airDate": null,
+    "boardNo": "7357",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7357",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:955:이모분식",
+   "name": "이모분식",
+   "address": "서울 중구 충무로 43-2",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 955,
+    "title": "은둔식달 – 콩나물 라볶이 & 만두·라면 달인",
+    "postedAt": "2024-10-28",
+    "airDate": null,
+    "boardNo": "7357",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7357",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:955:이가네만두",
+   "name": "이가네만두",
+   "address": "서울 강북구 솔샘로65길 71",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 955,
+    "title": "은둔식달 – 콩나물 라볶이 & 만두·라면 달인",
+    "postedAt": "2024-10-28",
+    "airDate": null,
+    "boardNo": "7357",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7357",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:954:클래식햄버거",
+   "name": "클래식햄버거",
+   "address": "서울 마포구 마포대로11길 21 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "햄버거"
+   ],
+   "badge": {
+    "episode": 954,
+    "title": "강북 햄버거 TOP2",
+    "postedAt": "2024-10-21",
+    "airDate": null,
+    "boardNo": "7356",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7356",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:954:테네버거",
+   "name": "테네버거",
+   "address": "서울 마포구 백범로16안길 19 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "햄버거"
+   ],
+   "badge": {
+    "episode": 954,
+    "title": "강북 햄버거 TOP2",
+    "postedAt": "2024-10-21",
+    "airDate": null,
+    "boardNo": "7356",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7356",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:953:그집김밥",
+   "name": "그집김밥",
+   "address": "서울 강동구 상암로 61 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 953,
+    "title": "은둔식달 – 유부김밥 달인 & 바지락볶음 · 마파두부 달인",
+    "postedAt": "2024-10-14",
+    "airDate": null,
+    "boardNo": "7355",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7355",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:953:상해소흘",
+   "name": "상해소흘",
+   "address": "서울 마포구 동교로 272",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 953,
+    "title": "은둔식달 – 유부김밥 달인 & 바지락볶음 · 마파두부 달인",
+    "postedAt": "2024-10-14",
+    "airDate": null,
+    "boardNo": "7355",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7355",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:이모네손칼국수",
+   "name": "이모네 손칼국수",
+   "address": "경기 수원시 팔달구 중부대로223번길 20-7",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 952,
+    "title": "은둔식달 – 칼국수 달인 · 돼지보쌈 달인",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:목노집",
+   "name": "목노집",
+   "address": "서울 은평구 연서로28길 10",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 952,
+    "title": "은둔식달 – 칼국수 달인 · 돼지보쌈 달인",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:부산불어묵마당",
+   "name": "부산불어묵마당",
+   "address": "서울 종로구 돈화문로10길 6 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 952,
+    "title": "달인 쇼츠Ⅰ",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:침착하고느린손",
+   "name": "침착하고 느린손",
+   "address": "서울 성동구 금호로 145",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 952,
+    "title": "서울 최고의 소금빵",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:야미브레드",
+   "name": "야미브레드",
+   "address": "서울 영등포구 도영로 80 대우미래사랑 101동 106호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 952,
+    "title": "서울 최고의 소금빵",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:후후베이크",
+   "name": "후후베이크",
+   "address": "서울 성동구 상원1길 13 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 952,
+    "title": "서울 최고의 소금빵",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:시아와세",
+   "name": "시아와세",
+   "address": "경기 고양시 덕양구 화신로 278 세일빌딩 1층 시아와세 제과점",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 952,
+    "title": "서울 최고의 소금빵",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:952:얼리오븐",
+   "name": "얼리오븐",
+   "address": "경기 안양시 동안구 동편로183번길 83 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "소금빵"
+   ],
+   "badge": {
+    "episode": 952,
+    "title": "서울 최고의 소금빵",
+    "postedAt": "2024-10-07",
+    "airDate": null,
+    "boardNo": "7354",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7354",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:951:수밀블랑제리",
+   "name": "수밀 블랑제리",
+   "address": "서울 구로구 중앙로 100 1층 103호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "깜빠뉴"
+   ],
+   "badge": {
+    "episode": 951,
+    "title": "서울 최고의 깜빠뉴",
+    "postedAt": "2024-09-30",
+    "airDate": null,
+    "boardNo": "7353",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7353",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:951:문호베이커리",
+   "name": "문호베이커리",
+   "address": "경기 양평군 서종면 중미산로 205 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "깜빠뉴"
+   ],
+   "badge": {
+    "episode": 951,
+    "title": "서울 최고의 깜빠뉴",
+    "postedAt": "2024-09-30",
+    "airDate": null,
+    "boardNo": "7353",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7353",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:951:브레드풀",
+   "name": "브레드풀",
+   "address": "서울 서초구 서초중앙로24길 27 지하 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "깜빠뉴"
+   ],
+   "badge": {
+    "episode": 951,
+    "title": "서울 최고의 깜빠뉴",
+    "postedAt": "2024-09-30",
+    "airDate": null,
+    "boardNo": "7353",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7353",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:951:맘베이커리",
+   "name": "맘베이커리",
+   "address": "경기 안산시 단원구 화랑로 408 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "깜빠뉴"
+   ],
+   "badge": {
+    "episode": 951,
+    "title": "서울 최고의 깜빠뉴",
+    "postedAt": "2024-09-30",
+    "airDate": null,
+    "boardNo": "7353",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7353",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:951:오후의빵집",
+   "name": "오후의 빵집",
+   "address": "서울 광진구 강변역로4길 56 광진해모로리버뷰상가 1층 5호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "깜빠뉴"
+   ],
+   "badge": {
+    "episode": 951,
+    "title": "서울 최고의 깜빠뉴",
+    "postedAt": "2024-09-30",
+    "airDate": null,
+    "boardNo": "7353",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7353",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:950:숏앤심플사워도우",
+   "name": "숏앤심플사워도우",
+   "address": "서울 서대문구 연희로22길 3 지층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "사워도우"
+   ],
+   "badge": {
+    "episode": 950,
+    "title": "서울 최고의 사워도우는?",
+    "postedAt": "2024-09-09",
+    "airDate": null,
+    "boardNo": "7352",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7352",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:950:수더분",
+   "name": "수더분",
+   "address": "서울 마포구 백범로 152",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "사워도우"
+   ],
+   "badge": {
+    "episode": 950,
+    "title": "서울 최고의 사워도우는?",
+    "postedAt": "2024-09-09",
+    "airDate": null,
+    "boardNo": "7352",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7352",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:950:로빈브레드",
+   "name": "로빈브레드",
+   "address": "경기 성남시 분당구 정자일로 25 2층 203호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "사워도우"
+   ],
+   "badge": {
+    "episode": 950,
+    "title": "서울 최고의 사워도우는?",
+    "postedAt": "2024-09-09",
+    "airDate": null,
+    "boardNo": "7352",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7352",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:950:라따뚜이인서울",
+   "name": "라따뚜이 인 서울",
+   "address": "서울 용산구 청파로 270-2 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 950,
+    "title": "프랑스 가정식 달인",
+    "postedAt": "2024-09-09",
+    "airDate": null,
+    "boardNo": "7352",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7352",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:949:묘한빵집",
+   "name": "묘한 빵집",
+   "address": "서울 종로구 창의문로 133 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 949,
+    "title": "종로 인생 빵집 부부 달인",
+    "postedAt": "2024-09-02",
+    "airDate": null,
+    "boardNo": "7351",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7351",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:949:사월식당",
+   "name": "사월식당",
+   "address": "서울 광진구 자양로11길 4 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 949,
+    "title": "슈토동·고등어 봉초밥 달인",
+    "postedAt": "2024-09-02",
+    "airDate": null,
+    "boardNo": "7351",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7351",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:948:보나뻬띠브레드",
+   "name": "보나뻬띠브레드",
+   "address": "서울 도봉구 삼양로 574-29 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "치아바타"
+   ],
+   "badge": {
+    "episode": 948,
+    "title": "서울 · 인천 최고의 치아바타는?",
+    "postedAt": "2024-08-26",
+    "airDate": null,
+    "boardNo": "7350",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7350",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:948:베이커리립",
+   "name": "베이커리립",
+   "address": "서울 종로구 통일로 230 경희궁 롯데 캐슬 상가 1층 124호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "치아바타"
+   ],
+   "badge": {
+    "episode": 948,
+    "title": "서울 · 인천 최고의 치아바타는?",
+    "postedAt": "2024-08-26",
+    "airDate": null,
+    "boardNo": "7350",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7350",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:948:시간을담다베이커리",
+   "name": "시간을담다베이커리",
+   "address": "서울 강동구 동남로49길 54 지하 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "치아바타"
+   ],
+   "badge": {
+    "episode": 948,
+    "title": "서울 · 인천 최고의 치아바타는?",
+    "postedAt": "2024-08-26",
+    "airDate": null,
+    "boardNo": "7350",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7350",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:948:상아탑즉석떡볶이",
+   "name": "상아탑즉석떡볶이",
+   "address": "서울 금천구 금하로29길 3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "떡볶이"
+   ],
+   "badge": {
+    "episode": 948,
+    "title": "은둔식달 – 40년 즉석 떡볶이 달인",
+    "postedAt": "2024-08-26",
+    "airDate": null,
+    "boardNo": "7350",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7350",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:948:가정식김밥",
+   "name": "가정식 김밥",
+   "address": "서울 동대문구 답십리로63길 102",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 948,
+    "title": "은둔식달 – 완벽한(?) 김밥 달인",
+    "postedAt": "2024-08-26",
+    "airDate": null,
+    "boardNo": "7350",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7350",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:로이베이커리",
+   "name": "로이베이커리",
+   "address": "서울 광진구 능동로 36",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:포포브레드",
+   "name": "포포브레드",
+   "address": "서울 마포구 동교로18길 13 세원빌딩 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:김진환제과점",
+   "name": "김진환제과점",
+   "address": "서울 마포구 와우산로32길 41",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:한나식빵",
+   "name": "한나식빵",
+   "address": "서울 은평구 가좌로7길 9",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:곳간",
+   "name": "곳간",
+   "address": "서울 서대문구 성산로 317 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:타쿠미야",
+   "name": "타쿠미야",
+   "address": "서울 마포구 백범로 152 102동 1층 6호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:밀푀이",
+   "name": "밀푀이",
+   "address": "경기 화성시 동탄대로시범길 134 지1층 0021호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 947,
+    "title": "서울 최고의 식빵은?",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:947:졍동국시",
+   "name": "졍동국시",
+   "address": "서울 중구 정동길 5 지층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 947,
+    "title": "은둔식달 – 떡볶이 & 칼국수",
+    "postedAt": "2024-08-19",
+    "airDate": null,
+    "boardNo": "7349",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7349",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:946:온혜화",
+   "name": "온혜화",
+   "address": "서울 종로구 대학로12길 80 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "스콘"
+   ],
+   "badge": {
+    "episode": 946,
+    "title": "수도권 5대 스콘",
+    "postedAt": "2024-08-05",
+    "airDate": null,
+    "boardNo": "7348",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7348",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:946:콰이어트크림티",
+   "name": "콰이어트크림티",
+   "address": "서울 송파구 삼전로12길 7",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "스콘"
+   ],
+   "badge": {
+    "episode": 946,
+    "title": "수도권 5대 스콘",
+    "postedAt": "2024-08-05",
+    "airDate": null,
+    "boardNo": "7348",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7348",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:946:옐로스콘",
+   "name": "옐로스콘",
+   "address": "경기 고양시 일산동구 강송로125번길 37-2 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "스콘"
+   ],
+   "badge": {
+    "episode": 946,
+    "title": "수도권 5대 스콘",
+    "postedAt": "2024-08-05",
+    "airDate": null,
+    "boardNo": "7348",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7348",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:946:윌비스콘",
+   "name": "윌비스콘",
+   "address": "서울 강남구 강남대로158길 26 M스페이스빌딩 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "스콘"
+   ],
+   "badge": {
+    "episode": 946,
+    "title": "수도권 5대 스콘",
+    "postedAt": "2024-08-05",
+    "airDate": null,
+    "boardNo": "7348",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7348",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:946:라모타",
+   "name": "라모타",
+   "address": "서울 강남구 논현로153길 54 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "피자"
+   ],
+   "badge": {
+    "episode": 946,
+    "title": "로마식 피자 달인",
+    "postedAt": "2024-08-05",
+    "airDate": null,
+    "boardNo": "7348",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7348",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:945:오보타르트",
+   "name": "오보타르트",
+   "address": "서울 영등포구 양평로 112 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타르트"
+   ],
+   "badge": {
+    "episode": 945,
+    "title": "에그타르트 전국구 TOP 3",
+    "postedAt": "2024-07-22",
+    "airDate": null,
+    "boardNo": "7347",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7347",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:945:플랑",
+   "name": "플랑",
+   "address": "서울 마포구 와우산로11길 9-8 102호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타르트"
+   ],
+   "badge": {
+    "episode": 945,
+    "title": "에그타르트 전국구 TOP 3",
+    "postedAt": "2024-07-22",
+    "airDate": null,
+    "boardNo": "7347",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7347",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:944:맛나",
+   "name": "맛나",
+   "address": "서울 광진구 긴고랑로 92",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "비빔국수"
+   ],
+   "badge": {
+    "episode": 944,
+    "title": "은둔식달 – 해물전 · 비빔국수, 콩나물 비빔국수",
+    "postedAt": "2024-07-15",
+    "airDate": null,
+    "boardNo": "7331",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7331",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:944:시간을담다베이커리",
+   "name": "시간을담다베이커리",
+   "address": "서울특별시 강동구 동남로49길 54 지하 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "치아바타"
+   ],
+   "badge": {
+    "episode": 944,
+    "title": "치아바타 달인",
+    "postedAt": "2024-07-15",
+    "airDate": null,
+    "boardNo": "7331",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7331",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:943:멕시칼리",
+   "name": "멕시칼리",
+   "address": "서울 광진구 능동로36길 181 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타코"
+   ],
+   "badge": {
+    "episode": 943,
+    "title": "서울 3대 타코",
+    "postedAt": "2024-07-08",
+    "airDate": null,
+    "boardNo": "7326",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7326",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:943:비야게레로",
+   "name": "비야게레로",
+   "address": "서울 강남구 봉은사로78길 12 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타코"
+   ],
+   "badge": {
+    "episode": 943,
+    "title": "서울 3대 타코",
+    "postedAt": "2024-07-08",
+    "airDate": null,
+    "boardNo": "7326",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7326",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:943:타코앤칠리",
+   "name": "타코앤칠리",
+   "address": "서울 강남구 강남대로160길 21 102호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "타코"
+   ],
+   "badge": {
+    "episode": 943,
+    "title": "서울 3대 타코",
+    "postedAt": "2024-07-08",
+    "airDate": null,
+    "boardNo": "7326",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7326",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:943:곳간",
+   "name": "곳간",
+   "address": "서울 서대문구 성산로 317",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "식빵"
+   ],
+   "badge": {
+    "episode": 943,
+    "title": "식빵 달인",
+    "postedAt": "2024-07-08",
+    "airDate": null,
+    "boardNo": "7326",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7326",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:942:비엔블랑",
+   "name": "비엔블랑",
+   "address": "서울 송파구 석촌호수로 188 신동아로잔뷰 105호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 942,
+    "title": "서울 크루아상 BEST4",
+    "postedAt": "2024-07-02",
+    "airDate": null,
+    "boardNo": "7321",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7321",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:942:밀리옹",
+   "name": "밀리옹",
+   "address": "서울 서초구 서초대로26길 19 상가 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 942,
+    "title": "서울 크루아상 BEST4",
+    "postedAt": "2024-07-02",
+    "airDate": null,
+    "boardNo": "7321",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7321",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:942:필댐굿",
+   "name": "필댐굿",
+   "address": "서울 영등포구 당산로29길 7 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 942,
+    "title": "서울 크루아상 BEST4",
+    "postedAt": "2024-07-02",
+    "airDate": null,
+    "boardNo": "7321",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7321",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:942:크레미엘",
+   "name": "크레미엘",
+   "address": "서울 서초구 양재천로21길 3 1층(양재동, 디와이빌딩)",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "크루아상"
+   ],
+   "badge": {
+    "episode": 942,
+    "title": "서울 크루아상 BEST4",
+    "postedAt": "2024-07-02",
+    "airDate": null,
+    "boardNo": "7321",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7321",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:942:비긴자함바그",
+   "name": "비긴자함바그",
+   "address": "서울 용산구 녹사평대로54길 23",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "햄버그스테이크"
+   ],
+   "badge": {
+    "episode": 942,
+    "title": "햄버그스테이크 달인",
+    "postedAt": "2024-07-02",
+    "airDate": null,
+    "boardNo": "7321",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7321",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:941:따팡",
+   "name": "따팡",
+   "address": "서울 용산구 후암로 20 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 941,
+    "title": "서울 바게트 BEST4",
+    "postedAt": "2024-06-24",
+    "airDate": null,
+    "boardNo": "7319",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7319",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:941:씨장",
+   "name": "씨장",
+   "address": "서울 성동구 성덕정길 92 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 941,
+    "title": "서울 바게트 BEST4",
+    "postedAt": "2024-06-24",
+    "airDate": null,
+    "boardNo": "7319",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7319",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:941:띠띠빵빵",
+   "name": "띠띠빵빵",
+   "address": "서울특별시 강남구 언주로153길 5 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "바게트"
+   ],
+   "badge": {
+    "episode": 941,
+    "title": "서울 바게트 BEST4",
+    "postedAt": "2024-06-24",
+    "airDate": null,
+    "boardNo": "7319",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7319",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:941:사루카메",
+   "name": "사루카메",
+   "address": "서울 마포구 연남로 15 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "라멘"
+   ],
+   "badge": {
+    "episode": 941,
+    "title": "꽃게, 바지락 라멘 달인",
+    "postedAt": "2024-06-24",
+    "airDate": null,
+    "boardNo": "7319",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7319",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:940:경성모밀",
+   "name": "경성모밀",
+   "address": "서울특별시 동작구 동작대로29가길 6",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 940,
+    "title": "은둔식달 – 냉메밀국수 달인, 물회국수 달인",
+    "postedAt": "2024-06-17",
+    "airDate": null,
+    "boardNo": "7309",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7309",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:940:어항단지회국수",
+   "name": "어항단지 회국수",
+   "address": "서울특별시 중랑구 겸재로 94",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 940,
+    "title": "은둔식달 – 냉메밀국수 달인, 물회국수 달인",
+    "postedAt": "2024-06-17",
+    "airDate": null,
+    "boardNo": "7309",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7309",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:940:벤베누토",
+   "name": "벤베누토",
+   "address": "서울 성북구 동소문로20나길 39 2층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 940,
+    "title": "라자냐 & 피자 달인",
+    "postedAt": "2024-06-17",
+    "airDate": null,
+    "boardNo": "7309",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7309",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:939:찬우물동치미막국수",
+   "name": "찬우물동치미막국수",
+   "address": "경기 부천시 성오로 128번길 51",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 939,
+    "title": "은둔식달-동치미 막국수 달인, 전국 5대 치킨 달인",
+    "postedAt": "2024-06-10",
+    "airDate": null,
+    "boardNo": "7299",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7299",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:939:마평통닭",
+   "name": "마평통닭",
+   "address": "경기 용인시 처인구 금령로 135 희성빌딩",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 939,
+    "title": "은둔식달-동치미 막국수 달인, 전국 5대 치킨 달인",
+    "postedAt": "2024-06-10",
+    "airDate": null,
+    "boardNo": "7299",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7299",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:939:미가키",
+   "name": "미가키",
+   "address": "서울 강남구 선릉로158길 14-2 4층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 939,
+    "title": "신개념 일식–오마카세 달인, 숙성 회 달인",
+    "postedAt": "2024-06-10",
+    "airDate": null,
+    "boardNo": "7299",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7299",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:939:무색",
+   "name": "무색",
+   "address": "서울 성동구 상원2길 1-10 2층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 939,
+    "title": "신개념 일식–오마카세 달인, 숙성 회 달인",
+    "postedAt": "2024-06-10",
+    "airDate": null,
+    "boardNo": "7299",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7299",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:938:메종고댕",
+   "name": "메종 고댕",
+   "address": "서울 서초구 방배로34길 4 정다원빌딩 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 938,
+    "title": "기본과 원칙에 충실한 프랑스 빵, 시릴 고댕 달인",
+    "postedAt": "2024-06-03",
+    "airDate": null,
+    "boardNo": "7293",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7293",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:938:더진미평냉",
+   "name": "더진미평냉",
+   "address": "서울 서초구 서초중앙로 58 지하 2층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "냉면"
+   ],
+   "badge": {
+    "episode": 938,
+    "title": "은둔식달 - 평양냉면 달인",
+    "postedAt": "2024-06-03",
+    "airDate": null,
+    "boardNo": "7293",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7293",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:938:일루퓨전한식뷔페",
+   "name": "일루 퓨전한식뷔페",
+   "address": "서울 송파구 송파대로 201 테라타워2 지하1층 B동 G117~119호",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 938,
+    "title": "한식 뷔페 정리 달인",
+    "postedAt": "2024-06-03",
+    "airDate": null,
+    "boardNo": "7293",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7293",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:937:니시무라멘",
+   "name": "니시무라멘",
+   "address": "서울 마포구 동교로 265 4층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "라멘"
+   ],
+   "badge": {
+    "episode": 937,
+    "title": "M슐랭 원 스타 라멘",
+    "postedAt": "2024-05-27",
+    "airDate": null,
+    "boardNo": "7282",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7282",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:937:니케분식",
+   "name": "니케분식",
+   "address": "경기 파주시 파주읍 우계로 357",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "국수"
+   ],
+   "badge": {
+    "episode": 937,
+    "title": "은둔식달 \"보쌈과 국수 노포\"",
+    "postedAt": "2024-05-27",
+    "airDate": null,
+    "boardNo": "7282",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7282",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:937:인천집",
+   "name": "인천집",
+   "address": "서울 중구 다동길 36",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "국수"
+   ],
+   "badge": {
+    "episode": 937,
+    "title": "은둔식달 \"보쌈과 국수 노포\"",
+    "postedAt": "2024-05-27",
+    "airDate": null,
+    "boardNo": "7282",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7282",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:937:돼지분식",
+   "name": "돼지분식",
+   "address": "서울 금천구 가산로9길 20",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "국수"
+   ],
+   "badge": {
+    "episode": 937,
+    "title": "은둔식달 \"보쌈과 국수 노포\"",
+    "postedAt": "2024-05-27",
+    "airDate": null,
+    "boardNo": "7282",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7282",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:936:쿠우쿠우골드강동점",
+   "name": "쿠우쿠우 골드 강동점",
+   "address": "서울 강동구 양재대로 1571 (홈플러스 지하1층,천호동)",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 936,
+    "title": "뷔페 초밥 달인",
+    "postedAt": "2024-05-20",
+    "airDate": null,
+    "boardNo": "7279",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7279",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:935:치보",
+   "name": "치보",
+   "address": "서울 강남구 강남대로154길 21 1층 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "오코노미야키"
+   ],
+   "badge": {
+    "episode": 935,
+    "title": "오사카식 오코노미야키 달인",
+    "postedAt": "2024-05-13",
+    "airDate": null,
+    "boardNo": "7273",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7273",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:935:을지로보석",
+   "name": "을지로보석",
+   "address": "서울 중구 마른내로 11-10 3층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 935,
+    "title": "한식 다이닝 달인",
+    "postedAt": "2024-05-13",
+    "airDate": null,
+    "boardNo": "7273",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7273",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:934:혜화돌쇠아저씨",
+   "name": "혜화돌쇠아저씨",
+   "address": "서울 종로구 대학로 129-8",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "피자"
+   ],
+   "badge": {
+    "episode": 934,
+    "title": "혜화동 전설의 분식집 - 화덕 피자 달인",
+    "postedAt": "2024-05-06",
+    "airDate": null,
+    "boardNo": "7269",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7269",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:934:더시옷",
+   "name": "더 시옷",
+   "address": "서울 중구 수표로 30 OK빌딩 2층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 934,
+    "title": "파스타 · 스테이크 달인",
+    "postedAt": "2024-05-06",
+    "airDate": null,
+    "boardNo": "7269",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7269",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:933:철철복집",
+   "name": "철철복집",
+   "address": "서울 중구 을지로3길 29",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 933,
+    "title": "은둔식달 - 복구이 달인",
+    "postedAt": "2024-04-29",
+    "airDate": null,
+    "boardNo": "7264",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7264",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:933:토터스",
+   "name": "토터스",
+   "address": "서울 용산구 신흥로 81 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 933,
+    "title": "청년 달인 – 수플레 달인",
+    "postedAt": "2024-04-29",
+    "airDate": null,
+    "boardNo": "7264",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7264",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:932:춘천냉면",
+   "name": "춘천냉면",
+   "address": "서울 동대문구 왕산로37길 50",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "냉면"
+   ],
+   "badge": {
+    "episode": 932,
+    "title": "은둔식달 - 은둔 식달-냉면 달인",
+    "postedAt": "2024-04-22",
+    "airDate": null,
+    "boardNo": "7254",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7254",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:931:홍대카레츠",
+   "name": "홍대 카레츠",
+   "address": "서울 마포구 월드컵로10길 15 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "오므라이스"
+   ],
+   "badge": {
+    "episode": 931,
+    "title": "일본식 오므라이스 달인",
+    "postedAt": "2024-04-15",
+    "airDate": null,
+    "boardNo": "7244",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7244",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:931:옥자",
+   "name": "옥자",
+   "address": "서울 마포구 성미산로29길 40-15 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "쌀국수"
+   ],
+   "badge": {
+    "episode": 931,
+    "title": "한국식 쌀국수 달인",
+    "postedAt": "2024-04-15",
+    "airDate": null,
+    "boardNo": "7244",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7244",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:930:띵라면",
+   "name": "띵라면",
+   "address": "서울 성북구 동소문로22길 29-8",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 930,
+    "title": "라면 달인",
+    "postedAt": "2024-04-08",
+    "airDate": null,
+    "boardNo": "7241",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7241",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:930:해머스",
+   "name": "해머스",
+   "address": "서울 마포구 월드컵북로4길 26 1층 (본점)",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 930,
+    "title": "레베케제 달인",
+    "postedAt": "2024-04-08",
+    "airDate": null,
+    "boardNo": "7241",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7241",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:929:심야식당기억",
+   "name": "심야식당기억",
+   "address": "서울 용산구 신흥로 41 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "초밥"
+   ],
+   "badge": {
+    "episode": 929,
+    "title": "고등어 봉초밥 달인",
+    "postedAt": "2024-04-01",
+    "airDate": null,
+    "boardNo": "7239",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7239",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:929:진켈란젤로",
+   "name": "진켈란젤로",
+   "address": "서울 영등포구 국회대로29길 14 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "케이크"
+   ],
+   "badge": {
+    "episode": 929,
+    "title": "바스크 치즈케이크 달인",
+    "postedAt": "2024-04-01",
+    "airDate": null,
+    "boardNo": "7239",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7239",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:928:베카롱베이글",
+   "name": "베카롱베이글",
+   "address": "서울 중구 다산로42길 49 101호",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "베이글"
+   ],
+   "badge": {
+    "episode": 928,
+    "title": "뉴욕 3대 베이글 달인",
+    "postedAt": "2024-03-25",
+    "airDate": null,
+    "boardNo": "7235",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7235",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:928:육육면관",
+   "name": "육육면관",
+   "address": "서울 성동구 왕십리로4가길 9 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "덮밥"
+   ],
+   "badge": {
+    "episode": 928,
+    "title": "가지 덮밥 달인",
+    "postedAt": "2024-03-25",
+    "airDate": null,
+    "boardNo": "7235",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7235",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:928:국미당",
+   "name": "국미당",
+   "address": "서울 강남구 남부순환로359길 19",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 928,
+    "title": "김말이 달인",
+    "postedAt": "2024-03-25",
+    "airDate": null,
+    "boardNo": "7235",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7235",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:927:가미분식",
+   "name": "가미분식",
+   "address": "서울 서대문구 이화여대8길 2 무궁화상가아파트",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 927,
+    "title": "은둔식달 – 이대 앞 전설의 주먹밥•우동 달인",
+    "postedAt": "2024-03-18",
+    "airDate": null,
+    "boardNo": "7232",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7232",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:927:이리에라멘",
+   "name": "이리에라멘",
+   "address": "서울 마포구 성지1길 18 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "라멘"
+   ],
+   "badge": {
+    "episode": 927,
+    "title": "청년 달인 – 도미라멘 달인 & 프토닭 달인",
+    "postedAt": "2024-03-18",
+    "airDate": null,
+    "boardNo": "7232",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7232",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:927:헤미안",
+   "name": "헤미안",
+   "address": "서울 용산구 녹사평대로 250 103호 헤미안",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "라멘"
+   ],
+   "badge": {
+    "episode": 927,
+    "title": "청년 달인 – 도미라멘 달인 & 프토닭 달인",
+    "postedAt": "2024-03-18",
+    "airDate": null,
+    "boardNo": "7232",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7232",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:926:강동원",
+   "name": "강동원",
+   "address": "서울특별시 마포구 망원로 3",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 926,
+    "title": "은둔식달 - 흑후추 돈육 덮밥·탕수육 달인",
+    "postedAt": "2024-03-11",
+    "airDate": null,
+    "boardNo": "7222",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7222",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:925:요시",
+   "name": "요시",
+   "address": "서울 성동구 서울숲6길 22 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "함박스테이크"
+   ],
+   "badge": {
+    "episode": 925,
+    "title": "함박스테이크의 달인",
+    "postedAt": "2024-03-04",
+    "airDate": null,
+    "boardNo": "7219",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7219",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:924:소레나",
+   "name": "소레나",
+   "address": "경기 화성시 메타폴리스로 44",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "오코노미야키"
+   ],
+   "badge": {
+    "episode": 924,
+    "title": "히로시마식 오코노미야키 달인",
+    "postedAt": "2024-02-26",
+    "airDate": null,
+    "boardNo": "7214",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7214",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:924:할아버지참나무장작구이",
+   "name": "할아버지 참나무 장작구이",
+   "address": "경기 안양시 만안구 양화로25번길 20-4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "통닭"
+   ],
+   "badge": {
+    "episode": 924,
+    "title": "은둔식달 – 장작구이 통닭 달인",
+    "postedAt": "2024-02-26",
+    "airDate": null,
+    "boardNo": "7214",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7214",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:923:유부김밥",
+   "name": "유부 김밥",
+   "address": "서울 노원구 한글비석로 396 벽산아파트 108동 상가 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 923,
+    "title": "서울 유부 김밥의 시초 유부 김밥 달인",
+    "postedAt": "2024-02-19",
+    "airDate": null,
+    "boardNo": "7211",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7211",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:923:h245",
+   "name": "h245",
+   "address": "서울 용산구 한강대로 158 245-6",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 923,
+    "title": "정체불명 은둔식달 – 와인 다이닝 달인",
+    "postedAt": "2024-02-19",
+    "airDate": null,
+    "boardNo": "7211",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7211",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:922:스즈란테이",
+   "name": "스즈란테이",
+   "address": "서울 용산구 이촌로 245 로얄상가 지하 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 922,
+    "title": "은둔식달 - 오벤토(도시락) 달인",
+    "postedAt": "2024-02-05",
+    "airDate": null,
+    "boardNo": "7191",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7191",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:921:하영슈퍼",
+   "name": "하영슈퍼",
+   "address": "서울 종로구 종로36길 8",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "짜장"
+   ],
+   "badge": {
+    "episode": 921,
+    "title": "서울 짜장라면 맛의 달인",
+    "postedAt": "2024-01-29",
+    "airDate": null,
+    "boardNo": "7186",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7186",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:921:남이분식",
+   "name": "남이분식",
+   "address": "서울 종로구 종로40가길 3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "짜장"
+   ],
+   "badge": {
+    "episode": 921,
+    "title": "서울 짜장라면 맛의 달인",
+    "postedAt": "2024-01-29",
+    "airDate": null,
+    "boardNo": "7186",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7186",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:921:그린마트",
+   "name": "그린마트",
+   "address": "서울 영등포구 국제금융로2길 36 유화증권빌딩 지하1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "짜장"
+   ],
+   "badge": {
+    "episode": 921,
+    "title": "서울 짜장라면 맛의 달인",
+    "postedAt": "2024-01-29",
+    "airDate": null,
+    "boardNo": "7186",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7186",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:921:골목집",
+   "name": "골목집",
+   "address": "서울 용산구 한강대로46길 11-3",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "김밥"
+   ],
+   "badge": {
+    "episode": 921,
+    "title": "은둔식달 – 미나리 냉삼겹•주먹 김밥 달인",
+    "postedAt": "2024-01-29",
+    "airDate": null,
+    "boardNo": "7186",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7186",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:920:형제식당",
+   "name": "형제식당",
+   "address": "서울 마포구 신촌로16길 4",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "계란찜"
+   ],
+   "badge": {
+    "episode": 920,
+    "title": "은둔식달 - 서울 3대 계란찜 달인",
+    "postedAt": "2024-01-29",
+    "airDate": null,
+    "boardNo": "7185",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7185",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:920:별미볶음",
+   "name": "별미볶음",
+   "address": "서울 영등포구 국제금융로6길 33 여의도백화점 지하 1층",
+   "lat": null,
+   "lng": null,
+   "menu": [
+    "계란찜"
+   ],
+   "badge": {
+    "episode": 920,
+    "title": "은둔식달 - 서울 3대 계란찜 달인",
+    "postedAt": "2024-01-29",
+    "airDate": null,
+    "boardNo": "7185",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7185",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:919:튀김아저씨",
+   "name": "튀김아저씨",
+   "address": "서울 강남구 삼성로 212 A-65",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 919,
+    "title": "ㅇㅁ지하상가 맛의 달인 BIG 4",
+    "postedAt": "2024-01-16",
+    "airDate": null,
+    "boardNo": "7165",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7165",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:919:제일보쌈",
+   "name": "제일보쌈",
+   "address": "서울 강남구 삼성로 212 B2-3",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 919,
+    "title": "ㅇㅁ지하상가 맛의 달인 BIG 4",
+    "postedAt": "2024-01-16",
+    "airDate": null,
+    "boardNo": "7165",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7165",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:919:은마왕만두",
+   "name": "은마왕만두",
+   "address": "서울 강남구 삼성로 212 B-40",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 919,
+    "title": "ㅇㅁ지하상가 맛의 달인 BIG 4",
+    "postedAt": "2024-01-16",
+    "airDate": null,
+    "boardNo": "7165",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7165",
+    "checkedAt": "2026-12-22"
+   }
+  },
+  {
+   "source": "lifemaster",
+   "sourceKey": "lifemaster:917:개봉분식",
+   "name": "개봉분식",
+   "address": "서울 구로구 고척로21나길 65",
+   "lat": null,
+   "lng": null,
+   "menu": [],
+   "badge": {
+    "episode": 917,
+    "title": "은둔식달-쫄면&떡볶이 달인",
+    "postedAt": "2024-01-01",
+    "airDate": null,
+    "boardNo": "7148",
+    "sourceUrl": "https://programs.sbs.co.kr/culture/lifemaster/board/55736?cmd=view&page=1&board_no=7148",
+    "checkedAt": "2026-12-22"
+   }
   }
  ],
- "scope": "서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 회차만"
+ "scope": "서울·경기. SBS 공식 방송정보 게시판에 방송협조 주소가 공개된 2024년 이후 회차"
 }

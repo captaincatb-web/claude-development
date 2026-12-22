@@ -35,9 +35,12 @@ export function makeFetchText({ timeoutMs = 20000, retries = 2, userAgent = 'gol
         const res = await fetch(url, { ...opts, signal: ctrl.signal, headers: { 'user-agent': userAgent, 'accept-language': 'ko-KR,ko;q=0.9', ...(opts.headers || {}) } });
         if (!res.ok) throw new Error(`HTTP ${res.status} ${url}`);
         const buf = Buffer.from(await res.arrayBuffer());
+        // 봇 확인 화면을 뜻하는 빈 202. 우회하지 않고 바로 알린다.
+        if (res.status === 202 && !buf.length) throw Object.assign(new Error(`사이트가 자동 접근을 막음(HTTP 202 빈 응답) ${new URL(url).host}`), { blocked: true });
         return opts.encoding ? new TextDecoder(opts.encoding).decode(buf) : buf.toString('utf8');
       } catch (e) {
         lastErr = e;
+        if (e.blocked) break;
         if (i < retries) await new Promise((r) => setTimeout(r, 1000 * (i + 1)));
       } finally {
         clearTimeout(t);
