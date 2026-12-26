@@ -1,6 +1,6 @@
 """자작곡 생성(저작권 걱정 없음). 120BPM 10마디=20초. 그림체가 바뀌면 멜로디 악기도 바뀐다."""
 import numpy as np, wave
-SR = 44100; BEAT = .5; N = SR*20
+SR = 44100; BEAT = .5
 f = lambda m: 440*2**((m-69)/12)
 rng = np.random.default_rng(1)
 def env(n, a, d): t = np.arange(n)/SR; return np.minimum(t/a, 1)*np.exp(-t/d)*np.minimum(1, (n-np.arange(n))/(.01*SR))
@@ -28,12 +28,14 @@ SONG = dict(  # (으뜸음, 코드 진행[근음, 구성음], 마디별 리듬 �
     rabbit=(0, [(57, (0, 3, 7)), (60, (0, 4, 7)), (62, (0, 5, 7)), (64, (0, 3, 7))], 21),
     dino=(0, [(65, (0, 4, 7)), (62, (0, 3, 7)), (58, (0, 4, 7)), (60, (0, 4, 7))], 34))
 RH = [[0, .5, 1, 2, 2.5, 3], [0, 1, 1.5, 2, 3, 3.5], [0, .5, 1.5, 2, 2.5, 3], [0, .75, 1.5, 2, 3]]
-def make(name, styles, path):
+def make(name, styles, path, intro=False):
+    if intro: styles = [styles[-1]]+list(styles)                              # 인스타판: 앞에 도입부 1마디
+    nb = len(styles); N = SR*2*(nb+2); L = nb*2
     _, ch, seed = SONG[name]; r = np.random.default_rng(seed); b = np.zeros(N); drums = np.zeros(N)
     motif = [(RH[r.integers(4)], r.integers(-1, 3, 6)) for _ in range(2)]; scale = {'penguin': (7, 9, 11, 2, 4), 'rabbit': (9, 0, 2, 4, 7), 'dino': (5, 7, 9, 0, 2)}.get(name, (0, 2, 4, 7, 9))
     sc = [m for m in range(64, 90) if m % 12 in scale]
-    for bar in range(10):
-        root, iv = ch[bar % 4]; T = bar*2; st = styles[bar] if bar < 8 else 'cinema' if bar == 8 else styles[0]
+    for bar in range(nb+2):
+        root, iv = ch[bar % 4]; T = bar*2; st = styles[bar] if bar < nb else 'cinema' if bar == nb else styles[0]
         for q in (0, 1.5, 2, 3.5): add(b, lead('water', root-24+(7 if q == 3.5 else 0), .3), T+q*BEAT, .5)
         for q in (.5, 1.5, 2.5, 3.5):
             for i in iv: add(b, lead('sketch', root+i, .1), T+q*BEAT, .13)
@@ -46,12 +48,14 @@ def make(name, styles, path):
             if q % 2 == 0: add(drums, kick(), T+q*BEAT, .75)
             else: add(drums, noise(.16, .045), T+q*BEAT, .16); add(drums, noise(.08, .012, False), T+q*BEAT, .35)
             add(drums, noise(.05, .012), T+(q+.5)*BEAT, .085); add(drums, noise(.04, .008), T+q*BEAT, .05)
-        if bar < 9:                                                        # 그림체 전환 효과음
-            n = int(.2*SR); t = np.arange(n)/SR; add(drums, noise(.22, 9)[:n]*(t/.2)**2, max(0, T-.2) if bar else 19.8, .07)
+        if bar <= nb:                                                        # 그림체 전환 효과음
+            n = int(.2*SR); t = np.arange(n)/SR; add(drums, noise(.22, 9)[:n]*(t/.2)**2, max(0, T-.2) if bar else L+3.8, .07)
             t = np.arange(int(.12*SR))/SR; add(drums, np.sin(2*np.pi*(420*t+2600*t*t))*np.exp(-t*30), T, .3)
         if name == 'rabbit':                                               # 떡메 치는 소리
             for q in (0, 1): t = np.arange(int(.2*SR))/SR; add(drums, np.sin(2*np.pi*(95*t+4*(1-np.exp(-t*50))))*np.exp(-t*20)+.25*noise(.2, .01, False), T+q, .6)
-    for i in range(8): add(b, lead('knit', sc[4+i % 6], .2), 16+i*.125, .28)     # 비교 화면 카드 등장
+    if intro:
+        for i in range(9): add(b, lead('pixel', sc[i % len(sc)], .1), .25+i*.14, .2)       # 카드 넘기는 소리
+    for i in range(8): add(b, lead('knit', sc[4+i % 6], .2), L+i*.125, .28)     # 비교 화면 카드 등장
     x = np.tanh((b*.95+drums)*1.05); x = x/np.abs(x).max()*.89
     d = int(.011*SR); st = np.stack([x*.86+np.roll(x-drums*.6, d)*.12, x*.86+np.roll(x-drums*.6, 2*d)*.12], 1)
     with wave.open(path, 'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((np.clip(st, -1, 1)*32000).astype('<i2').tobytes())
