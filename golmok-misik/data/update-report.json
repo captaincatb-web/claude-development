@@ -1,13 +1,13 @@
 {
- "ranAt": "2026-12-22T08:22:30.925Z",
+ "ranAt": "2026-12-29T09:00:28.964Z",
  "ok": true,
- "changed": false,
+ "changed": true,
  "sources": [
   {
    "id": "michelin",
-   "status": "failed",
-   "records": 184,
-   "note": "조회 실패로 이전 자료 유지: 사이트가 자동 접근을 막음(HTTP 202 빈 응답) guide.michelin.com"
+   "status": "ok",
+   "records": 182,
+   "note": null
   },
   {
    "id": "bluer",
@@ -36,12 +36,771 @@
  ],
  "errors": [],
  "added": [],
- "updated": [],
- "addressChanged": [],
- "retired": [],
+ "updated": [
+  {
+   "id": "gm-bb9471de",
+   "name": "3대 삼계장인"
+  },
+  {
+   "id": "gm-fb06ec7a",
+   "name": "가겐 바이 최준호"
+  },
+  {
+   "id": "gm-fd6ff5a4",
+   "name": "강민철 레스토랑"
+  },
+  {
+   "id": "gm-c6908414",
+   "name": "개성만두 궁"
+  },
+  {
+   "id": "gm-267325e5",
+   "name": "게방식당"
+  },
+  {
+   "id": "gm-57bafdff",
+   "name": "계월"
+  },
+  {
+   "id": "gm-5b2469f2",
+   "name": "고료리 켄"
+  },
+  {
+   "id": "gm-9b7e8ff7",
+   "name": "고사리 익스프레스"
+  },
+  {
+   "id": "gm-6f525c38",
+   "name": "고움"
+  },
+  {
+   "id": "gm-0badc9d0",
+   "name": "곰바위"
+  },
+  {
+   "id": "gm-e27d25c7",
+   "name": "곰탕랩"
+  },
+  {
+   "id": "gm-eca597ef",
+   "name": "광화문 국밥"
+  },
+  {
+   "id": "gm-5a246338",
+   "name": "교다이야"
+  },
+  {
+   "id": "gm-d72603ff",
+   "name": "교양식사"
+  },
+  {
+   "id": "gm-191e81e9",
+   "name": "구복만두"
+  },
+  {
+   "id": "gm-90d55f08",
+   "name": "구찌 오스테리아 다 마시모 보투라"
+  },
+  {
+   "id": "gm-e3f74ba5",
+   "name": "권숙수"
+  },
+  {
+   "id": "gm-eeb6bc9a",
+   "name": "그랑디르"
+  },
+  {
+   "id": "gm-3a52a2e8",
+   "name": "금돼지식당"
+  },
+  {
+   "id": "gm-021b1fef",
+   "name": "기가스"
+  },
+  {
+   "id": "gm-c55c6984",
+   "name": "기와강"
+  },
+  {
+   "id": "gm-0a1cdb66",
+   "name": "꼴라쥬"
+  },
+  {
+   "id": "gm-bf3e9ece",
+   "name": "꿉당"
+  },
+  {
+   "id": "gm-68b434ac",
+   "name": "나인스 게이트"
+  },
+  {
+   "id": "gm-b895594e",
+   "name": "남포면옥"
+  },
+  {
+   "id": "gm-583164a1",
+   "name": "능동미나리"
+  },
+  {
+   "id": "gm-d3dfd741",
+   "name": "니시무라멘"
+  },
+  {
+   "id": "gm-be0499d0",
+   "name": "담택"
+  },
+  {
+   "id": "gm-d2c24ffe",
+   "name": "대성집"
+  },
+  {
+   "id": "gm-124b310a",
+   "name": "더 그린테이블"
+  },
+  {
+   "id": "gm-ac88ec93",
+   "name": "도림"
+  },
+  {
+   "id": "gm-d3787163",
+   "name": "도우룸"
+  },
+  {
+   "id": "gm-1d4c4f6c",
+   "name": "두리"
+  },
+  {
+   "id": "gm-ae906965",
+   "name": "뛰뚜아멍"
+  },
+  {
+   "id": "gm-316b93e9",
+   "name": "뜨라또리아 로마냐"
+  },
+  {
+   "id": "gm-928a2575",
+   "name": "띤꾸이"
+  },
+  {
+   "id": "gm-04e4f4aa",
+   "name": "라망 시크레"
+  },
+  {
+   "id": "gm-04cc149c",
+   "name": "라미띠에"
+  },
+  {
+   "id": "gm-4ae5eba2",
+   "name": "라연"
+  },
+  {
+   "id": "gm-b050748c",
+   "name": "레귬"
+  },
+  {
+   "id": "gm-0c1e3518",
+   "name": "레스토랑 산"
+  },
+  {
+   "id": "gm-0364b9cd",
+   "name": "레스토랑 알렌"
+  },
+  {
+   "id": "gm-ad75df55",
+   "name": "레스토랑 오와이"
+  },
+  {
+   "id": "gm-3eb86584",
+   "name": "레스토랑 주은"
+  },
+  {
+   "id": "gm-3b32aa75",
+   "name": "류니끄"
+  },
+  {
+   "id": "gm-e2b630e4",
+   "name": "르오뇽"
+  },
+  {
+   "id": "gm-db980383",
+   "name": "리북방"
+  },
+  {
+   "id": "gm-03845cb5",
+   "name": "리알토"
+  },
+  {
+   "id": "gm-aac42a2e",
+   "name": "마나오"
+  },
+  {
+   "id": "gm-387e84df",
+   "name": "마테르"
+  },
+  {
+   "id": "gm-561ea697",
+   "name": "마포옥"
+  },
+  {
+   "id": "gm-282155fb",
+   "name": "만두집"
+  },
+  {
+   "id": "gm-48d71016",
+   "name": "맷돌"
+  },
+  {
+   "id": "gm-108458f0",
+   "name": "면서울"
+  },
+  {
+   "id": "gm-a1cd83a4",
+   "name": "명동 교자"
+  },
+  {
+   "id": "gm-a32889f1",
+   "name": "명보당"
+  },
+  {
+   "id": "gm-306b19c5",
+   "name": "모수"
+  },
+  {
+   "id": "gm-479b100a",
+   "name": "무구옥"
+  },
+  {
+   "id": "gm-7ba26332",
+   "name": "무궁화"
+  },
+  {
+   "id": "gm-3a641026",
+   "name": "무니"
+  },
+  {
+   "id": "gm-6803f16f",
+   "name": "무오키"
+  },
+  {
+   "id": "gm-b0ed07ea",
+   "name": "묵정"
+  },
+  {
+   "id": "gm-72e723b4",
+   "name": "물랑"
+  },
+  {
+   "id": "gm-7148b597",
+   "name": "미미 면가"
+  },
+  {
+   "id": "gm-ed5563a1",
+   "name": "미진"
+  },
+  {
+   "id": "gm-7f18a90f",
+   "name": "미토우"
+  },
+  {
+   "id": "gm-6470ea2f",
+   "name": "미필담"
+  },
+  {
+   "id": "gm-800f25b8",
+   "name": "밍글스"
+  },
+  {
+   "id": "gm-49733a38",
+   "name": "바위"
+  },
+  {
+   "id": "gm-9235d60e",
+   "name": "버드나무집"
+  },
+  {
+   "id": "gm-7bf1f17b",
+   "name": "베이스 이즈 나이스"
+  },
+  {
+   "id": "gm-811e3f53",
+   "name": "보르고 한남"
+  },
+  {
+   "id": "gm-91b631f4",
+   "name": "보름쇠"
+  },
+  {
+   "id": "gm-3f5d4f13",
+   "name": "본 앤 브레드"
+  },
+  {
+   "id": "gm-7c6a5f12",
+   "name": "봉밀가"
+  },
+  {
+   "id": "gm-4c1c1fd5",
+   "name": "비스카"
+  },
+  {
+   "id": "gm-d362d4e9",
+   "name": "비스트로 드 욘트빌"
+  },
+  {
+   "id": "gm-4d2d99b5",
+   "name": "비움"
+  },
+  {
+   "id": "gm-ed886eda",
+   "name": "비채나"
+  },
+  {
+   "id": "gm-a6a3c048",
+   "name": "빈호"
+  },
+  {
+   "id": "gm-c257f21b",
+   "name": "사루카메"
+  },
+  {
+   "id": "gm-a5bb5afc",
+   "name": "사피드"
+  },
+  {
+   "id": "gm-38ab66fe",
+   "name": "산로"
+  },
+  {
+   "id": "gm-8788968c",
+   "name": "삼원가든"
+  },
+  {
+   "id": "gm-5da9c2c5",
+   "name": "삼청동 수제비"
+  },
+  {
+   "id": "gm-bd7fd741",
+   "name": "샤콘느"
+  },
+  {
+   "id": "gm-e6d3fbff",
+   "name": "서교난면방"
+  },
+  {
+   "id": "gm-b8691764",
+   "name": "서령"
+  },
+  {
+   "id": "gm-fd2c85c1",
+   "name": "서울 다이닝"
+  },
+  {
+   "id": "gm-68dd1a2f",
+   "name": "세븐스도어"
+  },
+  {
+   "id": "gm-46005b77",
+   "name": "셰누 프라이빗 키친"
+  },
+  {
+   "id": "gm-4c59f307",
+   "name": "소넷"
+  },
+  {
+   "id": "gm-41c05ee8",
+   "name": "소바쥬"
+  },
+  {
+   "id": "gm-cc1c864d",
+   "name": "소바키리 스즈"
+  },
+  {
+   "id": "gm-96e8838d",
+   "name": "소수헌"
+  },
+  {
+   "id": "gm-a82cfe29",
+   "name": "소울"
+  },
+  {
+   "id": "gm-27864d1c",
+   "name": "솔밤"
+  },
+  {
+   "id": "gm-8b48c241",
+   "name": "숙수도가"
+  },
+  {
+   "id": "gm-ce44f82f",
+   "name": "쉐시몽"
+  },
+  {
+   "id": "gm-234ab896",
+   "name": "스바루"
+  },
+  {
+   "id": "gm-3cbe04ca",
+   "name": "스시 마츠모토"
+  },
+  {
+   "id": "gm-fc2db7c2",
+   "name": "스시 카네사카"
+  },
+  {
+   "id": "gm-f2f90f8c",
+   "name": "스와니예"
+  },
+  {
+   "id": "gm-de9e29ae",
+   "name": "스테이"
+  },
+  {
+   "id": "gm-eea08ba3",
+   "name": "시오"
+  },
+  {
+   "id": "gm-a313dcfe",
+   "name": "안덕"
+  },
+  {
+   "id": "gm-0b20c040",
+   "name": "안씨 막걸리"
+  },
+  {
+   "id": "gm-61c17027",
+   "name": "안암"
+  },
+  {
+   "id": "gm-05379ef4",
+   "name": "알라 프리마"
+  },
+  {
+   "id": "gm-a0fe5599",
+   "name": "알레즈"
+  },
+  {
+   "id": "gm-df613ee1",
+   "name": "알트에이"
+  },
+  {
+   "id": "gm-c996a885",
+   "name": "야키토리 묵"
+  },
+  {
+   "id": "gm-173fcd6b",
+   "name": "야키토리 키유"
+  },
+  {
+   "id": "gm-4520d018",
+   "name": "양양 메밀 막국수"
+  },
+  {
+   "id": "gm-393bdd4d",
+   "name": "에그 앤 플라워"
+  },
+  {
+   "id": "gm-c2c8bdb9",
+   "name": "에빗"
+  },
+  {
+   "id": "gm-ed7ffd02",
+   "name": "에빠뉘"
+  },
+  {
+   "id": "gm-72a0b819",
+   "name": "엘픽"
+  },
+  {
+   "id": "gm-a5b5489e",
+   "name": "역전회관"
+  },
+  {
+   "id": "gm-4e943bac",
+   "name": "오니바"
+  },
+  {
+   "id": "gm-a601da52",
+   "name": "오레노 라멘"
+  },
+  {
+   "id": "gm-f39f7bc1",
+   "name": "오부이용"
+  },
+  {
+   "id": "gm-27485523",
+   "name": "오스테리아 오르조"
+  },
+  {
+   "id": "gm-9d443e12",
+   "name": "오일제"
+  },
+  {
+   "id": "gm-1c69ccda",
+   "name": "오프닝"
+  },
+  {
+   "id": "gm-ca153749",
+   "name": "옥돌현옥"
+  },
+  {
+   "id": "gm-d9124a2c",
+   "name": "옥동식"
+  },
+  {
+   "id": "gm-71b90d7d",
+   "name": "온"
+  },
+  {
+   "id": "gm-bdbf8e31",
+   "name": "온지음"
+  },
+  {
+   "id": "gm-8d0efa09",
+   "name": "외고집 설렁탕"
+  },
+  {
+   "id": "gm-06e84d5e",
+   "name": "용금옥"
+  },
+  {
+   "id": "gm-181e8956",
+   "name": "우래옥"
+  },
+  {
+   "id": "gm-da24308d",
+   "name": "원 디그리 노스"
+  },
+  {
+   "id": "gm-6bfb408f",
+   "name": "유림면"
+  },
+  {
+   "id": "gm-5d5e0072",
+   "name": "유 유안"
+  },
+  {
+   "id": "gm-abcb2290",
+   "name": "유한"
+  },
+  {
+   "id": "gm-fac36c20",
+   "name": "윤서울"
+  },
+  {
+   "id": "gm-fe3d178b",
+   "name": "윤 해운대 갈비"
+  },
+  {
+   "id": "gm-c483ab4c",
+   "name": "이목 스모크다이닝"
+  },
+  {
+   "id": "gm-8dc0ec60",
+   "name": "이문설농탕"
+  },
+  {
+   "id": "gm-6ec85d95",
+   "name": "이스트"
+  },
+  {
+   "id": "gm-f24d5887",
+   "name": "이타닉 가든"
+  },
+  {
+   "id": "gm-e1e7ba75",
+   "name": "익스퀴진"
+  },
+  {
+   "id": "gm-fade59d7",
+   "name": "일 베키오"
+  },
+  {
+   "id": "gm-539f916c",
+   "name": "임병주 산동 칼국수"
+  },
+  {
+   "id": "gm-8b11bd3c",
+   "name": "자하 손만두"
+  },
+  {
+   "id": "gm-6e05f72d",
+   "name": "정면"
+  },
+  {
+   "id": "gm-d8d98d28",
+   "name": "정식당"
+  },
+  {
+   "id": "gm-6d34e5e2",
+   "name": "정인면옥"
+  },
+  {
+   "id": "gm-8962d41f",
+   "name": "제로 컴플렉스"
+  },
+  {
+   "id": "gm-2e0dc8fa",
+   "name": "줄라이"
+  },
+  {
+   "id": "gm-96b67ac3",
+   "name": "중화복춘 살롱"
+  },
+  {
+   "id": "gm-07d5e55d",
+   "name": "쥬에"
+  },
+  {
+   "id": "gm-3be75125",
+   "name": "진미식당"
+  },
+  {
+   "id": "gm-946075f5",
+   "name": "진미 평양냉면"
+  },
+  {
+   "id": "gm-178a706a",
+   "name": "진진"
+  },
+  {
+   "id": "gm-e7e2ecc2",
+   "name": "칸티크"
+  },
+  {
+   "id": "gm-5c08fd84",
+   "name": "코자차"
+  },
+  {
+   "id": "gm-91877286",
+   "name": "콘티넨탈"
+  },
+  {
+   "id": "gm-a6f7d28f",
+   "name": "키라메키"
+  },
+  {
+   "id": "gm-67c2c96d",
+   "name": "테이블 포 포"
+  },
+  {
+   "id": "gm-b5187e13",
+   "name": "톡톡"
+  },
+  {
+   "id": "gm-8f526b0d",
+   "name": "트리드"
+  },
+  {
+   "id": "gm-be2b2dae",
+   "name": "티티그릴"
+  },
+  {
+   "id": "gm-3139d04b",
+   "name": "페리지"
+  },
+  {
+   "id": "gm-224f04de",
+   "name": "평양면옥"
+  },
+  {
+   "id": "gm-0faa84a9",
+   "name": "피에르 가니에르"
+  },
+  {
+   "id": "gm-4f0b4ccc",
+   "name": "필동면옥"
+  },
+  {
+   "id": "gm-5fcfa7b7",
+   "name": "하네"
+  },
+  {
+   "id": "gm-efb83e81",
+   "name": "하동관"
+  },
+  {
+   "id": "gm-f757d846",
+   "name": "하쿠시"
+  },
+  {
+   "id": "gm-38d99f4a",
+   "name": "할매집"
+  },
+  {
+   "id": "gm-d4c32b85",
+   "name": "합정옥"
+  },
+  {
+   "id": "gm-ed16b9c4",
+   "name": "해남천일관"
+  },
+  {
+   "id": "gm-8b623666",
+   "name": "호라파"
+  },
+  {
+   "id": "gm-058dc548",
+   "name": "호빈"
+  },
+  {
+   "id": "gm-d7273915",
+   "name": "화해당"
+  },
+  {
+   "id": "gm-ad319128",
+   "name": "황금콩밭"
+  },
+  {
+   "id": "gm-d158ddc2",
+   "name": "황생가 칼국수"
+  },
+  {
+   "id": "gm-25f6b217",
+   "name": "후제"
+  }
+ ],
+ "addressChanged": [
+  {
+   "id": "gm-3a641026",
+   "name": "무니",
+   "from": "서울 강남구 도산대로72길 16",
+   "to": "서울 강남구 도산대로70길 26 지하2층"
+  }
+ ],
+ "retired": [
+  {
+   "id": "gm-22e242f1",
+   "name": "주052"
+  },
+  {
+   "id": "gm-38b61790",
+   "name": "쿠시카와"
+  },
+  {
+   "id": "gm-a2aee599",
+   "name": "알고리즘"
+  },
+  {
+   "id": "gm-dc1e3985",
+   "name": "에스콘디도"
+  }
+ ],
  "revived": [],
  "merged": [],
  "excluded": [
+  {
+   "source": "michelin",
+   "sourceKey": "michelin:escondido",
+   "name": "에스콘디도",
+   "address": "B1, 97 Dokseodang-ro, Yongsan-gu, Seoul, 04419, 한국",
+   "reason": "region"
+  },
+  {
+   "source": "michelin",
+   "sourceKey": "michelin:sool052",
+   "name": "주052",
+   "address": "44-12 Yulgok-ro, Jongno-gu, Seoul, 03146, 한국",
+   "reason": "region"
+  },
   {
    "source": "lifemaster",
    "sourceKey": "lifemaster:1005:혜화역계란빵",
